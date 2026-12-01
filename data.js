@@ -1,6 +1,12 @@
 window.MAER = {
   "topics": [
     {
+      "id": "CERO",
+      "title": "Cero absoluto · empieza aquí",
+      "description": "Aprende el idioma de la química: átomos, símbolos, cargas, reacciones, cantidades y estructuras. No hace falta saber química.",
+      "prerequisite": "Solo leer y contar. También repasamos operaciones básicas."
+    },
+    {
       "id": "BAS",
       "title": "Fundamentos redox",
       "description": "Números de oxidación, quién gana y quién pierde electrones.",
@@ -62,6 +68,1650 @@ window.MAER = {
     }
   ],
   "tutorials": [
+    {
+      "code": "Q-CER-01",
+      "topic": "CERO",
+      "title": "Átomos y símbolos: el alfabeto químico",
+      "level": "Principiante",
+      "statement": "Distinguir un átomo de una agrupación y leer símbolos químicos.",
+      "concept": "Un átomo es una unidad de un elemento químico. Elementos distintos tienen distinto número de protones. La tabla periódica asigna a cada elemento un símbolo: H hidrógeno, O oxígeno, C carbono, Fe hierro, Zn cinc, Cu cobre, Ag plata, Li litio. Una molécula es un conjunto de átomos unidos; no todos los materiales están formados por moléculas independientes (un metal o una sal son ejemplos).",
+      "analogy": "Las letras forman palabras: H y O son los símbolos, H₂O es una fórmula que representa una molécula de agua. No confundir la analogía con letras reales.",
+      "example": "En CO₂ hay un átomo de C y dos de O; por tanto, 3 átomos en esa molécula.",
+      "board": [
+        "H = hidrógeno; O = oxígeno; Fe = hierro",
+        "H₂O = 2 H + 1 O; CO₂ = 1 C + 2 O",
+        "NaCl tiene Na y Cl en proporción 1:1; es una sal."
+      ],
+      "steps": [
+        {
+          "what": "Lee un símbolo",
+          "why": "La primera letra se escribe en mayúscula; la segunda, si existe, en minúscula.",
+          "q": "¿Qué símbolo corresponde al hierro?",
+          "answer": "Fe",
+          "options": [
+            "Fe",
+            "F",
+            "H"
+          ],
+          "explain": "Fe son dos letras de un único símbolo, no dos elementos."
+        },
+        {
+          "what": "Cuenta símbolos",
+          "why": "Si no hay subíndice, la cantidad es 1.",
+          "q": "En H₂O, ¿cuántos O hay?",
+          "answer": "1",
+          "options": [
+            "1",
+            "2",
+            "0"
+          ],
+          "explain": "El ₂ afecta a H; O sin número equivale a 1."
+        },
+        {
+          "what": "Lee número pequeño",
+          "why": "El subíndice indica el número de átomos de ese elemento en una molécula.",
+          "q": "¿Cuántos átomos de O hay en CO₂?",
+          "answer": "2",
+          "options": [
+            "2",
+            "1",
+            "3"
+          ],
+          "explain": "El ₂ está inmediatamente después de O."
+        },
+        {
+          "what": "Distingue elemento",
+          "why": "O₂ contiene dos átomos del mismo elemento.",
+          "q": "¿O₂ contiene dos elementos diferentes?",
+          "answer": "No, solo oxígeno",
+          "options": [
+            "No, solo oxígeno",
+            "Sí, O y 2",
+            "Sí, carbono y oxígeno"
+          ],
+          "explain": "El 2 es una cantidad, no un símbolo."
+        }
+      ],
+      "final": "Aprendiste a leer símbolos y subíndices.",
+      "check": "Señala H, O, C, Fe y explica qué representa el ₂."
+    },
+    {
+      "code": "Q-CER-02",
+      "topic": "CERO",
+      "title": "Subíndice, coeficiente y paréntesis",
+      "level": "Principiante",
+      "statement": "Contar átomos en una fórmula y en varias unidades de esa fórmula.",
+      "concept": "Los números pequeños abajo indican cuántos átomos o grupos hay en una unidad. El número grande delante multiplica toda la fórmula. El subíndice tras paréntesis multiplica todo lo encerrado.",
+      "analogy": "Una caja trae dos botellas; tres cajas traen seis. El coeficiente cuenta cajas; el subíndice cuenta lo que hay dentro.",
+      "example": "2 Ca(OH)₂ significa dos unidades de fórmula: 2 Ca, 4 O y 4 H.",
+      "board": [
+        "H₂O: H=2, O=1",
+        "3 H₂O: H=3×2=6, O=3×1=3",
+        "Ca(OH)₂: O=2 y H=2; 2 Ca(OH)₂: Ca=2, O=4, H=4"
+      ],
+      "steps": [
+        {
+          "what": "Lee el subíndice",
+          "why": "El ₂ afecta solo al símbolo inmediatamente anterior, o al grupo de paréntesis.",
+          "q": "¿Cuántos H en una molécula de H₂O?",
+          "answer": "2",
+          "options": [
+            "2",
+            "1",
+            "4"
+          ],
+          "explain": "Se lee dos hidrógenos por molécula."
+        },
+        {
+          "what": "Multiplica la fórmula",
+          "why": "3 delante significa tres unidades completas.",
+          "q": "¿Cuántos H en 3 H₂O?",
+          "answer": "6",
+          "options": [
+            "6",
+            "3",
+            "5"
+          ],
+          "explain": "3 unidades × 2 H = 6 H."
+        },
+        {
+          "what": "Desarrolla paréntesis",
+          "why": "El ₂ tras (OH) multiplica O y H.",
+          "q": "¿Cuántos O y H en Ca(OH)₂?",
+          "answer": "2 O y 2 H",
+          "options": [
+            "2 O y 2 H",
+            "2 O y 1 H",
+            "1 O y 2 H"
+          ],
+          "explain": "Cada grupo OH trae un O y un H; se repite dos veces."
+        },
+        {
+          "what": "Combina",
+          "why": "Multiplica todo por el coeficiente 2.",
+          "q": "En 2 Ca(OH)₂, cuántos Ca hay?",
+          "answer": "2",
+          "options": [
+            "2",
+            "4",
+            "1"
+          ],
+          "explain": "Ca sin subíndice: 1 por unidad × 2 = 2."
+        }
+      ],
+      "final": "Coeficiente × subíndice. Nunca cambies un subíndice al ajustar una reacción.",
+      "check": "Cuenta O y H en 3 H₂O sin equivocarte de número."
+    },
+    {
+      "code": "Q-CER-03",
+      "topic": "CERO",
+      "title": "Protones, electrones y cargas",
+      "level": "Principiante",
+      "statement": "Comprender qué significa +, −, ²⁺ o e⁻, sin física previa.",
+      "concept": "Los protones tienen carga +1; los electrones carga −1; los neutrones no aportan carga. Un átomo neutro tiene iguales cantidades de protones y electrones. Un ion es un átomo o grupo con carga neta. Si pierde electrones queda positivo (catión); si gana electrones queda negativo (anión). La carga del electrón se escribe e⁻. Los protones del núcleo no se intercambian en una reacción química ordinaria.",
+      "analogy": "Piensa en una cuenta de puntos: cada + suma 1, cada − resta 1. Quitar un − hace que el resultado suba.",
+      "example": "Na neutro tiene 11 protones y 11 electrones. Na⁺ tiene 11 protones y 10 electrones; ha perdido un electrón. Cl⁻ tiene un electrón de más respecto a Cl neutro.",
+      "board": [
+        "Carga = protones − electrones",
+        "11 − 11 = 0 (Na)",
+        "11 − 10 = +1 (Na⁺)",
+        "Cl + e⁻ → Cl⁻"
+      ],
+      "steps": [
+        {
+          "what": "Entiende neutralidad",
+          "why": "Las cargas opuestas se compensan.",
+          "q": "Si hay 5 protones y 5 electrones, ¿carga total?",
+          "answer": "0",
+          "options": [
+            "0",
+            "+5",
+            "−5"
+          ],
+          "explain": "5−5=0."
+        },
+        {
+          "what": "Quita un negativo",
+          "why": "Pierde un electrón, no un protón.",
+          "q": "Un átomo neutro pierde 1 e⁻. ¿Carga nueva?",
+          "answer": "+1",
+          "options": [
+            "+1",
+            "−1",
+            "0"
+          ],
+          "explain": "Quitar −1 aumenta la carga en +1."
+        },
+        {
+          "what": "Gana un negativo",
+          "why": "Un electrón aporta −1.",
+          "q": "Un átomo neutro gana 2 e⁻. ¿Carga?",
+          "answer": "−2",
+          "options": [
+            "−2",
+            "+2",
+            "0"
+          ],
+          "explain": "0−2=−2."
+        },
+        {
+          "what": "Lee el superíndice",
+          "why": "Es el número pequeño arriba; indica carga total de ese ion.",
+          "q": "¿Qué significa Fe²⁺?",
+          "answer": "Un ion hierro con carga +2",
+          "options": [
+            "Un ion hierro con carga +2",
+            "Dos átomos Fe",
+            "Un ion negativo"
+          ],
+          "explain": "Fe no lleva subíndice; ²⁺ es carga, no cantidad de átomos."
+        }
+      ],
+      "final": "Catión positivo, anión negativo; e⁻ = electrón con carga −1.",
+      "check": "Explica por qué Zn²⁺ se obtiene al perder dos electrones."
+    },
+    {
+      "code": "Q-CER-04",
+      "topic": "CERO",
+      "title": "Leer una reacción química",
+      "level": "Principiante",
+      "statement": "Entender la flecha, el signo +, reactivos y productos.",
+      "concept": "Una reacción transforma sustancias. A la izquierda de → están los reactivos (lo que entra); a la derecha los productos (lo que sale). Entre fórmulas, + significa «junto con»; arriba junto al símbolo puede ser carga. (s) sólido, (l) líquido, (g) gas, (aq) disuelto en agua. Una semirreacción describe solo una parte del intercambio electrónico.",
+      "analogy": "La flecha es una receta: ingredientes → resultado. No crea ni destruye átomos.",
+      "example": "2 H₂(g) + O₂(g) → 2 H₂O(l). Entran hidrógeno y oxígeno; se forma agua.",
+      "board": [
+        "Reactivos | → | Productos",
+        "2 H₂ + O₂ → 2 H₂O",
+        "H a izquierda = 4, derecha = 4; O: 2 y 2"
+      ],
+      "steps": [
+        {
+          "what": "Ubica reactivos",
+          "why": "Siempre lee de izquierda a derecha.",
+          "q": "En C + O₂ → CO₂, ¿qué se consume?",
+          "answer": "C y O₂",
+          "options": [
+            "C y O₂",
+            "CO₂",
+            "Solo CO₂"
+          ],
+          "explain": "Son los reactivos, a la izquierda."
+        },
+        {
+          "what": "Ubica productos",
+          "why": "Después de la flecha está lo formado.",
+          "q": "¿Producto en C + O₂ → CO₂?",
+          "answer": "CO₂",
+          "options": [
+            "CO₂",
+            "O₂",
+            "C"
+          ],
+          "explain": "Es el dióxido de carbono."
+        },
+        {
+          "what": "Distingue signos",
+          "why": "El + entre fórmulas separa sustancias; el superíndice indica carga.",
+          "q": "En Na⁺ + Cl⁻, el + de en medio significa…",
+          "answer": "Junto con",
+          "options": [
+            "Junto con",
+            "Carga del Na",
+            "Un electrón"
+          ],
+          "explain": "Las cargas de Na⁺ y Cl⁻ son los signos pequeños arriba."
+        },
+        {
+          "what": "Lee estado físico",
+          "why": "Las letras entre paréntesis no son átomos añadidos.",
+          "q": "¿Qué significa Cu²⁺(aq)?",
+          "answer": "Ion cobre disuelto en agua",
+          "options": [
+            "Ion cobre disuelto en agua",
+            "Cobre gaseoso",
+            "Cobre sólido sin carga"
+          ],
+          "explain": "aq significa acuoso."
+        }
+      ],
+      "final": "Una ecuación es un antes y un después. Conservamos átomos y carga.",
+      "check": "Localiza reactivo, producto y estado en Fe(s) → Fe²⁺(aq) + 2 e⁻."
+    },
+    {
+      "code": "Q-CER-05",
+      "topic": "CERO",
+      "title": "Ajustar una ecuación sin redox",
+      "level": "Principiante",
+      "statement": "Aprender a igualar átomos usando coeficientes.",
+      "concept": "En una ecuación ajustada hay igual número de átomos de cada elemento a ambos lados. Solo cambia el coeficiente delante de la fórmula; nunca el subíndice de una sustancia.",
+      "analogy": "Si montas bicicletas, hacen falta dos ruedas por bicicleta: no desaparecen ruedas, cambia el número de bicicletas.",
+      "example": "H₂ + O₂ → H₂O. O: 2 a izquierda, 1 derecha. Pon 2 delante de H₂O. Ahora H: 2 izquierda, 4 derecha. Pon 2 delante de H₂. Resultado 2 H₂ + O₂ → 2 H₂O.",
+      "board": [
+        "H₂ + O₂ → H₂O",
+        "O: 2 ≠ 1 → 2 H₂O",
+        "H: 2 ≠ 4 → 2 H₂",
+        "2 H₂ + O₂ → 2 H₂O; H: 4=4, O: 2=2"
+      ],
+      "steps": [
+        {
+          "what": "Cuenta O",
+          "why": "O₂ tiene 2 oxígenos y H₂O tiene 1.",
+          "q": "¿Cuántos O faltan en la derecha inicial?",
+          "answer": "1",
+          "options": [
+            "1",
+            "2",
+            "0"
+          ],
+          "explain": "2−1=1."
+        },
+        {
+          "what": "Ajusta con coeficiente",
+          "why": "Duplica toda el agua, no modifiques H₂O.",
+          "q": "¿Qué escribes a la derecha?",
+          "answer": "2 H₂O",
+          "options": [
+            "2 H₂O",
+            "H₂O₂",
+            "H₄O"
+          ],
+          "explain": "2 H₂O conserva la sustancia agua."
+        },
+        {
+          "what": "Recuenta H",
+          "why": "2 H₂O contiene 4 H.",
+          "q": "¿Qué debes escribir a la izquierda?",
+          "answer": "2 H₂",
+          "options": [
+            "2 H₂",
+            "4 H₂",
+            "H₄"
+          ],
+          "explain": "2×2=4 átomos de H."
+        },
+        {
+          "what": "Comprueba",
+          "why": "Cuenta todos los átomos nuevamente.",
+          "q": "¿Ecuación ajustada?",
+          "answer": "2 H₂ + O₂ → 2 H₂O",
+          "options": [
+            "2 H₂ + O₂ → 2 H₂O",
+            "H₂ + O₂ → H₂O",
+            "H₂ + 2 O₂ → 2 H₂O"
+          ],
+          "explain": "Hay 4 H y 2 O a ambos lados."
+        }
+      ],
+      "final": "Primero cuenta; cambia coeficientes; vuelve a contar.",
+      "check": "Ajusta N₂ + H₂ → NH₃: solución 1, 3, 2."
+    },
+    {
+      "code": "Q-CER-06",
+      "topic": "CERO",
+      "title": "Matemáticas básicas: signos, incógnitas y MCM",
+      "level": "Principiante",
+      "statement": "Calcular con negativos, despejar y hallar un múltiplo común.",
+      "concept": "Restar un negativo equivale a sumar: a−(−b)=a+b. Una igualdad se conserva si haces la misma operación en ambos miembros. El mínimo común múltiplo (MCM) de dos enteros positivos es el menor múltiplo positivo que comparten.",
+      "analogy": "Una deuda de 3 euros que se elimina equivale a ganar 3. Para igualar paquetes de 2 y de 3, usa 6 unidades.",
+      "example": "0,34−(−0,76)=1,10. Si 3+x−6=0, entonces x−3=0, suma 3: x=3. MCM(2,3)=6: 2×3 y 3×2.",
+      "board": [
+        "−0,76 < +0,34",
+        "0,34−(−0,76)=0,34+0,76=1,10",
+        "3+x−6=0 → x−3=0 → x=3",
+        "2,4,6; 3,6 → MCM=6"
+      ],
+      "steps": [
+        {
+          "what": "Ordena números",
+          "why": "En la recta numérica, cuanto más a la derecha, mayor.",
+          "q": "¿Cuál es mayor?",
+          "answer": "−0,25",
+          "options": [
+            "−0,25",
+            "−0,74",
+            "−3,05"
+          ],
+          "explain": "−0,25 está más cerca de cero."
+        },
+        {
+          "what": "Resta negativo",
+          "why": "Menos menos se convierte en más.",
+          "q": "0,80−(−3,05) =",
+          "answer": "3,85",
+          "options": [
+            "3,85",
+            "−2,25",
+            "−3,85"
+          ],
+          "explain": "0,80+3,05=3,85."
+        },
+        {
+          "what": "Despeja x",
+          "why": "Resta 3 y suma 6 en ambos lados.",
+          "q": "3+x−6=0 → x=",
+          "answer": "3",
+          "options": [
+            "3",
+            "−3",
+            "9"
+          ],
+          "explain": "3−6=−3; x−3=0 → x=3."
+        },
+        {
+          "what": "Iguala cantidades",
+          "why": "Los múltiplos de 4 son 4,8,12…; los de 6 son 6,12…",
+          "q": "MCM(4,6) y factores respectivos",
+          "answer": "12; ×3 y ×2",
+          "options": [
+            "12; ×3 y ×2",
+            "10; ×1 y ×1",
+            "24; ×3 y ×2"
+          ],
+          "explain": "4×3=12 y 6×2=12."
+        }
+      ],
+      "final": "Ordenar, restar negativos, despejar y MCM serán herramientas de redox y pilas.",
+      "check": "Sin mirar, calcula 0,34−(−0,44) y MCM(2,3)."
+    },
+    {
+      "code": "Q-CER-07",
+      "topic": "CERO",
+      "title": "Disoluciones, pH y especies espectadoras",
+      "level": "Principiante",
+      "statement": "Reconocer agua, ácido, base y sales disueltas.",
+      "concept": "Una disolución es una mezcla homogénea: sustancia disuelta (soluto) y disolvente. En agua, una sal como KCl se disocia en K⁺ y Cl⁻. El medio ácido tiene mayor disponibilidad de H⁺ (representación abreviada del protón hidratado); el básico, de OH⁻. H⁺ y OH⁻ forman agua. Un ion espectador no se transforma en la ecuación iónica neta.",
+      "analogy": "Una sal disuelta se separa en sus iones; imagina piezas de dos colores repartidas en el agua. El agua no es un hueco vacío.",
+      "example": "KNO₃(aq) → K⁺(aq) + NO₃⁻(aq). H⁺ + OH⁻ → H₂O. Si el K⁺ aparece igual a ambos lados, se cancela en la iónica neta.",
+      "board": [
+        "KCl(aq) → K⁺ + Cl⁻",
+        "Ácido: H⁺; básico: OH⁻",
+        "H⁺ + OH⁻ → H₂O",
+        "Espectador idéntico antes y después"
+      ],
+      "steps": [
+        {
+          "what": "Lee sal",
+          "why": "La sal KCl tiene cargas que se compensan.",
+          "q": "¿Qué iones hay al disolver KCl?",
+          "answer": "K⁺ y Cl⁻",
+          "options": [
+            "K⁺ y Cl⁻",
+            "K⁻ y Cl⁺",
+            "K y Cl₂"
+          ],
+          "explain": "Los iones tienen cargas opuestas."
+        },
+        {
+          "what": "Medio ácido",
+          "why": "H⁺ representa el protón en medio acuoso.",
+          "q": "¿Qué especie usamos para ajustar H en ácido?",
+          "answer": "H⁺",
+          "options": [
+            "H⁺",
+            "OH⁻",
+            "Na⁺"
+          ],
+          "explain": "En básico se neutralizan los H⁺ con OH⁻."
+        },
+        {
+          "what": "Neutraliza",
+          "why": "Un H⁺ y un OH⁻ forman una molécula de agua.",
+          "q": "3 H⁺ + 3 OH⁻ forman…",
+          "answer": "3 H₂O",
+          "options": [
+            "3 H₂O",
+            "6 H₂O",
+            "H₆O₃⁻"
+          ],
+          "explain": "Se cancelan las cargas y se conservan átomos."
+        },
+        {
+          "what": "Reconoce espectador",
+          "why": "Aparece sin cambiar en ambos miembros.",
+          "q": "Si K⁺ está igual en ambas partes, ¿qué haces en la iónica neta?",
+          "answer": "Cancelo K⁺ de ambos lados",
+          "options": [
+            "Cancelo K⁺ de ambos lados",
+            "Lo convierto en K metal",
+            "Le sumo un electrón"
+          ],
+          "explain": "No participa en el intercambio electrónico."
+        }
+      ],
+      "final": "Ácido H⁺, básico OH⁻, neutralización agua, espectadores se cancelan.",
+      "check": "Dibuja K⁺ y Cl⁻ separados y escribe H⁺ + OH⁻ → H₂O."
+    },
+    {
+      "code": "Q-CER-08",
+      "topic": "CERO",
+      "title": "Oxidación y reducción: quién da y quién recibe",
+      "level": "Principiante",
+      "statement": "Leer dos semirreacciones y encontrar sus electrones.",
+      "concept": "Redox significa reducción y oxidación. Una especie se oxida al perder electrones y se reduce al ganarlos. Siempre que una parte pierde electrones, otra los recibe. El electrón a la derecha indica pérdida; a la izquierda, ganancia. El reductor dona; el oxidante acepta.",
+      "analogy": "Imagina dos personas pasando una ficha: una la entrega, la otra la recibe. Las fichas son electrones; no son protones.",
+      "example": "Zn → Zn²⁺ + 2 e⁻ (pierde, se oxida). Cu²⁺ + 2 e⁻ → Cu (gana, se reduce). Suma: Zn + Cu²⁺ → Zn²⁺ + Cu.",
+      "board": [
+        "Zn: 0 → +2, pierde 2 e⁻",
+        "Cu²⁺: +2 → 0, gana 2 e⁻",
+        "Zn reductor, Cu²⁺ oxidante",
+        "Cancela 2 e⁻ → global"
+      ],
+      "steps": [
+        {
+          "what": "Mira lado del electrón",
+          "why": "Derecha de la flecha = electrones liberados.",
+          "q": "Fe → Fe²⁺ + 2 e⁻: ¿oxidación o reducción?",
+          "answer": "Oxidación",
+          "options": [
+            "Oxidación",
+            "Reducción",
+            "Neutralización"
+          ],
+          "explain": "El hierro cede 2 electrones."
+        },
+        {
+          "what": "Reconoce ganancia",
+          "why": "Izquierda = electrones consumidos.",
+          "q": "Ag⁺ + e⁻ → Ag: ¿qué proceso?",
+          "answer": "Reducción",
+          "options": [
+            "Reducción",
+            "Oxidación",
+            "Evaporación"
+          ],
+          "explain": "La plata recibe un electrón."
+        },
+        {
+          "what": "Nombra donante",
+          "why": "Reductor causa la reducción de otro, por eso él se oxida.",
+          "q": "¿Quién es reductor en Zn + Cu²⁺ → Zn²⁺ + Cu?",
+          "answer": "Zn",
+          "options": [
+            "Zn",
+            "Cu²⁺",
+            "Zn²⁺"
+          ],
+          "explain": "Zn entrega electrones."
+        },
+        {
+          "what": "Nombra receptor",
+          "why": "El oxidante provoca la oxidación de otro al aceptar electrones.",
+          "q": "¿Quién es oxidante en esa reacción?",
+          "answer": "Cu²⁺",
+          "options": [
+            "Cu²⁺",
+            "Cu",
+            "Zn"
+          ],
+          "explain": "El ion cobre recibe electrones."
+        }
+      ],
+      "final": "Pierde = oxidación = reductor; gana = reducción = oxidante.",
+      "check": "Escribe en voz alta qué hace cada lado de una transferencia."
+    },
+    {
+      "code": "Q-CER-09",
+      "topic": "CERO",
+      "title": "Número de oxidación, sin confundirlo con carga",
+      "level": "Principiante",
+      "statement": "Calcular un número de oxidación a partir de reglas.",
+      "concept": "El número de oxidación es una contabilidad formal de electrones; no siempre es una carga real. En elemento libre vale 0; ion monoatómico, su carga; normalmente H=+1, O=−2 (en peróxidos O=−1). Suma los números multiplicados por la cantidad de átomos: en compuesto neutro suma 0, en ion suma la carga.",
+      "analogy": "Es un reparto contable de puntos, no necesariamente iones separados. Si un átomo tiene un número asignado desconocido, lo llamamos x.",
+      "example": "En H₂SO₄: 2(+1)+x+4(−2)=0. 2+x−8=0; x=+6. S está en +6.",
+      "board": [
+        "O₂: elemento libre = 0",
+        "Na⁺: +1, Cl⁻: −1",
+        "H₂SO₄: 2+x−8=0 → x=+6",
+        "MnO₄⁻: x+4(−2)=−1 → x=+7"
+      ],
+      "steps": [
+        {
+          "what": "Elemento libre",
+          "why": "Aunque O₂ tiene dos átomos, cada uno vale 0.",
+          "q": "N.º de oxidación de Cl en Cl₂",
+          "answer": "0",
+          "options": [
+            "0",
+            "−1",
+            "+2"
+          ],
+          "explain": "Cl₂ es el elemento sin combinar."
+        },
+        {
+          "what": "Aplica regla O",
+          "why": "Cada O normalmente vale −2.",
+          "q": "En CO₂, ¿cuál es la suma que aportan sus O?",
+          "answer": "−4",
+          "options": [
+            "−4",
+            "−2",
+            "+4"
+          ],
+          "explain": "2×(−2)=−4."
+        },
+        {
+          "what": "Despeja",
+          "why": "CO₂ es neutro: x−4=0.",
+          "q": "N.º de oxidación de C en CO₂",
+          "answer": "+4",
+          "options": [
+            "+4",
+            "−4",
+            "0"
+          ],
+          "explain": "Suma +4 a ambos lados."
+        },
+        {
+          "what": "Ion poliatómico",
+          "why": "En NO₃⁻ la suma es −1, no cero.",
+          "q": "N en NO₃⁻: x−6=−1 →",
+          "answer": "+5",
+          "options": [
+            "+5",
+            "+6",
+            "−5"
+          ],
+          "explain": "x=−1+6=+5."
+        }
+      ],
+      "final": "Calcula con la regla suma = carga; si sube, oxidación; si baja, reducción.",
+      "check": "Calcula As en H₃AsO₃: 3+x−6=0, x=+3."
+    },
+    {
+      "code": "Q-CER-10",
+      "topic": "CERO",
+      "title": "Tu primera ecuación iónica: conserva masa y carga",
+      "level": "Principiante",
+      "statement": "Ajustar electrones e igualar dos semirreacciones simples.",
+      "concept": "Una semirreacción debe conservar cada elemento y la carga total. Los electrones se añaden al lado con carga más positiva hasta igualar. En una reacción redox global, el número de electrones perdidos es igual al ganado.",
+      "analogy": "Es una balanza de fichas: si una parte libera dos electrones y la otra solo acepta uno, repetimos la segunda dos veces.",
+      "example": "Fe → Fe²⁺ + 2 e⁻; Ag⁺ + e⁻ → Ag. Multiplica toda la segunda por 2. Global Fe + 2 Ag⁺ → Fe²⁺ + 2 Ag.",
+      "board": [
+        "Fe: 0 = +2 − 2",
+        "Ag⁺: +1 −1 = 0",
+        "2 Ag⁺ + 2 e⁻ → 2 Ag",
+        "Fe + 2 Ag⁺ → Fe²⁺ + 2 Ag"
+      ],
+      "steps": [
+        {
+          "what": "Comprueba carga",
+          "why": "Fe neutro, Fe²⁺ tiene carga +2.",
+          "q": "¿Cuántos e⁻ salen del Fe?",
+          "answer": "2",
+          "options": [
+            "2",
+            "1",
+            "0"
+          ],
+          "explain": "+2−2=0."
+        },
+        {
+          "what": "Completa reducción",
+          "why": "Ag⁺ necesita cancelar +1.",
+          "q": "¿Cuántos e⁻ recibe cada Ag⁺?",
+          "answer": "1",
+          "options": [
+            "1",
+            "2",
+            "3"
+          ],
+          "explain": "+1−1=0."
+        },
+        {
+          "what": "Iguala electrones",
+          "why": "2 y 1: MCM 2.",
+          "q": "¿Por cuánto multiplicas reducción de Ag?",
+          "answer": "2",
+          "options": [
+            "2",
+            "1",
+            "3"
+          ],
+          "explain": "Cada lado de esa semirreacción se multiplica por dos."
+        },
+        {
+          "what": "Suma y cancela",
+          "why": "Los 2 e⁻ aparecen en lados opuestos y se cancelan.",
+          "q": "Elige la ecuación global",
+          "answer": "Fe + 2 Ag⁺ → Fe²⁺ + 2 Ag",
+          "options": [
+            "Fe + 2 Ag⁺ → Fe²⁺ + 2 Ag",
+            "Fe + Ag⁺ → Fe²⁺ + Ag",
+            "Fe²⁺ + 2 Ag⁺ → Fe + 2 Ag"
+          ],
+          "explain": "Fe=1, Ag=2 y carga +2 a cada lado."
+        }
+      ],
+      "final": "Los electrones no aparecen en la reacción neta.",
+      "check": "Comprueba masa y carga de Fe + 2 Ag⁺ → Fe²⁺ + 2 Ag."
+    },
+    {
+      "code": "Q-CER-11",
+      "topic": "CERO",
+      "title": "Medio ácido, operación por operación",
+      "level": "Principiante",
+      "statement": "Ajustar UNA semirreacción empezando sin conocimientos de ion-electrón.",
+      "concept": "Receta: ajusta el elemento central; después oxígeno con H₂O, hidrógeno con H⁺, carga con e⁻. Cada operación modifica una sola cosa. Comprueba masa y carga al final.",
+      "analogy": "Un inventario por columnas: primero el elemento central, después O, H y, por último, las cargas.",
+      "example": "Ajustar MnO₄⁻ → Mn²⁺: Mn ya 1=1; O 4/0: añade 4 H₂O derecha; H 0/8: añade 8 H⁺ izquierda; cargas +7/+2: añade 5 e⁻ izquierda.",
+      "board": [
+        "MnO₄⁻ → Mn²⁺",
+        "MnO₄⁻ → Mn²⁺ + 4 H₂O",
+        "MnO₄⁻ + 8 H⁺ → Mn²⁺ + 4 H₂O",
+        "MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O"
+      ],
+      "steps": [
+        {
+          "what": "Cuenta elemento central",
+          "why": "Mn aparece una vez a ambos lados.",
+          "q": "¿Hay que multiplicar Mn?",
+          "answer": "No; 1=1",
+          "options": [
+            "No; 1=1",
+            "Sí, por 4",
+            "Sí, por 2"
+          ],
+          "explain": "El subíndice 4 pertenece al oxígeno."
+        },
+        {
+          "what": "Añade agua",
+          "why": "O: 4 a izquierda, 0 derecha; una H₂O tiene un O.",
+          "q": "¿Cuántas H₂O y dónde?",
+          "answer": "4 a la derecha",
+          "options": [
+            "4 a la derecha",
+            "4 a la izquierda",
+            "2 a la derecha"
+          ],
+          "explain": "Así quedan cuatro oxígenos a ambos lados."
+        },
+        {
+          "what": "Añade H⁺",
+          "why": "4 H₂O traen 8 H.",
+          "q": "¿Cuántos H⁺ y dónde?",
+          "answer": "8 a la izquierda",
+          "options": [
+            "8 a la izquierda",
+            "4 a la izquierda",
+            "8 a la derecha"
+          ],
+          "explain": "Necesitamos 8 H a la izquierda."
+        },
+        {
+          "what": "Calcula carga izquierda",
+          "why": "MnO₄⁻ = −1; ocho H⁺ = +8.",
+          "q": "Carga provisional izquierda",
+          "answer": "+7",
+          "options": [
+            "+7",
+            "−9",
+            "+9"
+          ],
+          "explain": "−1+8=+7."
+        },
+        {
+          "what": "Corrige carga",
+          "why": "Derecha +2; izquierda +7.",
+          "q": "¿Cuántos e⁻ y dónde?",
+          "answer": "5 a la izquierda",
+          "options": [
+            "5 a la izquierda",
+            "5 a la derecha",
+            "7 a la izquierda"
+          ],
+          "explain": "+7−5=+2; las cargas coinciden."
+        },
+        {
+          "what": "Comprueba resultado",
+          "why": "Cuenta Mn=1, O=4, H=8, carga=+2 en ambos.",
+          "q": "¿Proceso?",
+          "answer": "Reducción",
+          "options": [
+            "Reducción",
+            "Oxidación",
+            "Neutralización"
+          ],
+          "explain": "Los e⁻ van a la izquierda: se ganan."
+        }
+      ],
+      "final": "MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O.",
+      "check": "Repite desde la fórmula inicial, sin leer la línea final."
+    },
+    {
+      "code": "Q-CER-12",
+      "topic": "CERO",
+      "title": "Medio básico: convertir H⁺ en agua",
+      "level": "Principiante",
+      "statement": "Aprender a transformar una semirreacción de ácido a básico.",
+      "concept": "En básico se puede ajustar primero como en ácido. Cuenta los H⁺. Añade ese número de OH⁻ a los DOS lados, forma agua donde coincidan H⁺ y OH⁻, y cancela las H₂O comunes. No borres H⁺ sin compensarlo.",
+      "analogy": "Si pones cinco fichas en un lado de la balanza, pon cinco en el otro. Después retira parejas de fichas iguales.",
+      "example": "Mn²⁺ + 2 H₂O → MnO₂ + 4 H⁺ + 2 e⁻. Añade 4 OH⁻ a ambos lados. Los 4 H⁺ y 4 OH⁻ de derecha dan 4 H₂O; cancela 2 aguas.",
+      "board": [
+        "Mn²⁺ + 2 H₂O → MnO₂ + 4 H⁺ + 2 e⁻",
+        "Mn²⁺ + 2 H₂O + 4 OH⁻ → MnO₂ + 4 H⁺ + 4 OH⁻ + 2 e⁻",
+        "Mn²⁺ + 2 H₂O + 4 OH⁻ → MnO₂ + 4 H₂O + 2 e⁻",
+        "Mn²⁺ + 4 OH⁻ → MnO₂ + 2 H₂O + 2 e⁻"
+      ],
+      "steps": [
+        {
+          "what": "Cuenta H⁺",
+          "why": "En el ejemplo hay 4 H⁺ a la derecha.",
+          "q": "¿Cuántos OH⁻ se añaden a cada lado?",
+          "answer": "4",
+          "options": [
+            "4",
+            "2",
+            "8"
+          ],
+          "explain": "Hay que neutralizar los cuatro H⁺ y conservar la igualdad."
+        },
+        {
+          "what": "Forma agua",
+          "why": "Cada pareja H⁺+OH⁻ produce H₂O.",
+          "q": "¿Cuántas H₂O se forman a la derecha?",
+          "answer": "4",
+          "options": [
+            "4",
+            "2",
+            "8"
+          ],
+          "explain": "4+4 parejas producen cuatro moléculas de agua."
+        },
+        {
+          "what": "Cancela agua común",
+          "why": "Hay 2 aguas izquierda y 4 derecha.",
+          "q": "Tras cancelar 2 en cada lado, ¿cuántas quedan y dónde?",
+          "answer": "2 a la derecha",
+          "options": [
+            "2 a la derecha",
+            "4 a la derecha",
+            "2 a la izquierda"
+          ],
+          "explain": "4−2=2."
+        },
+        {
+          "what": "Verifica",
+          "why": "Carga izquierda: +2−4; derecha: −2 por 2e⁻.",
+          "q": "¿Carga en ambos lados?",
+          "answer": "−2",
+          "options": [
+            "−2",
+            "+2",
+            "0"
+          ],
+          "explain": "Los electrones cuentan como carga −1 cada uno."
+        }
+      ],
+      "final": "Mn²⁺ + 4 OH⁻ → MnO₂ + 2 H₂O + 2 e⁻.",
+      "check": "Explica por qué no pueden añadirse OH⁻ a un solo lado."
+    },
+    {
+      "code": "Q-CER-13",
+      "topic": "CERO",
+      "title": "Qué es una pila y sus piezas",
+      "level": "Principiante",
+      "statement": "Visualizar dos recipientes unidos por cable y puente salino.",
+      "concept": "Una pila galvánica aprovecha una reacción redox espontánea para producir energía eléctrica. Un electrodo es la superficie conductora donde ocurre una semirreacción. Dos semiceldas separan oxidación y reducción; un conductor externo transporta electrones y un puente salino permite migración de iones para conservar electroneutralidad. No es un experimento de laboratorio: dibuja el modelo.",
+      "analogy": "Dos mostradores: uno entrega fichas por un camino (cable), el otro recibe; un segundo camino para iones evita acumular carga.",
+      "example": "Zn se oxida y libera e⁻ por el cable; Cu²⁺ los recibe en el cobre. El puente compensa cargas de las disoluciones.",
+      "board": [
+        "Dibuja dos vasos con metal y disolución",
+        "Une los metales con un cable; rotula e⁻",
+        "Dibuja puente en U entre disoluciones",
+        "Ánodo oxidación (−); cátodo reducción (+)"
+      ],
+      "steps": [
+        {
+          "what": "Identifica conductor",
+          "why": "El electrodo permite transferencia electrónica en su superficie.",
+          "q": "¿Qué une electrónicamente los dos electrodos?",
+          "answer": "El cable metálico",
+          "options": [
+            "El cable metálico",
+            "El puente salino",
+            "El agua sola"
+          ],
+          "explain": "Los e⁻ pasan por el cable externo."
+        },
+        {
+          "what": "Localiza oxidación",
+          "why": "Ánodo es donde la especie pierde e⁻.",
+          "q": "En una pila Zn/Cu, ¿quién cede e⁻?",
+          "answer": "Zn (ánodo)",
+          "options": [
+            "Zn (ánodo)",
+            "Cu²⁺ (cátodo)",
+            "Puente salino"
+          ],
+          "explain": "Zn → Zn²⁺ + 2 e⁻."
+        },
+        {
+          "what": "Localiza reducción",
+          "why": "Cátodo: aceptación de electrones.",
+          "q": "¿Quién recibe e⁻?",
+          "answer": "Cu²⁺ en el cátodo",
+          "options": [
+            "Cu²⁺ en el cátodo",
+            "Zn²⁺ en ánodo",
+            "Cl⁻ por cable"
+          ],
+          "explain": "Cu²⁺ + 2 e⁻ → Cu."
+        },
+        {
+          "what": "Compensa carga",
+          "why": "El puente salino transporta iones, no electrones.",
+          "q": "¿Qué necesidad resuelve el puente?",
+          "answer": "Mantener la electroneutralidad",
+          "options": [
+            "Mantener la electroneutralidad",
+            "Hacer llegar electrones al ánodo",
+            "Crear átomos nuevos"
+          ],
+          "explain": "La reacción se frenaría si se acumularan cargas."
+        }
+      ],
+      "final": "Cable: e⁻; puente: iones; ánodo oxidación, cátodo reducción.",
+      "check": "Dibuja ambos recipientes y dos caminos diferentes."
+    },
+    {
+      "code": "Q-CER-14",
+      "topic": "CERO",
+      "title": "Leer potenciales como una recta numérica",
+      "level": "Principiante",
+      "statement": "Elegir qué se reduce y calcular el voltaje desde cero.",
+      "concept": "El potencial estándar de reducción E° (en voltios, V) expresa la tendencia de un par redox a ganar electrones frente a una referencia. Los datos se escriben siempre como reducción. En la pila espontánea de dos pares, el mayor E° será cátodo (reducción); el menor será ánodo (oxidación). fem es fuerza electromotriz, diferencia de potencial en circuito abierto en el modelo ideal.",
+      "analogy": "Ordena alturas en una recta numérica: el desnivel es altura alta menos baja. No confundas altura negativa con valor absoluto.",
+      "example": "Zn: −0,76 V; Cu: +0,34 V. Cu es mayor. E° pila=0,34−(−0,76)=1,10 V. Si E°>0, la reacción propuesta es espontánea en estándar.",
+      "board": [
+        "−0,76 V (Zn²⁺/Zn) < +0,34 V (Cu²⁺/Cu)",
+        "Mayor: reducción Cu²⁺ +2e⁻ → Cu",
+        "Menor: invierte Zn → Zn²⁺ +2e⁻",
+        "E° = 0,34 − (−0,76) = 1,10 V"
+      ],
+      "steps": [
+        {
+          "what": "Lee par",
+          "why": "Zn²⁺/Zn es el par oxidado/reducido; tabulado significa reducción.",
+          "q": "¿Cuál es la semirreacción tabulada de Zn?",
+          "answer": "Zn²⁺ + 2 e⁻ → Zn",
+          "options": [
+            "Zn²⁺ + 2 e⁻ → Zn",
+            "Zn → Zn²⁺ + 2 e⁻",
+            "Zn²⁺ → Zn + 2 e⁻"
+          ],
+          "explain": "La tabla da siempre la reducción."
+        },
+        {
+          "what": "Ordena",
+          "why": "Con Fe −0,44 y Cu +0,34, Cu es mayor.",
+          "q": "¿Quién será cátodo?",
+          "answer": "Cu",
+          "options": [
+            "Cu",
+            "Fe",
+            "Ambos"
+          ],
+          "explain": "El mayor potencial de reducción es Cu."
+        },
+        {
+          "what": "Invierte el menor",
+          "why": "El ánodo sufre oxidación.",
+          "q": "¿Qué reacción en ánodo de Fe/Cu?",
+          "answer": "Fe → Fe²⁺ + 2 e⁻",
+          "options": [
+            "Fe → Fe²⁺ + 2 e⁻",
+            "Fe²⁺ + 2 e⁻ → Fe",
+            "Cu → Cu²⁺ + 2 e⁻"
+          ],
+          "explain": "Invertimos solo el par de menor E°."
+        },
+        {
+          "what": "Resta",
+          "why": "E° cátodo menos E° ánodo, con los valores originales.",
+          "q": "0,34−(−0,44) =",
+          "answer": "0,78 V",
+          "options": [
+            "0,78 V",
+            "−0,10 V",
+            "−0,78 V"
+          ],
+          "explain": "Restar negativo suma."
+        },
+        {
+          "what": "Interpreta",
+          "why": "E°>0 en estándar indica ΔG°<0.",
+          "q": "¿El proceso Fe/Cu propuesto es espontáneo en condiciones estándar?",
+          "answer": "Sí",
+          "options": [
+            "Sí",
+            "No",
+            "No se puede saber nunca"
+          ],
+          "explain": "La fem estándar es positiva; no significa que la reacción sea rápida."
+        }
+      ],
+      "final": "Mayor → cátodo; menor → ánodo; fem = mayor − menor (no multipliques E°).",
+      "check": "Explica por qué +0,34 es mayor que −0,76 y calcula su diferencia."
+    },
+    {
+      "code": "Q-CER-15",
+      "topic": "CERO",
+      "title": "Qué significa mol y masa molar",
+      "level": "Principiante",
+      "statement": "Pasar entre gramos y moles sin memorizar fórmulas vacías.",
+      "concept": "Un mol es una cantidad de entidades (aprox. 6,022×10²³); como una docena contiene 12, un mol contiene muchísimas. La masa molar M indica cuántos gramos pesan 1 mol (g/mol). Masa m en g, cantidad n en mol. n=m/M y m=n×M. Suma las masas atómicas según la fórmula.",
+      "analogy": "Si una caja contiene 12 huevos y pesa 240 g, 480 g equivalen a 2 cajas. Mol es un tamaño fijo de conjunto, masa molar es el peso por conjunto.",
+      "example": "Con H=1 y O=16 g/mol, M(H₂O)=2×1+16=18 g/mol. 36 g de agua / (18 g/mol)=2 mol.",
+      "board": [
+        "M(H₂O)=2×1+16=18 g/mol",
+        "n=36 g÷18 g/mol=2 mol",
+        "m=0,5 mol×18 g/mol=9 g"
+      ],
+      "steps": [
+        {
+          "what": "Lee masa molar",
+          "why": "M del carbono aproximada 12 g/mol.",
+          "q": "¿Cuánto pesan 2 mol de C?",
+          "answer": "24 g",
+          "options": [
+            "24 g",
+            "6 g",
+            "12 g"
+          ],
+          "explain": "2×12=24 g."
+        },
+        {
+          "what": "Calcula M",
+          "why": "CO₂ tiene 1 C y 2 O.",
+          "q": "Si C=12 y O=16, M(CO₂)=",
+          "answer": "44 g/mol",
+          "options": [
+            "44 g/mol",
+            "28 g/mol",
+            "56 g/mol"
+          ],
+          "explain": "12+2×16=44."
+        },
+        {
+          "what": "Convierte m a n",
+          "why": "Divide gramos entre g/mol.",
+          "q": "88 g de CO₂ son…",
+          "answer": "2 mol",
+          "options": [
+            "2 mol",
+            "44 mol",
+            "0,5 mol"
+          ],
+          "explain": "88÷44=2 mol."
+        },
+        {
+          "what": "Convierte n a m",
+          "why": "Multiplica mol por g/mol.",
+          "q": "0,25 mol de CO₂ pesan…",
+          "answer": "11 g",
+          "options": [
+            "11 g",
+            "176 g",
+            "0,25 g"
+          ],
+          "explain": "0,25×44=11."
+        }
+      ],
+      "final": "n=m/M y m=nM. El resultado depende de la sustancia y sus unidades.",
+      "check": "Calcula cuántos mol hay en 54 g de agua (3 mol)."
+    },
+    {
+      "code": "Q-CER-16",
+      "topic": "CERO",
+      "title": "Proporciones y gases: regla de tres",
+      "level": "Principiante",
+      "statement": "Leer coeficientes como cantidades de mol y convertir a litros.",
+      "concept": "Los coeficientes de una ecuación ajustada dan relaciones en moles, no directamente en gramos. En condiciones normales escolares (0 °C, 1 atm), 1 mol ideal de gas ocupa unos 22,4 L. Para otras condiciones, PV=nRT. P en atm, V en L, T en kelvin (°C+273,15), R=0,082 L·atm/(mol·K).",
+      "analogy": "Una receta para dos raciones se duplica para cuatro. Los coeficientes son raciones químicas en moles.",
+      "example": "2 H₂ + O₂ → 2 H₂O. Por cada 2 mol H₂, 1 mol O₂. Si tengo 4 mol H₂ necesito 4×1/2=2 mol O₂; en CN 2×22,4=44,8 L.",
+      "board": [
+        "Dato → moles → razón coeficientes → unidad pedida",
+        "4 mol H₂ × (1 mol O₂ / 2 mol H₂) = 2 mol O₂",
+        "V=2×22,4=44,8 L",
+        "Si T=25 °C → 298,15 K; V=nRT/P"
+      ],
+      "steps": [
+        {
+          "what": "Lee relación",
+          "why": "Coeficientes 2:1 indican 2 mol H₂ por 1 mol O₂.",
+          "q": "Por 6 mol H₂, ¿cuántos mol O₂?",
+          "answer": "3 mol",
+          "options": [
+            "3 mol",
+            "12 mol",
+            "6 mol"
+          ],
+          "explain": "6×1/2=3."
+        },
+        {
+          "what": "Convierte CN",
+          "why": "1 mol gas ocupa 22,4 L en CN.",
+          "q": "3 mol O₂ ocupan…",
+          "answer": "67,2 L",
+          "options": [
+            "67,2 L",
+            "7,47 L",
+            "22,4 L"
+          ],
+          "explain": "3×22,4=67,2."
+        },
+        {
+          "what": "Pasa a kelvin",
+          "why": "Suma 273,15; nunca introduzcas °C en PV=nRT.",
+          "q": "27 °C equivale aproximadamente a…",
+          "answer": "300 K",
+          "options": [
+            "300 K",
+            "27 K",
+            "246 K"
+          ],
+          "explain": "27+273,15=300,15."
+        },
+        {
+          "what": "Despeja volumen",
+          "why": "PV=nRT; divide por P.",
+          "q": "Con n=1, R=0,082, T≈300 K y P=1 atm, V≈",
+          "answer": "24,6 L",
+          "options": [
+            "24,6 L",
+            "0,082 L",
+            "300 L"
+          ],
+          "explain": "1×0,082×300/1=24,6 L."
+        }
+      ],
+      "final": "Usa moles como puente y después la unidad solicitada.",
+      "check": "Explica la diferencia entre usar 22,4 L/mol y PV=nRT."
+    },
+    {
+      "code": "Q-CER-17",
+      "topic": "CERO",
+      "title": "Porcentajes, pureza y rendimiento",
+      "level": "Principiante",
+      "statement": "Entender una fracción y decidir si multiplicar o dividir.",
+      "concept": "Un porcentaje es una parte por cada cien. 21%=0,21. Si conoces un total, multiplica por la fracción para obtener una parte. Si conoces la parte y buscas el total, divide por la fracción. Rendimiento (%)=cantidad real/cantidad teórica×100. Conversión es fracción de reactivo consumido; solo cuando el enunciado lo equipara al rendimiento calculamos sobrante así.",
+      "analogy": "En 100 L de aire escolar hay 21 L de oxígeno. Si necesitas 21 L de O₂, precisas los 100 L de aire.",
+      "example": "Necesitas 11,2 L de O₂: aire=11,2/0,21=53,33 L. Si se consume 57%, queda 43%: 11,2×0,43=4,816 L.",
+      "board": [
+        "21%=21/100=0,21",
+        "parte=total×fracción",
+        "total=parte/fracción",
+        "resto=total×(1−fracción)"
+      ],
+      "steps": [
+        {
+          "what": "Pasa porcentaje a decimal",
+          "why": "Divide entre 100.",
+          "q": "57% es…",
+          "answer": "0,57",
+          "options": [
+            "0,57",
+            "57",
+            "5,7"
+          ],
+          "explain": "57/100=0,57."
+        },
+        {
+          "what": "Calcula parte",
+          "why": "Aire: de 100 L, 21% es O₂.",
+          "q": "O₂ en 50 L de aire",
+          "answer": "10,5 L",
+          "options": [
+            "10,5 L",
+            "238 L",
+            "21 L"
+          ],
+          "explain": "50×0,21=10,5."
+        },
+        {
+          "what": "Busca total",
+          "why": "Ya tienes la parte O₂, divide por su fracción.",
+          "q": "Para 21 L de O₂, ¿aire?",
+          "answer": "100 L",
+          "options": [
+            "100 L",
+            "4,41 L",
+            "21 L"
+          ],
+          "explain": "21/0,21=100."
+        },
+        {
+          "what": "Calcula resto",
+          "why": "Si consumo 57%, queda 43%.",
+          "q": "O₂ restante de 10 L iniciales",
+          "answer": "4,3 L",
+          "options": [
+            "4,3 L",
+            "5,7 L",
+            "0,43 L"
+          ],
+          "explain": "10×0,43=4,3."
+        }
+      ],
+      "final": "Parte = total×fracción; total = parte÷fracción; resto = inicial×(1−fracción consumida).",
+      "check": "Decide la operación para pasar de O₂ necesario a aire necesario."
+    },
+    {
+      "code": "Q-CER-18",
+      "topic": "CERO",
+      "title": "Corriente, carga y electrólisis",
+      "level": "Principiante",
+      "statement": "Entender unidades eléctricas y calcular sin conceptos eléctricos previos.",
+      "concept": "Corriente eléctrica I (amperios, A) es carga por segundo: 1 A=1 C/s. Carga Q en culombios (C), tiempo t en segundos: Q=I×t. F ≈ 96485 C por mol de electrones. Electrólisis usa una fuente eléctrica para forzar una reacción no espontánea; ánodo oxidación (+), cátodo reducción (−), al contrario de los signos de la pila galvánica.",
+      "analogy": "Como litros por segundo en una manguera: flujo × tiempo = total. Aquí no fluye agua, se transfiere carga.",
+      "example": "A 2 A durante 30 min: 30×60=1800 s; Q=2×1800=3600 C. n(e⁻)=3600/96485≈0,03731 mol. Cu²⁺ requiere 2 e⁻ por Cu; n(Cu)=0,01866 mol.",
+      "board": [
+        "1 min=60 s, 1 h=3600 s",
+        "Q=I×t",
+        "n(e⁻)=Q/F",
+        "Cu²⁺+2e⁻→Cu: n(Cu)=n(e⁻)/2"
+      ],
+      "steps": [
+        {
+          "what": "Convierte unidades",
+          "why": "Usa siempre segundos con amperios.",
+          "q": "10 min equivalen a…",
+          "answer": "600 s",
+          "options": [
+            "600 s",
+            "10 s",
+            "3600 s"
+          ],
+          "explain": "10×60=600."
+        },
+        {
+          "what": "Carga eléctrica",
+          "why": "2 C por segundo durante 600 s.",
+          "q": "Q si I=2 A",
+          "answer": "1200 C",
+          "options": [
+            "1200 C",
+            "300 C",
+            "602 C"
+          ],
+          "explain": "Q=2×600."
+        },
+        {
+          "what": "Moles e⁻",
+          "why": "F convierte mol e⁻ a culombios; divide para invertir.",
+          "q": "96485 C equivalen a…",
+          "answer": "1 mol e⁻",
+          "options": [
+            "1 mol e⁻",
+            "96485 mol e⁻",
+            "2 mol e⁻"
+          ],
+          "explain": "Q/F=1."
+        },
+        {
+          "what": "Relación de e⁻",
+          "why": "Al³⁺ + 3 e⁻ → Al.",
+          "q": "Si hay 6 mol e⁻, ¿mol Al?",
+          "answer": "2 mol",
+          "options": [
+            "2 mol",
+            "18 mol",
+            "6 mol"
+          ],
+          "explain": "6/3=2."
+        },
+        {
+          "what": "Signos",
+          "why": "En electrólisis fuente negativa entrega e⁻ al cátodo.",
+          "q": "¿Cátodo de electrólisis?",
+          "answer": "Reducción, negativo",
+          "options": [
+            "Reducción, negativo",
+            "Oxidación, positivo",
+            "Reducción, positivo"
+          ],
+          "explain": "Cátodo siempre reducción; signo depende del tipo de celda."
+        }
+      ],
+      "final": "Para electrólisis: unidades → Q → mol e⁻ → mol metal → gramos.",
+      "check": "Diferencia cátodo de pila (+) y de electrólisis (−)."
+    },
+    {
+      "code": "Q-CER-19",
+      "topic": "CERO",
+      "title": "Carbono, enlaces y fórmula semidesarrollada",
+      "level": "Principiante",
+      "statement": "Leer y construir cadenas orgánicas desde cero.",
+      "concept": "El carbono suele formar cuatro enlaces covalentes: enlace simple cuenta 1, doble 2, triple 3. Un guion indica enlace simple. CH₃ significa carbono con tres H; CH₂, dos H; CH, un H. En cadenas simples, cada C completa cuatro enlaces; paréntesis indica ramificación.",
+      "analogy": "Un carbono tiene cuatro plazas de enlace. Cada línea o H ocupa una plaza; doble línea ocupa dos. No se trata de cuatro cargas.",
+      "example": "CH₃–CH₂–CH₃ es propano: C₃H₈. CH₃–CH(CH₃)–CH₃ es una cadena ramificada de 4 C (C₄H₁₀).",
+      "board": [
+        "C necesita cuatro enlaces",
+        "CH₃–CH₂–CH₃: 3 carbonos; H=3+2+3=8",
+        "CH₃–CH(CH₃)–CH₃: rama CH₃ en C2",
+        "CH₂=CH₂: 2 C, 4 H, doble enlace"
+      ],
+      "steps": [
+        {
+          "what": "Cuenta enlaces",
+          "why": "El C terminal CH₃ está unido a 3 H y a otro C.",
+          "q": "En CH₃–CH₃, ¿cuántos enlaces tiene cada C?",
+          "answer": "4",
+          "options": [
+            "4",
+            "3",
+            "2"
+          ],
+          "explain": "Tres C−H y un C−C."
+        },
+        {
+          "what": "Cuenta C",
+          "why": "Cada símbolo C ocupa un carbono.",
+          "q": "En CH₃–CH₂–CH₃, ¿cuántos C?",
+          "answer": "3",
+          "options": [
+            "3",
+            "8",
+            "2"
+          ],
+          "explain": "Hay tres grupos con C."
+        },
+        {
+          "what": "Cuenta H",
+          "why": "Suma los subíndices de H.",
+          "q": "Fórmula molecular del propano",
+          "answer": "C₃H₈",
+          "options": [
+            "C₃H₈",
+            "C₃H₆",
+            "C₂H₈"
+          ],
+          "explain": "3+2+3=8."
+        },
+        {
+          "what": "Lee ramificación",
+          "why": "El CH₃ entre paréntesis es una rama del CH.",
+          "q": "Carbonos en CH₃–CH(CH₃)–CH₃",
+          "answer": "4",
+          "options": [
+            "4",
+            "3",
+            "5"
+          ],
+          "explain": "Tres de la cadena y uno de la rama."
+        },
+        {
+          "what": "Doble enlace",
+          "why": "Dos enlaces C=C; quedan dos H en cada C.",
+          "q": "Fórmula molecular de CH₂=CH₂",
+          "answer": "C₂H₄",
+          "options": [
+            "C₂H₄",
+            "C₂H₆",
+            "CH₄"
+          ],
+          "explain": "2+2=4 H."
+        }
+      ],
+      "final": "Cuenta C, completa cuatro enlaces y suma H.",
+      "check": "Dibuja una cadena de 4 C y una rama metilo."
+    },
+    {
+      "code": "Q-CER-20",
+      "topic": "CERO",
+      "title": "Nombres orgánicos: prefijos, grupo funcional y número",
+      "level": "Principiante",
+      "statement": "Leer nombres como 3-metilpentan-2-ol.",
+      "concept": "Prefijos por cadena principal: met-1, et-2, prop-3, but-4, pent-5, hex-6. Enlace simple -an-, doble -en-. Grupos: alcohol –OH (-ol), cetona –CO– (-ona), aldehído –CHO (-al), carboxilo –COOH (ácido -oico), éter –O–, éster –COO–, amino –NH₂. Elige la cadena que contenga el grupo principal; numera para darle el menor localizador permitido.",
+      "analogy": "La nomenclatura funciona como una dirección: tamaño de calle, número de casa, tipo de edificio y anexos.",
+      "example": "CH₃–CH(OH)–CH(CH₃)–CH₂–CH₃. Cadena con OH de 5 C; OH en C2, rama CH₃ en C3. 3-metilpentan-2-ol.",
+      "board": [
+        "met 1 | et 2 | prop 3 | but 4 | pent 5 | hex 6",
+        "CH₃–CH(OH)–CH₃: propan-2-ol",
+        "–COOH = ácido; –CHO = aldehído",
+        "3-metilpentan-2-ol: C3 rama y C2 OH"
+      ],
+      "steps": [
+        {
+          "what": "Prefijo",
+          "why": "Pent- significa cinco carbonos en cadena principal.",
+          "q": "¿Qué prefijo corresponde a 6 carbonos?",
+          "answer": "Hex-",
+          "options": [
+            "Hex-",
+            "Pent-",
+            "Hept-"
+          ],
+          "explain": "Hex- = seis."
+        },
+        {
+          "what": "Grupo",
+          "why": "Un alcohol tiene OH en C saturado; carboxilo COOH es otro grupo.",
+          "q": "CH₃–CH₂OH es…",
+          "answer": "Alcohol",
+          "options": [
+            "Alcohol",
+            "Aldehído",
+            "Cetona"
+          ],
+          "explain": "Contiene –OH alcohólico."
+        },
+        {
+          "what": "Numera",
+          "why": "Cuenta desde el extremo más próximo al grupo principal.",
+          "q": "CH₃–CH(OH)–CH₂–CH₃ se llama…",
+          "answer": "Butan-2-ol",
+          "options": [
+            "Butan-2-ol",
+            "Butan-3-ol",
+            "Butanal"
+          ],
+          "explain": "4 C y OH localizador 2, que es menor que 3."
+        },
+        {
+          "what": "Lee rama",
+          "why": "Metil es rama CH₃.",
+          "q": "En 3-metilpentan-2-ol, ¿posición de la rama?",
+          "answer": "3",
+          "options": [
+            "3",
+            "2",
+            "5"
+          ],
+          "explain": "3-metil indica la posición C3."
+        },
+        {
+          "what": "Reconoce ácido",
+          "why": "COOH es carboxilo y su C cuenta como C1.",
+          "q": "Ácido etanoico, fórmula",
+          "answer": "CH₃–COOH",
+          "options": [
+            "CH₃–COOH",
+            "CH₃–CHO",
+            "CH₃–OH"
+          ],
+          "explain": "Et- indica 2 C; COOH es ácido."
+        }
+      ],
+      "final": "Identifica grupo, cadena, numera, ramas, sufijo.",
+      "check": "Reconoce OH, COOH, CHO, CO y O entre carbonos."
+    },
+    {
+      "code": "Q-CER-21",
+      "topic": "CERO",
+      "title": "Isómeros: misma fórmula, distinto dibujo",
+      "level": "Principiante",
+      "statement": "Distinguir cadena, posición y función sin memorizar nombres.",
+      "concept": "Isómeros constitucionales tienen la misma fórmula molecular y distinta conectividad. Isomería de cadena: cambia el esqueleto de C; de posición: mismo esqueleto y grupo, cambia lugar; de función: cambia el grupo funcional. No son isómeros si sus fórmulas moleculares difieren.",
+      "analogy": "Las mismas piezas de construcción se pueden montar de maneras distintas.",
+      "example": "CH₃–CH₂–OH y CH₃–O–CH₃ tienen C₂H₆O; el primero es alcohol, el segundo éter: isomería de función.",
+      "board": [
+        "Cuenta todos los C, H, O, N…",
+        "Fórmulas diferentes → no isómeros",
+        "Misma fórmula: compara cadena, posición, grupo",
+        "C₂H₆O: etanol / dimetiléter"
+      ],
+      "steps": [
+        {
+          "what": "Compara fórmula",
+          "why": "Los dos deben contener idénticas cantidades de cada elemento.",
+          "q": "CH₄ y C₂H₆, ¿isómeros?",
+          "answer": "No",
+          "options": [
+            "No",
+            "Sí, de cadena",
+            "Sí, de función"
+          ],
+          "explain": "Diferente cantidad de C y H."
+        },
+        {
+          "what": "Posición",
+          "why": "Butan-1-ol y butan-2-ol tienen misma cadena y OH en lugar diferente.",
+          "q": "Tipo de isomería",
+          "answer": "Posición",
+          "options": [
+            "Posición",
+            "Función",
+            "Cadena"
+          ],
+          "explain": "Cambia la posición del OH."
+        },
+        {
+          "what": "Cadena",
+          "why": "Butan-1-ol y 2-metilpropan-1-ol: mismos átomos, distinta rama.",
+          "q": "Tipo",
+          "answer": "Cadena",
+          "options": [
+            "Cadena",
+            "Posición",
+            "Función"
+          ],
+          "explain": "Cambia el esqueleto carbonado."
+        },
+        {
+          "what": "Función",
+          "why": "Etanol y dimetiléter tienen distinta función.",
+          "q": "Tipo",
+          "answer": "Función",
+          "options": [
+            "Función",
+            "Cadena",
+            "Posición"
+          ],
+          "explain": "Alcohol frente a éter."
+        }
+      ],
+      "final": "Primero fórmula; luego verifica qué cambia.",
+      "check": "Explica por qué etanol y dimetiléter son isómeros."
+    },
+    {
+      "code": "Q-CER-22",
+      "topic": "CERO",
+      "title": "Reacciones orgánicas: cuatro patrones básicos",
+      "level": "Principiante",
+      "statement": "Distinguir adición, eliminación, esterificación y reducción.",
+      "concept": "Adición: un doble enlace se abre y entran átomos. Eliminación: se retiran grupos y se forma doble enlace. Esterificación: ácido carboxílico + alcohol → éster + agua (equilibrio). Reducción de COOH con un reductor apropiado da usualmente un alcohol primario. Markovnikov y Záitsev orientan productos mayoritarios en situaciones habituales, no son leyes sin excepciones.",
+      "analogy": "Como reparar un dibujo: cuál enlace desaparece, cuál aparece y qué grupos se conservan. Cuenta C para no perder ramas.",
+      "example": "CH₂=CH₂ + HBr → CH₃–CH₂Br (adición). CH₃CH₂OH → CH₂=CH₂ + H₂O (eliminación, condiciones ácidas apropiadas); CH₃COOH + CH₃OH ⇌ CH₃COOCH₃ + H₂O (esterificación).",
+      "board": [
+        "C=C + HBr → C–C con H y Br añadidos",
+        "Alcohol → alqueno + H₂O",
+        "COOH + HO–R ⇌ COO–R + H₂O",
+        "COOH → CH₂OH (reducción completa)"
+      ],
+      "steps": [
+        {
+          "what": "Adición",
+          "why": "En un alqueno se rompe el enlace π y entran H y Br.",
+          "q": "CH₂=CH₂ + HBr →",
+          "answer": "CH₃–CH₂Br",
+          "options": [
+            "CH₃–CH₂Br",
+            "CH₂=CH₂ + H₂O",
+            "CH₃–COOH"
+          ],
+          "explain": "Los dos C del doble enlace reciben un átomo cada uno."
+        },
+        {
+          "what": "Eliminación",
+          "why": "Saldrá agua y aparece doble enlace.",
+          "q": "Etanol → ¿qué producto orgánico?",
+          "answer": "Eteno",
+          "options": [
+            "Eteno",
+            "Etano",
+            "Ácido etanoico"
+          ],
+          "explain": "Se forma CH₂=CH₂."
+        },
+        {
+          "what": "Esterificación",
+          "why": "El carboxilo del ácido se une al grupo del alcohol.",
+          "q": "Ácido etanoico + metanol →",
+          "answer": "Etanoato de metilo + agua",
+          "options": [
+            "Etanoato de metilo + agua",
+            "Etano + agua",
+            "Metano + O₂"
+          ],
+          "explain": "El éster es CH₃COOCH₃."
+        },
+        {
+          "what": "Reducción",
+          "why": "Con reductor apropiado, COOH pasa a CH₂OH.",
+          "q": "Producto habitual de reducir CH₃COOH",
+          "answer": "CH₃CH₂OH",
+          "options": [
+            "CH₃CH₂OH",
+            "CH₃COOH",
+            "CH₂=CH₂"
+          ],
+          "explain": "Se obtiene etanol en reducción completa."
+        }
+      ],
+      "final": "Busca patrón, conserva carbonos, escribe producto y tipo.",
+      "check": "Clasifica las cuatro reacciones con tus palabras."
+    },
+    {
+      "code": "Q-CER-23",
+      "topic": "CERO",
+      "title": "Formulación inorgánica: sales, oxoácidos y peróxidos",
+      "level": "Principiante",
+      "statement": "Leer y reconstruir las cinco sustancias inorgánicas del examen.",
+      "concept": "Un oxoácido contiene H, un elemento central y O. En la nomenclatura tradicional, el estado menor de una pareja suele terminar en -oso y el mayor en -ico: H₃AsO₃ (As +3) ácido arsenioso; H₃AsO₄ (As +5) ácido arsénico. Para cloro son HClO hipocloroso, HClO₂ cloroso, HClO₃ clórico y HClO₄ perclórico. Las sales combinan cationes y aniones para que la carga total sea 0. En peróxido H₂O₂ el O tiene número −1, excepción a la regla habitual.",
+      "analogy": "Imagina la sal como un paquete de cargos positivos y negativos que debe sumar cero. El nombre del ácido te indica la familia; no existe una regla suficiente para deducir todos los oxoácidos sin conocer la familia.",
+      "example": "KMnO₄: K⁺ aporta +1 y MnO₄⁻ aporta −1, así que se unen 1:1. En K₂Cr₂O₇, dos K⁺ compensan Cr₂O₇²⁻. HClO tiene Cl +1, es ácido hipocloroso.",
+      "board": [
+        "K⁺ + MnO₄⁻ → KMnO₄ (+1−1=0)",
+        "2 K⁺ + Cr₂O₇²⁻ → K₂Cr₂O₇",
+        "H₃AsO₃: As +3; H₃AsO₄: As +5",
+        "H₂O₂: O −1; H₂O: O −2"
+      ],
+      "steps": [
+        {
+          "what": "Sal neutra",
+          "why": "K⁺ y MnO₄⁻ tienen cargas opuestas de igual valor.",
+          "q": "Fórmula de permanganato de potasio",
+          "answer": "KMnO₄",
+          "options": [
+            "KMnO₄",
+            "K₂MnO₄",
+            "KMnO₂"
+          ],
+          "explain": "Los iones son K⁺ y MnO₄⁻, proporción 1:1."
+        },
+        {
+          "what": "Compensa carga",
+          "why": "Cr₂O₇²⁻ necesita dos cargas positivas de K⁺.",
+          "q": "Fórmula del dicromato de potasio",
+          "answer": "K₂Cr₂O₇",
+          "options": [
+            "K₂Cr₂O₇",
+            "KCr₂O₇",
+            "KCrO₄"
+          ],
+          "explain": "Dos potasios por dicromato: +2−2=0."
+        },
+        {
+          "what": "Relaciona nombre y número",
+          "why": "H₃AsO₃ tiene As +3; H₃AsO₄ tiene As +5.",
+          "q": "Ácido arsenioso",
+          "answer": "H₃AsO₃",
+          "options": [
+            "H₃AsO₃",
+            "H₃AsO₄",
+            "HClO"
+          ],
+          "explain": "-oso corresponde al menor estado de esta pareja."
+        },
+        {
+          "what": "Cloro",
+          "why": "HClO se denomina ácido hipocloroso (Cl +1).",
+          "q": "¿Nombre de HClO?",
+          "answer": "Ácido hipocloroso",
+          "options": [
+            "Ácido hipocloroso",
+            "Ácido clórico",
+            "Ácido arsénico"
+          ],
+          "explain": "Hipo-...-oso corresponde al estado menor de la serie dada."
+        },
+        {
+          "what": "Excepción",
+          "why": "En H₂O₂ los dos O valen −1 y los H +1.",
+          "q": "Peróxido de hidrógeno",
+          "answer": "H₂O₂",
+          "options": [
+            "H₂O₂",
+            "H₂O",
+            "HClO"
+          ],
+          "explain": "2(+1)+2(−1)=0."
+        }
+      ],
+      "final": "Practica estas fórmulas concretas del examen: H₃AsO₃, H₃AsO₄, HClO, H₂O₂, KMnO₄ y K₂Cr₂O₇.",
+      "check": "Nombra H₃AsO₃ y HClO; escribe permanganato de potasio y peróxido de hidrógeno."
+    },
     {
       "code": "Q-BAS-01",
       "topic": "BAS",
@@ -2060,5 +3710,328 @@ window.MAER = {
       ],
       "final": "Fem formal 0,27 V; ΔG° negativa al usar los valores dados. El E del par MnO₂/Mn²⁺ depende del pH."
     }
+  ],
+  "prereqs": {
+    "CERO": [],
+    "BAS": [
+      "Q-CER-01",
+      "Q-CER-02",
+      "Q-CER-03",
+      "Q-CER-04",
+      "Q-CER-06",
+      "Q-CER-08",
+      "Q-CER-09"
+    ],
+    "ACI": [
+      "Q-CER-02",
+      "Q-CER-03",
+      "Q-CER-04",
+      "Q-CER-05",
+      "Q-CER-06",
+      "Q-CER-07",
+      "Q-CER-08",
+      "Q-CER-09",
+      "Q-CER-10",
+      "Q-CER-11"
+    ],
+    "BASICO": [
+      "Q-CER-07",
+      "Q-CER-10",
+      "Q-CER-11",
+      "Q-CER-12"
+    ],
+    "PIL": [
+      "Q-CER-01",
+      "Q-CER-03",
+      "Q-CER-04",
+      "Q-CER-06",
+      "Q-CER-07",
+      "Q-CER-08",
+      "Q-CER-10",
+      "Q-CER-13",
+      "Q-CER-14"
+    ],
+    "EVA": [
+      "Q-CER-08",
+      "Q-CER-10",
+      "Q-CER-13",
+      "Q-CER-14"
+    ],
+    "EST": [
+      "Q-CER-02",
+      "Q-CER-05",
+      "Q-CER-06",
+      "Q-CER-15",
+      "Q-CER-16",
+      "Q-CER-17"
+    ],
+    "ELE": [
+      "Q-CER-03",
+      "Q-CER-08",
+      "Q-CER-10",
+      "Q-CER-15",
+      "Q-CER-18"
+    ],
+    "ORG": [
+      "Q-CER-01",
+      "Q-CER-02",
+      "Q-CER-19",
+      "Q-CER-20",
+      "Q-CER-21",
+      "Q-CER-23"
+    ],
+    "REA": [
+      "Q-CER-19",
+      "Q-CER-20",
+      "Q-CER-21",
+      "Q-CER-22"
+    ],
+    "SIM": [
+      "Q-CER-01",
+      "Q-CER-02",
+      "Q-CER-03",
+      "Q-CER-04",
+      "Q-CER-05",
+      "Q-CER-06",
+      "Q-CER-07",
+      "Q-CER-08",
+      "Q-CER-09",
+      "Q-CER-10",
+      "Q-CER-11",
+      "Q-CER-12",
+      "Q-CER-13",
+      "Q-CER-14",
+      "Q-CER-15",
+      "Q-CER-16",
+      "Q-CER-17",
+      "Q-CER-18",
+      "Q-CER-19",
+      "Q-CER-20",
+      "Q-CER-21",
+      "Q-CER-22",
+      "Q-CER-23"
+    ]
+  },
+  "routes": [
+    {
+      "id": "pila",
+      "title": "Prioridad del alumno · pilas",
+      "description": "De átomo y carga hasta la primera pila y potenciales. Recorre solo lo que todavía no comprendes.",
+      "codes": [
+        "Q-CER-01",
+        "Q-CER-02",
+        "Q-CER-03",
+        "Q-CER-04",
+        "Q-CER-06",
+        "Q-CER-07",
+        "Q-CER-08",
+        "Q-CER-10",
+        "Q-CER-13",
+        "Q-CER-14",
+        "Q-PIL-01",
+        "Q-PIL-02",
+        "Q-PIL-03",
+        "Q-EVA-01",
+        "Q-EVA-03"
+      ]
+    },
+    {
+      "id": "redox",
+      "title": "Redox de principio a fin",
+      "description": "Ajuste ordinario, números de oxidación, ion-electrón en ácido y básico.",
+      "codes": [
+        "Q-CER-01",
+        "Q-CER-02",
+        "Q-CER-03",
+        "Q-CER-04",
+        "Q-CER-05",
+        "Q-CER-06",
+        "Q-CER-07",
+        "Q-CER-08",
+        "Q-CER-09",
+        "Q-CER-10",
+        "Q-CER-11",
+        "Q-CER-12",
+        "Q-BAS-02",
+        "Q-ACI-01",
+        "Q-ACI-02",
+        "Q-BASICO-01",
+        "Q-BASICO-02"
+      ]
+    },
+    {
+      "id": "calculo",
+      "title": "Cálculos y electrólisis",
+      "description": "Desde gramos, moles y unidades hasta gases, rendimiento, carga y deposición.",
+      "codes": [
+        "Q-CER-02",
+        "Q-CER-03",
+        "Q-CER-05",
+        "Q-CER-06",
+        "Q-CER-08",
+        "Q-CER-10",
+        "Q-CER-15",
+        "Q-CER-16",
+        "Q-CER-17",
+        "Q-CER-18",
+        "Q-EST-03",
+        "Q-EST-01",
+        "Q-EST-02",
+        "Q-ELE-02",
+        "Q-ELE-01"
+      ]
+    },
+    {
+      "id": "organica",
+      "title": "Orgánica desde cero",
+      "description": "Carbonos, enlaces, lectura de nombres, isomerías y reacciones.",
+      "codes": [
+        "Q-CER-01",
+        "Q-CER-02",
+        "Q-CER-04",
+        "Q-CER-19",
+        "Q-CER-20",
+        "Q-CER-21",
+        "Q-CER-22",
+        "Q-CER-23",
+        "Q-ORG-01",
+        "Q-ORG-04",
+        "Q-ORG-02",
+        "Q-ORG-03",
+        "Q-REA-01",
+        "Q-REA-02",
+        "Q-REA-03",
+        "Q-REA-04"
+      ]
+    }
+  ],
+  "introductions": {
+    "BAS": "No tienes que adivinar: leerás los números de una fórmula, harás una suma con signo y decidirás quién entrega o recibe electrones. El signo pequeño arriba es carga. El número de oxidación es una cuenta formal; no siempre es una carga real.",
+    "ACI": "Vamos a partir la reacción en dos mitades. Deja los elementos centrales iguales primero; añade agua para igualar oxígeno, H⁺ para igualar hidrógeno y electrones para que la carga coincida. No cambies subíndices. Une las mitades solo al final.",
+    "BASICO": "OH⁻ se lee ion hidróxido. Primero haz la misma receta del medio ácido; después pon OH⁻ a ambos lados, forma agua y tacha el agua que se repite. No es una nueva química: es conservar el balance.",
+    "PIL": "Una pila tiene dos recipientes, dos electrodos, un cable para electrones y un puente para iones. Los valores que te dan se leen como números con signo: el mayor acepta electrones. El menor los cede. Calcularemos una resta.",
+    "EVA": "El enunciado ya da voltios. Decide qué ion acepta electrones y qué metal los entrega; calcula E° con los dos valores de tabla originales. Si te piden recubrimiento, propones que el ion se convierte en metal y compruebas el signo.",
+    "EST": "Los gramos no se comparan directamente con los coeficientes de la reacción. Convierte a moles (cantidad de partículas), usa una regla de tres y vuelve a gramos o litros. Escribe las unidades en cada línea.",
+    "ELE": "Un amperio es un culombio de carga por segundo. El ejercicio pide cantidad o tiempo. Convierte unidades, usa Q=I×t, pasa carga a moles de electrones y relaciona con el metal. Los electrones de la semirreacción indican la proporción.",
+    "ORG": "Un compuesto orgánico se representa como una cadena de carbonos. Cada carbono suele tener cuatro enlaces. Localiza primero el grupo que manda (OH, COOH, CHO, CO…), cuenta carbonos, numera y después nombra.",
+    "REA": "No memorices dibujos completos: identifica el grupo que cambia, mira qué pierde o gana la molécula y conserva todos los demás carbonos. Escribe reactivos y productos y pon nombre al tipo de reacción."
+  },
+  "glossary": [
+    [
+      "Átomo",
+      "Unidad de un elemento: protones, neutrones y electrones."
+    ],
+    [
+      "Elemento",
+      "Tipo de átomo definido por su número de protones."
+    ],
+    [
+      "Molécula",
+      "Grupo de átomos enlazados."
+    ],
+    [
+      "Ion",
+      "Átomo o grupo con carga neta."
+    ],
+    [
+      "Catión / anión",
+      "Ion positivo / ion negativo."
+    ],
+    [
+      "Electrón (e⁻)",
+      "Partícula de carga negativa."
+    ],
+    [
+      "Subíndice",
+      "Número pequeño abajo: cantidad de átomos o grupos."
+    ],
+    [
+      "Coeficiente",
+      "Número delante de fórmula: multiplica toda la fórmula."
+    ],
+    [
+      "Superíndice",
+      "Número y signo arriba: carga del ion."
+    ],
+    [
+      "Reactivos / productos",
+      "Antes / después de la flecha."
+    ],
+    [
+      "Semirreacción",
+      "Mitad de una reacción redox."
+    ],
+    [
+      "Oxidación / reducción",
+      "Pérdida / ganancia de electrones."
+    ],
+    [
+      "Reductor / oxidante",
+      "Dona / acepta electrones."
+    ],
+    [
+      "N.º oxidación",
+      "Asignación formal para contabilizar cambios de electrones."
+    ],
+    [
+      "Electrodo",
+      "Conductor donde tiene lugar una semirreacción."
+    ],
+    [
+      "Ánodo / cátodo",
+      "Oxidación / reducción; los signos dependen del tipo de celda."
+    ],
+    [
+      "Puente salino",
+      "Camino de iones para conservar electroneutralidad."
+    ],
+    [
+      "Potencial E°",
+      "Potencial estándar de reducción, voltios."
+    ],
+    [
+      "fem",
+      "Fuerza electromotriz: diferencia de potencial en circuito abierto ideal."
+    ],
+    [
+      "Espontáneo",
+      "Favorable termodinámicamente; no implica rapidez."
+    ],
+    [
+      "MCM",
+      "Mínimo común múltiplo, iguala electrones."
+    ],
+    [
+      "Mol",
+      "Cantidad de entidades: aproximadamente 6,022×10²³ por mol."
+    ],
+    [
+      "Masa molar",
+      "Gramos que corresponden a un mol (g/mol)."
+    ],
+    [
+      "CN",
+      "0 °C, 1 atm en la convención del examen; 22,4 L/mol ideal."
+    ],
+    [
+      "F",
+      "Constante de Faraday, aproximadamente 96485 C/mol e⁻."
+    ],
+    [
+      "Grupo funcional",
+      "Parte de una molécula que determina propiedades y reactividad."
+    ],
+    [
+      "Isómeros",
+      "Misma fórmula molecular, diferente estructura."
+    ],
+    [
+      "Acuoso (aq)",
+      "Disuelto en agua."
+    ],
+    [
+      "H⁺ / OH⁻",
+      "Ion hidrógeno (abreviado en agua) / ion hidróxido."
+    ]
   ]
 };

@@ -1,47 +1,61 @@
-ACADEMIA TESERACTO · QUÍMICA · COMBO MAER v1.0
+ACADEMIA TESERACTO · QUÍMICA · COMBO MAER v2.0 — CERO ABSOLUTO
 2.º Bachillerato · Global 1.ª evaluación · 1 de diciembre de 2026
 
-1. Qué contiene:
-   PDF/Cuaderno_academia_Quimica.pdf — 2 páginas, 90 min, imprimir.
-   PDF/Deberes_Quimica.pdf — 3 páginas, prácticas y simulacro sobre 10.
-   PDF/Guia_digital_MAER_Quimica.pdf — 11 páginas, índice navegable, 3 sesiones.
-   PDF/Solucionario_docente_Quimica.pdf — 10 páginas, claves y rúbrica.
-   SUBIR_A_GITHUB/ — portal completo, raíz + combo global de 2.º Bach.
-   El solucionario docente no está en la carpeta pública.
+Esta versión sustituye a la v1.0: no presupone conocimientos de química.
+No se pretende cubrir todo el examen desde cero en 90 minutos.
+La prioridad inicial es comprender las fórmulas, los electrones, el redox
+y el funcionamiento de una primera pila; la ruta continúa después.
 
-2. Antes de publicar:
-   Descomprimir todo el ZIP. Abrir SUBIR_A_GITHUB/index.html con el navegador.
-   No necesita servidor ni instalar nada (si el navegador limita el almacenamiento
-   local con file://, prueba el portal publicado y exporta el JSON).
-   En papel, consulta la tutoría por su clave (p. ej. Q-PIL-01).
+1. PARA EL PROFESOR: ABRE ESTO PRIMERO
+   PDF/EMPIEZA_AQUI_Profesor_Quimica.pdf — 2 páginas: guion de arranque,
+      primera clase de 90 minutos, qué decir, escribir y preguntar.
+   PDF/Manual_profesor_Quimica_desde_cero.pdf — 28 páginas: fundamentos
+      y clases aplicadas, pizarra, errores típicos, comprobaciones.
+   PDF/Solucionario_docente_Quimica.pdf — 18 páginas: respuestas, pasos,
+      correcciones, puntuación y precisiones del examen.
+   No es necesario leerse el manual entero para comenzar.
 
-3. Publicar (repositorio nuevo, NO sustituir matemáticas, English ni dibujo técnico):
+2. PARA EL ALUMNO
+   PDF/Guia_cero_absoluto_Quimica.pdf — 25 páginas: 23 fichas básicas
+      con explicaciones, ejemplos y comprobaciones.
+   PDF/Cuaderno_academia_Quimica.pdf — 4 páginas: práctica guiada,
+      primera sesión y hojas para continuar en clases posteriores.
+   PDF/Deberes_Quimica.pdf — 4 páginas: fundamentos, práctica y simulacro.
+   PDF/Guia_digital_MAER_Quimica.pdf — 12 páginas: ruta progresiva
+      por el examen, conexiones a tutorías y repasos.
+
+3. PORTAL
+   ABRIR_COMBO_MAER.html — abre directamente con tu navegador;
+      versión autónoma, también sin conexión, con los cuatro PDF de alumno.
+   SUBIR_A_GITHUB/ — portal acumulativo, raíz y combo global 2.º Bach.
+   56 tutorías y 238 pasos (23 nuevos fundamentos, 99 pasos nuevos).
+   Empieza en CERO ABSOLUTO. Diagnóstico de bases, glosario, cuatro rutas,
+   explicaciones, pistas, repaso y corrección de fallos. Si una pregunta
+   exige una base desconocida, entra en ella y vuelve al ejercicio.
+   Sin cuentas ni servicios externos; progreso local, exportación JSON.
+   El progreso depende del navegador; usa el JSON si cambias de dispositivo.
+
+4. PUBLICACIÓN — NO MODIFICAR LOS OTROS PORTALES
    a) Entrar en GitHub con academia-teseracto.
    b) Crear un repositorio público llamado quimica.
-   c) Subir TODO EL CONTENIDO de SUBIR_A_GITHUB/, no la carpeta contenedora
-      ni el ZIP cerrado. Debe quedar index.html en la raíz.
+   c) Descomprimir el ZIP; subir TODO EL CONTENIDO de SUBIR_A_GITHUB/,
+      no esa carpeta contenedora ni el ZIP. index.html queda en la raíz.
    d) Settings → Pages → Build and deployment → Deploy from a branch.
       Branch: main; Folder: / (root); Save.
-   e) Cuando esté desplegado, abrir https://academia-teseracto.github.io/quimica/
-      Combo: https://academia-teseracto.github.io/quimica/combos/global-2bach/
-      Prueba clave: .../combos/global-2bach/?codigo=Q-PIL-01
-      Los enlaces del PDF apuntan a esa futura dirección (aún no publicada).
-   No hay que subir los originales manuscritos ni el solucionario docente.
+   e) Cuando esté desplegado, abrir:
+      https://academia-teseracto.github.io/quimica/
+      https://academia-teseracto.github.io/quimica/combos/global-2bach/
+      Prueba clave: .../combos/global-2bach/?codigo=Q-CER-01
+      Los enlaces de los PDF apuntan a esa futura dirección, aún no publicada.
+      Sin internet, busca la clave impresa en ABRIR_COMBO_MAER.html.
+   No subir los PDF privados del profesor, los originales ni el ZIP entero.
+   El repositorio debe contener solo los materiales de SUBIR_A_GITHUB.
 
-4. Evolución:
-   index.html es el catálogo acumulativo de la asignatura. Añadir futuros combos
-   en combos/<identificador>/ y una tarjeta en el catálogo, sin borrar el anterior.
-   Mantener claves estables Q-... para que los PDF impresos nunca pierdan su ruta.
-   No requiere cuentas ni recopila identidad del alumnado. Progreso local y JSON
-   voluntario descargable, copiable o importable. No se envía al profesor.
-
-5. Controles realizados:
-   33 tutorías y 139 pasos; claves únicas, tres opciones sin duplicados, índice PDF,
-   enlaces a las claves, cálculos, sintaxis JS y recorrido automatizado de la lógica
-   de tutorías, diagnóstico, simulacros, repesca, búsqueda y serialización.
-   Los 26 folios de PDF se han renderizado; no se ha podido abrir Chromium real
-   en este entorno (no disponible el binario), por lo que queda pendiente la
-   comprobación visual en navegador real tras la publicación.
-   El repositorio de química no existía y la conexión no tiene permiso de escritura;
-   se entrega listo para subir. Se ha reutilizado el logo de la asignatura Matemáticas.
-   Las precisiones de química están en la última página de la guía y solucionario.
+5. EVOLUCIÓN Y CONTROLES
+   Añadir futuros módulos en carpetas separadas de combos y su tarjeta
+   en el catálogo, conservando las claves Q-... ya asignadas.
+   Se han comprobado las claves, enlaces PDF, sintaxis JS y recorrido
+   automatizado de la lógica de tutorías, diagnósticos, respuestas,
+   reintentos, rutas y serialización. Los PDF se han renderizado.
+   Queda pendiente comprobar la interfaz en navegador real (el entorno
+   no dispone del binario Chromium) y publicar el repositorio nuevo.
