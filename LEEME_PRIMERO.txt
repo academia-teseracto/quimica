@@ -1,0 +1,47 @@
+ACADEMIA TESERACTO · QUÍMICA · COMBO MAER v1.0
+2.º Bachillerato · Global 1.ª evaluación · 1 de diciembre de 2026
+
+1. Qué contiene:
+   PDF/Cuaderno_academia_Quimica.pdf — 2 páginas, 90 min, imprimir.
+   PDF/Deberes_Quimica.pdf — 3 páginas, prácticas y simulacro sobre 10.
+   PDF/Guia_digital_MAER_Quimica.pdf — 11 páginas, índice navegable, 3 sesiones.
+   PDF/Solucionario_docente_Quimica.pdf — 10 páginas, claves y rúbrica.
+   SUBIR_A_GITHUB/ — portal completo, raíz + combo global de 2.º Bach.
+   El solucionario docente no está en la carpeta pública.
+
+2. Antes de publicar:
+   Descomprimir todo el ZIP. Abrir SUBIR_A_GITHUB/index.html con el navegador.
+   No necesita servidor ni instalar nada (si el navegador limita el almacenamiento
+   local con file://, prueba el portal publicado y exporta el JSON).
+   En papel, consulta la tutoría por su clave (p. ej. Q-PIL-01).
+
+3. Publicar (repositorio nuevo, NO sustituir matemáticas, English ni dibujo técnico):
+   a) Entrar en GitHub con academia-teseracto.
+   b) Crear un repositorio público llamado quimica.
+   c) Subir TODO EL CONTENIDO de SUBIR_A_GITHUB/, no la carpeta contenedora
+      ni el ZIP cerrado. Debe quedar index.html en la raíz.
+   d) Settings → Pages → Build and deployment → Deploy from a branch.
+      Branch: main; Folder: / (root); Save.
+   e) Cuando esté desplegado, abrir https://academia-teseracto.github.io/quimica/
+      Combo: https://academia-teseracto.github.io/quimica/combos/global-2bach/
+      Prueba clave: .../combos/global-2bach/?codigo=Q-PIL-01
+      Los enlaces del PDF apuntan a esa futura dirección (aún no publicada).
+   No hay que subir los originales manuscritos ni el solucionario docente.
+
+4. Evolución:
+   index.html es el catálogo acumulativo de la asignatura. Añadir futuros combos
+   en combos/<identificador>/ y una tarjeta en el catálogo, sin borrar el anterior.
+   Mantener claves estables Q-... para que los PDF impresos nunca pierdan su ruta.
+   No requiere cuentas ni recopila identidad del alumnado. Progreso local y JSON
+   voluntario descargable, copiable o importable. No se envía al profesor.
+
+5. Controles realizados:
+   33 tutorías y 139 pasos; claves únicas, tres opciones sin duplicados, índice PDF,
+   enlaces a las claves, cálculos, sintaxis JS y recorrido automatizado de la lógica
+   de tutorías, diagnóstico, simulacros, repesca, búsqueda y serialización.
+   Los 26 folios de PDF se han renderizado; no se ha podido abrir Chromium real
+   en este entorno (no disponible el binario), por lo que queda pendiente la
+   comprobación visual en navegador real tras la publicación.
+   El repositorio de química no existía y la conexión no tiene permiso de escritura;
+   se entrega listo para subir. Se ha reutilizado el logo de la asignatura Matemáticas.
+   Las precisiones de química están en la última página de la guía y solucionario.
