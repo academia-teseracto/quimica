@@ -93,7 +93,8 @@ window.MAER = {
             "F",
             "H"
           ],
-          "explain": "Fe son dos letras de un único símbolo, no dos elementos."
+          "explain": "Fe son dos letras de un único símbolo, no dos elementos.",
+          "paper": "Fe = hierro (un único símbolo)."
         },
         {
           "what": "Cuenta símbolos",
@@ -105,7 +106,8 @@ window.MAER = {
             "2",
             "0"
           ],
-          "explain": "El ₂ afecta a H; O sin número equivale a 1."
+          "explain": "El ₂ afecta a H; O sin número equivale a 1.",
+          "paper": "H₂O: H=2, O=1."
         },
         {
           "what": "Lee número pequeño",
@@ -117,7 +119,8 @@ window.MAER = {
             "1",
             "3"
           ],
-          "explain": "El ₂ está inmediatamente después de O."
+          "explain": "El ₂ está inmediatamente después de O.",
+          "paper": "CO₂: C=1, O=2."
         },
         {
           "what": "Distingue elemento",
@@ -129,7 +132,8 @@ window.MAER = {
             "Sí, O y 2",
             "Sí, carbono y oxígeno"
           ],
-          "explain": "El 2 es una cantidad, no un símbolo."
+          "explain": "El 2 es una cantidad, no un símbolo.",
+          "paper": "O₂: 2 átomos de O; un solo elemento."
         }
       ],
       "final": "Aprendiste a leer símbolos y subíndices.",
@@ -160,7 +164,8 @@ window.MAER = {
             "1",
             "4"
           ],
-          "explain": "Se lee dos hidrógenos por molécula."
+          "explain": "Se lee dos hidrógenos por molécula.",
+          "paper": "2 · Se lee dos hidrógenos por molécula."
         },
         {
           "what": "Multiplica la fórmula",
@@ -172,7 +177,8 @@ window.MAER = {
             "3",
             "5"
           ],
-          "explain": "3 unidades × 2 H = 6 H."
+          "explain": "3 unidades × 2 H = 6 H.",
+          "paper": "6 · 3 unidades × 2 H = 6 H."
         },
         {
           "what": "Desarrolla paréntesis",
@@ -184,7 +190,8 @@ window.MAER = {
             "2 O y 1 H",
             "1 O y 2 H"
           ],
-          "explain": "Cada grupo OH trae un O y un H; se repite dos veces."
+          "explain": "Cada grupo OH trae un O y un H; se repite dos veces.",
+          "paper": "2 O y 2 H · Cada grupo OH trae un O y un H; se repite dos veces."
         },
         {
           "what": "Combina",
@@ -196,7 +203,8 @@ window.MAER = {
             "4",
             "1"
           ],
-          "explain": "Ca sin subíndice: 1 por unidad × 2 = 2."
+          "explain": "Ca sin subíndice: 1 por unidad × 2 = 2.",
+          "paper": "2 · Ca sin subíndice: 1 por unidad × 2 = 2."
         }
       ],
       "final": "Coeficiente × subíndice. Nunca cambies un subíndice al ajustar una reacción.",
@@ -228,7 +236,8 @@ window.MAER = {
             "+5",
             "−5"
           ],
-          "explain": "5−5=0."
+          "explain": "5−5=0.",
+          "paper": "0 · 5−5=0."
         },
         {
           "what": "Quita un negativo",
@@ -240,7 +249,8 @@ window.MAER = {
             "−1",
             "0"
           ],
-          "explain": "Quitar −1 aumenta la carga en +1."
+          "explain": "Quitar −1 aumenta la carga en +1.",
+          "paper": "+1 · Quitar −1 aumenta la carga en +1."
         },
         {
           "what": "Gana un negativo",
@@ -252,7 +262,8 @@ window.MAER = {
             "+2",
             "0"
           ],
-          "explain": "0−2=−2."
+          "explain": "0−2=−2.",
+          "paper": "−2 · 0−2=−2."
         },
         {
           "what": "Lee el superíndice",
@@ -264,7 +275,8 @@ window.MAER = {
             "Dos átomos Fe",
             "Un ion negativo"
           ],
-          "explain": "Fe no lleva subíndice; ²⁺ es carga, no cantidad de átomos."
+          "explain": "Fe no lleva subíndice; ²⁺ es carga, no cantidad de átomos.",
+          "paper": "Un ion hierro con carga +2 · Fe no lleva subíndice; ²⁺ es carga, no cantidad de átomos."
         }
       ],
       "final": "Catión positivo, anión negativo; e⁻ = electrón con carga −1.",
@@ -295,7 +307,8 @@ window.MAER = {
             "CO₂",
             "Solo CO₂"
           ],
-          "explain": "Son los reactivos, a la izquierda."
+          "explain": "Son los reactivos, a la izquierda.",
+          "paper": "C y O₂ · Son los reactivos, a la izquierda."
         },
         {
           "what": "Ubica productos",
@@ -307,7 +320,8 @@ window.MAER = {
             "O₂",
             "C"
           ],
-          "explain": "Es el dióxido de carbono."
+          "explain": "Es el dióxido de carbono.",
+          "paper": "CO₂ · Es el dióxido de carbono."
         },
         {
           "what": "Distingue signos",
@@ -319,7 +333,8 @@ window.MAER = {
             "Carga del Na",
             "Un electrón"
           ],
-          "explain": "Las cargas de Na⁺ y Cl⁻ son los signos pequeños arriba."
+          "explain": "Las cargas de Na⁺ y Cl⁻ son los signos pequeños arriba.",
+          "paper": "Junto con · Las cargas de Na⁺ y Cl⁻ son los signos pequeños arriba."
         },
         {
           "what": "Lee estado físico",
@@ -331,7 +346,8 @@ window.MAER = {
             "Cobre gaseoso",
             "Cobre sólido sin carga"
           ],
-          "explain": "aq significa acuoso."
+          "explain": "aq significa acuoso.",
+          "paper": "Ion cobre disuelto en agua · aq significa acuoso."
         }
       ],
       "final": "Una ecuación es un antes y un después. Conservamos átomos y carga.",
@@ -363,7 +379,8 @@ window.MAER = {
             "2",
             "0"
           ],
-          "explain": "2−1=1."
+          "explain": "2−1=1.",
+          "paper": "1 · 2−1=1."
         },
         {
           "what": "Ajusta con coeficiente",
@@ -375,7 +392,8 @@ window.MAER = {
             "H₂O₂",
             "H₄O"
           ],
-          "explain": "2 H₂O conserva la sustancia agua."
+          "explain": "2 H₂O conserva la sustancia agua.",
+          "paper": "2 H₂O · 2 H₂O conserva la sustancia agua."
         },
         {
           "what": "Recuenta H",
@@ -387,7 +405,8 @@ window.MAER = {
             "4 H₂",
             "H₄"
           ],
-          "explain": "2×2=4 átomos de H."
+          "explain": "2×2=4 átomos de H.",
+          "paper": "2 H₂ · 2×2=4 átomos de H."
         },
         {
           "what": "Comprueba",
@@ -399,7 +418,8 @@ window.MAER = {
             "H₂ + O₂ → H₂O",
             "H₂ + 2 O₂ → 2 H₂O"
           ],
-          "explain": "Hay 4 H y 2 O a ambos lados."
+          "explain": "Hay 4 H y 2 O a ambos lados.",
+          "paper": "2 H₂ + O₂ → 2 H₂O · Hay 4 H y 2 O a ambos lados."
         }
       ],
       "final": "Primero cuenta; cambia coeficientes; vuelve a contar.",
@@ -431,7 +451,8 @@ window.MAER = {
             "−0,74",
             "−3,05"
           ],
-          "explain": "−0,25 está más cerca de cero."
+          "explain": "−0,25 está más cerca de cero.",
+          "paper": "−0,25 · −0,25 está más cerca de cero."
         },
         {
           "what": "Resta negativo",
@@ -443,7 +464,8 @@ window.MAER = {
             "−2,25",
             "−3,85"
           ],
-          "explain": "0,80+3,05=3,85."
+          "explain": "0,80+3,05=3,85.",
+          "paper": "3,85 · 0,80+3,05=3,85."
         },
         {
           "what": "Despeja x",
@@ -455,7 +477,8 @@ window.MAER = {
             "−3",
             "9"
           ],
-          "explain": "3−6=−3; x−3=0 → x=3."
+          "explain": "3−6=−3; x−3=0 → x=3.",
+          "paper": "3 · 3−6=−3; x−3=0 → x=3."
         },
         {
           "what": "Iguala cantidades",
@@ -467,7 +490,8 @@ window.MAER = {
             "10; ×1 y ×1",
             "24; ×3 y ×2"
           ],
-          "explain": "4×3=12 y 6×2=12."
+          "explain": "4×3=12 y 6×2=12.",
+          "paper": "12; ×3 y ×2 · 4×3=12 y 6×2=12."
         }
       ],
       "final": "Ordenar, restar negativos, despejar y MCM serán herramientas de redox y pilas.",
@@ -499,7 +523,8 @@ window.MAER = {
             "K⁻ y Cl⁺",
             "K y Cl₂"
           ],
-          "explain": "Los iones tienen cargas opuestas."
+          "explain": "Los iones tienen cargas opuestas.",
+          "paper": "K⁺ y Cl⁻ · Los iones tienen cargas opuestas."
         },
         {
           "what": "Medio ácido",
@@ -511,7 +536,8 @@ window.MAER = {
             "OH⁻",
             "Na⁺"
           ],
-          "explain": "En básico se neutralizan los H⁺ con OH⁻."
+          "explain": "En básico se neutralizan los H⁺ con OH⁻.",
+          "paper": "H⁺ · En básico se neutralizan los H⁺ con OH⁻."
         },
         {
           "what": "Neutraliza",
@@ -523,7 +549,8 @@ window.MAER = {
             "6 H₂O",
             "H₆O₃⁻"
           ],
-          "explain": "Se cancelan las cargas y se conservan átomos."
+          "explain": "Se cancelan las cargas y se conservan átomos.",
+          "paper": "3 H₂O · Se cancelan las cargas y se conservan átomos."
         },
         {
           "what": "Reconoce espectador",
@@ -535,7 +562,8 @@ window.MAER = {
             "Lo convierto en K metal",
             "Le sumo un electrón"
           ],
-          "explain": "No participa en el intercambio electrónico."
+          "explain": "No participa en el intercambio electrónico.",
+          "paper": "Cancelo K⁺ de ambos lados · No participa en el intercambio electrónico."
         }
       ],
       "final": "Ácido H⁺, básico OH⁻, neutralización agua, espectadores se cancelan.",
@@ -567,7 +595,8 @@ window.MAER = {
             "Reducción",
             "Neutralización"
           ],
-          "explain": "El hierro cede 2 electrones."
+          "explain": "El hierro cede 2 electrones.",
+          "paper": "Oxidación · El hierro cede 2 electrones."
         },
         {
           "what": "Reconoce ganancia",
@@ -579,7 +608,8 @@ window.MAER = {
             "Oxidación",
             "Evaporación"
           ],
-          "explain": "La plata recibe un electrón."
+          "explain": "La plata recibe un electrón.",
+          "paper": "Reducción · La plata recibe un electrón."
         },
         {
           "what": "Nombra donante",
@@ -591,7 +621,8 @@ window.MAER = {
             "Cu²⁺",
             "Zn²⁺"
           ],
-          "explain": "Zn entrega electrones."
+          "explain": "Zn entrega electrones.",
+          "paper": "Zn · Zn entrega electrones."
         },
         {
           "what": "Nombra receptor",
@@ -603,7 +634,8 @@ window.MAER = {
             "Cu",
             "Zn"
           ],
-          "explain": "El ion cobre recibe electrones."
+          "explain": "El ion cobre recibe electrones.",
+          "paper": "Cu²⁺ · El ion cobre recibe electrones."
         }
       ],
       "final": "Pierde = oxidación = reductor; gana = reducción = oxidante.",
@@ -635,7 +667,8 @@ window.MAER = {
             "−1",
             "+2"
           ],
-          "explain": "Cl₂ es el elemento sin combinar."
+          "explain": "Cl₂ es el elemento sin combinar.",
+          "paper": "0 · Cl₂ es el elemento sin combinar."
         },
         {
           "what": "Aplica regla O",
@@ -647,7 +680,8 @@ window.MAER = {
             "−2",
             "+4"
           ],
-          "explain": "2×(−2)=−4."
+          "explain": "2×(−2)=−4.",
+          "paper": "−4 · 2×(−2)=−4."
         },
         {
           "what": "Despeja",
@@ -659,7 +693,8 @@ window.MAER = {
             "−4",
             "0"
           ],
-          "explain": "Suma +4 a ambos lados."
+          "explain": "Suma +4 a ambos lados.",
+          "paper": "+4 · Suma +4 a ambos lados."
         },
         {
           "what": "Ion poliatómico",
@@ -671,7 +706,8 @@ window.MAER = {
             "+6",
             "−5"
           ],
-          "explain": "x=−1+6=+5."
+          "explain": "x=−1+6=+5.",
+          "paper": "+5 · x=−1+6=+5."
         }
       ],
       "final": "Calcula con la regla suma = carga; si sube, oxidación; si baja, reducción.",
@@ -703,7 +739,8 @@ window.MAER = {
             "1",
             "0"
           ],
-          "explain": "+2−2=0."
+          "explain": "+2−2=0.",
+          "paper": "2 · +2−2=0."
         },
         {
           "what": "Completa reducción",
@@ -715,7 +752,8 @@ window.MAER = {
             "2",
             "3"
           ],
-          "explain": "+1−1=0."
+          "explain": "+1−1=0.",
+          "paper": "1 · +1−1=0."
         },
         {
           "what": "Iguala electrones",
@@ -727,7 +765,8 @@ window.MAER = {
             "1",
             "3"
           ],
-          "explain": "Cada lado de esa semirreacción se multiplica por dos."
+          "explain": "Cada lado de esa semirreacción se multiplica por dos.",
+          "paper": "2 · Cada lado de esa semirreacción se multiplica por dos."
         },
         {
           "what": "Suma y cancela",
@@ -739,7 +778,8 @@ window.MAER = {
             "Fe + Ag⁺ → Fe²⁺ + Ag",
             "Fe²⁺ + 2 Ag⁺ → Fe + 2 Ag"
           ],
-          "explain": "Fe=1, Ag=2 y carga +2 a cada lado."
+          "explain": "Fe=1, Ag=2 y carga +2 a cada lado.",
+          "paper": "Fe + 2 Ag⁺ → Fe²⁺ + 2 Ag · Fe=1, Ag=2 y carga +2 a cada lado."
         }
       ],
       "final": "Los electrones no aparecen en la reacción neta.",
@@ -771,7 +811,8 @@ window.MAER = {
             "Sí, por 4",
             "Sí, por 2"
           ],
-          "explain": "El subíndice 4 pertenece al oxígeno."
+          "explain": "El subíndice 4 pertenece al oxígeno.",
+          "paper": "No; 1=1 · El subíndice 4 pertenece al oxígeno."
         },
         {
           "what": "Añade agua",
@@ -783,7 +824,8 @@ window.MAER = {
             "4 a la izquierda",
             "2 a la derecha"
           ],
-          "explain": "Así quedan cuatro oxígenos a ambos lados."
+          "explain": "Así quedan cuatro oxígenos a ambos lados.",
+          "paper": "4 a la derecha · Así quedan cuatro oxígenos a ambos lados."
         },
         {
           "what": "Añade H⁺",
@@ -795,7 +837,8 @@ window.MAER = {
             "4 a la izquierda",
             "8 a la derecha"
           ],
-          "explain": "Necesitamos 8 H a la izquierda."
+          "explain": "Necesitamos 8 H a la izquierda.",
+          "paper": "8 a la izquierda · Necesitamos 8 H a la izquierda."
         },
         {
           "what": "Calcula carga izquierda",
@@ -807,7 +850,8 @@ window.MAER = {
             "−9",
             "+9"
           ],
-          "explain": "−1+8=+7."
+          "explain": "−1+8=+7.",
+          "paper": "+7 · −1+8=+7."
         },
         {
           "what": "Corrige carga",
@@ -819,7 +863,8 @@ window.MAER = {
             "5 a la derecha",
             "7 a la izquierda"
           ],
-          "explain": "+7−5=+2; las cargas coinciden."
+          "explain": "+7−5=+2; las cargas coinciden.",
+          "paper": "5 a la izquierda · +7−5=+2; las cargas coinciden."
         },
         {
           "what": "Comprueba resultado",
@@ -831,7 +876,8 @@ window.MAER = {
             "Oxidación",
             "Neutralización"
           ],
-          "explain": "Los e⁻ van a la izquierda: se ganan."
+          "explain": "Los e⁻ van a la izquierda: se ganan.",
+          "paper": "Reducción · Los e⁻ van a la izquierda: se ganan."
         }
       ],
       "final": "MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O.",
@@ -863,7 +909,8 @@ window.MAER = {
             "2",
             "8"
           ],
-          "explain": "Hay que neutralizar los cuatro H⁺ y conservar la igualdad."
+          "explain": "Hay que neutralizar los cuatro H⁺ y conservar la igualdad.",
+          "paper": "4 · Hay que neutralizar los cuatro H⁺ y conservar la igualdad."
         },
         {
           "what": "Forma agua",
@@ -875,7 +922,8 @@ window.MAER = {
             "2",
             "8"
           ],
-          "explain": "4+4 parejas producen cuatro moléculas de agua."
+          "explain": "4+4 parejas producen cuatro moléculas de agua.",
+          "paper": "4 · 4+4 parejas producen cuatro moléculas de agua."
         },
         {
           "what": "Cancela agua común",
@@ -887,7 +935,8 @@ window.MAER = {
             "4 a la derecha",
             "2 a la izquierda"
           ],
-          "explain": "4−2=2."
+          "explain": "4−2=2.",
+          "paper": "2 a la derecha · 4−2=2."
         },
         {
           "what": "Verifica",
@@ -899,7 +948,8 @@ window.MAER = {
             "+2",
             "0"
           ],
-          "explain": "Los electrones cuentan como carga −1 cada uno."
+          "explain": "Los electrones cuentan como carga −1 cada uno.",
+          "paper": "−2 · Los electrones cuentan como carga −1 cada uno."
         }
       ],
       "final": "Mn²⁺ + 4 OH⁻ → MnO₂ + 2 H₂O + 2 e⁻.",
@@ -931,7 +981,8 @@ window.MAER = {
             "El puente salino",
             "El agua sola"
           ],
-          "explain": "Los e⁻ pasan por el cable externo."
+          "explain": "Los e⁻ pasan por el cable externo.",
+          "paper": "El cable metálico · Los e⁻ pasan por el cable externo."
         },
         {
           "what": "Localiza oxidación",
@@ -943,7 +994,8 @@ window.MAER = {
             "Cu²⁺ (cátodo)",
             "Puente salino"
           ],
-          "explain": "Zn → Zn²⁺ + 2 e⁻."
+          "explain": "Zn → Zn²⁺ + 2 e⁻.",
+          "paper": "Zn (ánodo) · Zn → Zn²⁺ + 2 e⁻."
         },
         {
           "what": "Localiza reducción",
@@ -955,7 +1007,8 @@ window.MAER = {
             "Zn²⁺ en ánodo",
             "Cl⁻ por cable"
           ],
-          "explain": "Cu²⁺ + 2 e⁻ → Cu."
+          "explain": "Cu²⁺ + 2 e⁻ → Cu.",
+          "paper": "Cu²⁺ en el cátodo · Cu²⁺ + 2 e⁻ → Cu."
         },
         {
           "what": "Compensa carga",
@@ -967,7 +1020,8 @@ window.MAER = {
             "Hacer llegar electrones al ánodo",
             "Crear átomos nuevos"
           ],
-          "explain": "La reacción se frenaría si se acumularan cargas."
+          "explain": "La reacción se frenaría si se acumularan cargas.",
+          "paper": "Mantener la electroneutralidad · La reacción se frenaría si se acumularan cargas."
         }
       ],
       "final": "Cable: e⁻; puente: iones; ánodo oxidación, cátodo reducción.",
@@ -999,7 +1053,8 @@ window.MAER = {
             "Zn → Zn²⁺ + 2 e⁻",
             "Zn²⁺ → Zn + 2 e⁻"
           ],
-          "explain": "La tabla da siempre la reducción."
+          "explain": "La tabla da siempre la reducción.",
+          "paper": "Zn²⁺ + 2 e⁻ → Zn · La tabla da siempre la reducción."
         },
         {
           "what": "Ordena",
@@ -1011,7 +1066,8 @@ window.MAER = {
             "Fe",
             "Ambos"
           ],
-          "explain": "El mayor potencial de reducción es Cu."
+          "explain": "El mayor potencial de reducción es Cu.",
+          "paper": "Cu · El mayor potencial de reducción es Cu."
         },
         {
           "what": "Invierte el menor",
@@ -1023,7 +1079,8 @@ window.MAER = {
             "Fe²⁺ + 2 e⁻ → Fe",
             "Cu → Cu²⁺ + 2 e⁻"
           ],
-          "explain": "Invertimos solo el par de menor E°."
+          "explain": "Invertimos solo el par de menor E°.",
+          "paper": "Fe → Fe²⁺ + 2 e⁻ · Invertimos solo el par de menor E°."
         },
         {
           "what": "Resta",
@@ -1035,7 +1092,8 @@ window.MAER = {
             "−0,10 V",
             "−0,78 V"
           ],
-          "explain": "Restar negativo suma."
+          "explain": "Restar negativo suma.",
+          "paper": "0,78 V · Restar negativo suma."
         },
         {
           "what": "Interpreta",
@@ -1047,7 +1105,8 @@ window.MAER = {
             "No",
             "No se puede saber nunca"
           ],
-          "explain": "La fem estándar es positiva; no significa que la reacción sea rápida."
+          "explain": "La fem estándar es positiva; no significa que la reacción sea rápida.",
+          "paper": "Sí · La fem estándar es positiva; no significa que la reacción sea rápida."
         }
       ],
       "final": "Mayor → cátodo; menor → ánodo; fem = mayor − menor (no multipliques E°).",
@@ -1078,7 +1137,8 @@ window.MAER = {
             "6 g",
             "12 g"
           ],
-          "explain": "2×12=24 g."
+          "explain": "2×12=24 g.",
+          "paper": "24 g · 2×12=24 g."
         },
         {
           "what": "Calcula M",
@@ -1090,7 +1150,8 @@ window.MAER = {
             "28 g/mol",
             "56 g/mol"
           ],
-          "explain": "12+2×16=44."
+          "explain": "12+2×16=44.",
+          "paper": "44 g/mol · 12+2×16=44."
         },
         {
           "what": "Convierte m a n",
@@ -1102,7 +1163,8 @@ window.MAER = {
             "44 mol",
             "0,5 mol"
           ],
-          "explain": "88÷44=2 mol."
+          "explain": "88÷44=2 mol.",
+          "paper": "2 mol · 88÷44=2 mol."
         },
         {
           "what": "Convierte n a m",
@@ -1114,7 +1176,8 @@ window.MAER = {
             "176 g",
             "0,25 g"
           ],
-          "explain": "0,25×44=11."
+          "explain": "0,25×44=11.",
+          "paper": "11 g · 0,25×44=11."
         }
       ],
       "final": "n=m/M y m=nM. El resultado depende de la sustancia y sus unidades.",
@@ -1146,7 +1209,8 @@ window.MAER = {
             "12 mol",
             "6 mol"
           ],
-          "explain": "6×1/2=3."
+          "explain": "6×1/2=3.",
+          "paper": "3 mol · 6×1/2=3."
         },
         {
           "what": "Convierte CN",
@@ -1158,7 +1222,8 @@ window.MAER = {
             "7,47 L",
             "22,4 L"
           ],
-          "explain": "3×22,4=67,2."
+          "explain": "3×22,4=67,2.",
+          "paper": "67,2 L · 3×22,4=67,2."
         },
         {
           "what": "Pasa a kelvin",
@@ -1170,7 +1235,8 @@ window.MAER = {
             "27 K",
             "246 K"
           ],
-          "explain": "27+273,15=300,15."
+          "explain": "27+273,15=300,15.",
+          "paper": "300 K · 27+273,15=300,15."
         },
         {
           "what": "Despeja volumen",
@@ -1182,7 +1248,8 @@ window.MAER = {
             "0,082 L",
             "300 L"
           ],
-          "explain": "1×0,082×300/1=24,6 L."
+          "explain": "1×0,082×300/1=24,6 L.",
+          "paper": "24,6 L · 1×0,082×300/1=24,6 L."
         }
       ],
       "final": "Usa moles como puente y después la unidad solicitada.",
@@ -1214,7 +1281,8 @@ window.MAER = {
             "57",
             "5,7"
           ],
-          "explain": "57/100=0,57."
+          "explain": "57/100=0,57.",
+          "paper": "0,57 · 57/100=0,57."
         },
         {
           "what": "Calcula parte",
@@ -1226,7 +1294,8 @@ window.MAER = {
             "238 L",
             "21 L"
           ],
-          "explain": "50×0,21=10,5."
+          "explain": "50×0,21=10,5.",
+          "paper": "10,5 L · 50×0,21=10,5."
         },
         {
           "what": "Busca total",
@@ -1238,7 +1307,8 @@ window.MAER = {
             "4,41 L",
             "21 L"
           ],
-          "explain": "21/0,21=100."
+          "explain": "21/0,21=100.",
+          "paper": "100 L · 21/0,21=100."
         },
         {
           "what": "Calcula resto",
@@ -1250,7 +1320,8 @@ window.MAER = {
             "5,7 L",
             "0,43 L"
           ],
-          "explain": "10×0,43=4,3."
+          "explain": "10×0,43=4,3.",
+          "paper": "4,3 L · 10×0,43=4,3."
         }
       ],
       "final": "Parte = total×fracción; total = parte÷fracción; resto = inicial×(1−fracción consumida).",
@@ -1282,7 +1353,8 @@ window.MAER = {
             "10 s",
             "3600 s"
           ],
-          "explain": "10×60=600."
+          "explain": "10×60=600.",
+          "paper": "600 s · 10×60=600."
         },
         {
           "what": "Carga eléctrica",
@@ -1294,7 +1366,8 @@ window.MAER = {
             "300 C",
             "602 C"
           ],
-          "explain": "Q=2×600."
+          "explain": "Q=2×600.",
+          "paper": "1200 C · Q=2×600."
         },
         {
           "what": "Moles e⁻",
@@ -1306,7 +1379,8 @@ window.MAER = {
             "96485 mol e⁻",
             "2 mol e⁻"
           ],
-          "explain": "Q/F=1."
+          "explain": "Q/F=1.",
+          "paper": "1 mol e⁻ · Q/F=1."
         },
         {
           "what": "Relación de e⁻",
@@ -1318,7 +1392,8 @@ window.MAER = {
             "18 mol",
             "6 mol"
           ],
-          "explain": "6/3=2."
+          "explain": "6/3=2.",
+          "paper": "2 mol · 6/3=2."
         },
         {
           "what": "Signos",
@@ -1330,7 +1405,8 @@ window.MAER = {
             "Oxidación, positivo",
             "Reducción, positivo"
           ],
-          "explain": "Cátodo siempre reducción; signo depende del tipo de celda."
+          "explain": "Cátodo siempre reducción; signo depende del tipo de celda.",
+          "paper": "Reducción, negativo · Cátodo siempre reducción; signo depende del tipo de celda."
         }
       ],
       "final": "Para electrólisis: unidades → Q → mol e⁻ → mol metal → gramos.",
@@ -1362,7 +1438,8 @@ window.MAER = {
             "3",
             "2"
           ],
-          "explain": "Tres C−H y un C−C."
+          "explain": "Tres C−H y un C−C.",
+          "paper": "4 · Tres C−H y un C−C."
         },
         {
           "what": "Cuenta C",
@@ -1374,7 +1451,8 @@ window.MAER = {
             "8",
             "2"
           ],
-          "explain": "Hay tres grupos con C."
+          "explain": "Hay tres grupos con C.",
+          "paper": "3 · Hay tres grupos con C."
         },
         {
           "what": "Cuenta H",
@@ -1386,7 +1464,8 @@ window.MAER = {
             "C₃H₆",
             "C₂H₈"
           ],
-          "explain": "3+2+3=8."
+          "explain": "3+2+3=8.",
+          "paper": "C₃H₈ · 3+2+3=8."
         },
         {
           "what": "Lee ramificación",
@@ -1398,7 +1477,8 @@ window.MAER = {
             "3",
             "5"
           ],
-          "explain": "Tres de la cadena y uno de la rama."
+          "explain": "Tres de la cadena y uno de la rama.",
+          "paper": "4 · Tres de la cadena y uno de la rama."
         },
         {
           "what": "Doble enlace",
@@ -1410,7 +1490,8 @@ window.MAER = {
             "C₂H₆",
             "CH₄"
           ],
-          "explain": "2+2=4 H."
+          "explain": "2+2=4 H.",
+          "paper": "C₂H₄ · 2+2=4 H."
         }
       ],
       "final": "Cuenta C, completa cuatro enlaces y suma H.",
@@ -1442,7 +1523,8 @@ window.MAER = {
             "Pent-",
             "Hept-"
           ],
-          "explain": "Hex- = seis."
+          "explain": "Hex- = seis.",
+          "paper": "Hex- · Hex- = seis."
         },
         {
           "what": "Grupo",
@@ -1454,7 +1536,8 @@ window.MAER = {
             "Aldehído",
             "Cetona"
           ],
-          "explain": "Contiene –OH alcohólico."
+          "explain": "Contiene –OH alcohólico.",
+          "paper": "Alcohol · Contiene –OH alcohólico."
         },
         {
           "what": "Numera",
@@ -1466,7 +1549,8 @@ window.MAER = {
             "Butan-3-ol",
             "Butanal"
           ],
-          "explain": "4 C y OH localizador 2, que es menor que 3."
+          "explain": "4 C y OH localizador 2, que es menor que 3.",
+          "paper": "Butan-2-ol · 4 C y OH localizador 2, que es menor que 3."
         },
         {
           "what": "Lee rama",
@@ -1478,7 +1562,8 @@ window.MAER = {
             "2",
             "5"
           ],
-          "explain": "3-metil indica la posición C3."
+          "explain": "3-metil indica la posición C3.",
+          "paper": "3 · 3-metil indica la posición C3."
         },
         {
           "what": "Reconoce ácido",
@@ -1490,7 +1575,8 @@ window.MAER = {
             "CH₃–CHO",
             "CH₃–OH"
           ],
-          "explain": "Et- indica 2 C; COOH es ácido."
+          "explain": "Et- indica 2 C; COOH es ácido.",
+          "paper": "CH₃–COOH · Et- indica 2 C; COOH es ácido."
         }
       ],
       "final": "Identifica grupo, cadena, numera, ramas, sufijo.",
@@ -1522,7 +1608,8 @@ window.MAER = {
             "Sí, de cadena",
             "Sí, de función"
           ],
-          "explain": "Diferente cantidad de C y H."
+          "explain": "Diferente cantidad de C y H.",
+          "paper": "No · Diferente cantidad de C y H."
         },
         {
           "what": "Posición",
@@ -1534,7 +1621,8 @@ window.MAER = {
             "Función",
             "Cadena"
           ],
-          "explain": "Cambia la posición del OH."
+          "explain": "Cambia la posición del OH.",
+          "paper": "Posición · Cambia la posición del OH."
         },
         {
           "what": "Cadena",
@@ -1546,7 +1634,8 @@ window.MAER = {
             "Posición",
             "Función"
           ],
-          "explain": "Cambia el esqueleto carbonado."
+          "explain": "Cambia el esqueleto carbonado.",
+          "paper": "Cadena · Cambia el esqueleto carbonado."
         },
         {
           "what": "Función",
@@ -1558,7 +1647,8 @@ window.MAER = {
             "Cadena",
             "Posición"
           ],
-          "explain": "Alcohol frente a éter."
+          "explain": "Alcohol frente a éter.",
+          "paper": "Función · Alcohol frente a éter."
         }
       ],
       "final": "Primero fórmula; luego verifica qué cambia.",
@@ -1590,7 +1680,8 @@ window.MAER = {
             "CH₂=CH₂ + H₂O",
             "CH₃–COOH"
           ],
-          "explain": "Los dos C del doble enlace reciben un átomo cada uno."
+          "explain": "Los dos C del doble enlace reciben un átomo cada uno.",
+          "paper": "CH₃–CH₂Br · Los dos C del doble enlace reciben un átomo cada uno."
         },
         {
           "what": "Eliminación",
@@ -1602,7 +1693,8 @@ window.MAER = {
             "Etano",
             "Ácido etanoico"
           ],
-          "explain": "Se forma CH₂=CH₂."
+          "explain": "Se forma CH₂=CH₂.",
+          "paper": "Eteno · Se forma CH₂=CH₂."
         },
         {
           "what": "Esterificación",
@@ -1614,7 +1706,8 @@ window.MAER = {
             "Etano + agua",
             "Metano + O₂"
           ],
-          "explain": "El éster es CH₃COOCH₃."
+          "explain": "El éster es CH₃COOCH₃.",
+          "paper": "Etanoato de metilo + agua · El éster es CH₃COOCH₃."
         },
         {
           "what": "Reducción",
@@ -1626,7 +1719,8 @@ window.MAER = {
             "CH₃COOH",
             "CH₂=CH₂"
           ],
-          "explain": "Se obtiene etanol en reducción completa."
+          "explain": "Se obtiene etanol en reducción completa.",
+          "paper": "CH₃CH₂OH · Se obtiene etanol en reducción completa."
         }
       ],
       "final": "Busca patrón, conserva carbonos, escribe producto y tipo.",
@@ -1658,7 +1752,8 @@ window.MAER = {
             "K₂MnO₄",
             "KMnO₂"
           ],
-          "explain": "Los iones son K⁺ y MnO₄⁻, proporción 1:1."
+          "explain": "Los iones son K⁺ y MnO₄⁻, proporción 1:1.",
+          "paper": "KMnO₄ · Los iones son K⁺ y MnO₄⁻, proporción 1:1."
         },
         {
           "what": "Compensa carga",
@@ -1670,7 +1765,8 @@ window.MAER = {
             "KCr₂O₇",
             "KCrO₄"
           ],
-          "explain": "Dos potasios por dicromato: +2−2=0."
+          "explain": "Dos potasios por dicromato: +2−2=0.",
+          "paper": "K₂Cr₂O₇ · Dos potasios por dicromato: +2−2=0."
         },
         {
           "what": "Relaciona nombre y número",
@@ -1682,7 +1778,8 @@ window.MAER = {
             "H₃AsO₄",
             "HClO"
           ],
-          "explain": "-oso corresponde al menor estado de esta pareja."
+          "explain": "-oso corresponde al menor estado de esta pareja.",
+          "paper": "H₃AsO₃ · -oso corresponde al menor estado de esta pareja."
         },
         {
           "what": "Cloro",
@@ -1694,7 +1791,8 @@ window.MAER = {
             "Ácido clórico",
             "Ácido arsénico"
           ],
-          "explain": "Hipo-...-oso corresponde al estado menor de la serie dada."
+          "explain": "Hipo-...-oso corresponde al estado menor de la serie dada.",
+          "paper": "Ácido hipocloroso · Hipo-...-oso corresponde al estado menor de la serie dada."
         },
         {
           "what": "Excepción",
@@ -1706,7 +1804,8 @@ window.MAER = {
             "H₂O",
             "HClO"
           ],
-          "explain": "2(+1)+2(−1)=0."
+          "explain": "2(+1)+2(−1)=0.",
+          "paper": "H₂O₂ · 2(+1)+2(−1)=0."
         }
       ],
       "final": "Practica estas fórmulas concretas del examen: H₃AsO₃, H₃AsO₄, HClO, H₂O₂, KMnO₄ y K₂Cr₂O₇.",
@@ -1729,7 +1828,8 @@ window.MAER = {
             "+3 → +2",
             "0 → +2"
           ],
-          "explain": "El superíndice es su carga y aquí coincide con su número de oxidación. Sube una unidad."
+          "explain": "El superíndice es su carga y aquí coincide con su número de oxidación. Sube una unidad.",
+          "paper": "+2 → +3 · El superíndice es su carga y aquí coincide con su número de oxidación. Sube una unidad."
         },
         {
           "what": "Decide qué pierde",
@@ -1741,7 +1841,8 @@ window.MAER = {
             "Fe³⁺ + e⁻ → Fe²⁺",
             "Fe²⁺ + e⁻ → Fe³⁺"
           ],
-          "explain": "El electrón queda a la derecha: la carga se conserva, +2 = +3 − 1."
+          "explain": "El electrón queda a la derecha: la carga se conserva, +2 = +3 − 1.",
+          "paper": "Fe²⁺ → Fe³⁺ + e⁻ · El electrón queda a la derecha: la carga se conserva, +2 = +3 − 1."
         },
         {
           "what": "Observa el cloro",
@@ -1753,7 +1854,8 @@ window.MAER = {
             "Cl₂ → 2 Cl⁻ + 2 e⁻",
             "Cl₂ + e⁻ → Cl⁻"
           ],
-          "explain": "Cl elemental vale 0; cada Cl gana un electrón y pasa a −1."
+          "explain": "Cl elemental vale 0; cada Cl gana un electrón y pasa a −1.",
+          "paper": "Cl₂ + 2 e⁻ → 2 Cl⁻ · Cl elemental vale 0; cada Cl gana un electrón y pasa a −1."
         },
         {
           "what": "Nombra agentes",
@@ -1765,7 +1867,8 @@ window.MAER = {
             "Fe²⁺ oxidante; Cl₂ reductor",
             "Fe³⁺ oxidante; Cl⁻ reductor"
           ],
-          "explain": "Los agentes son reactivos: Cl₂ acepta electrones y Fe²⁺ los entrega."
+          "explain": "Los agentes son reactivos: Cl₂ acepta electrones y Fe²⁺ los entrega.",
+          "paper": "Cl₂ oxidante; Fe²⁺ reductor · Los agentes son reactivos: Cl₂ acepta electrones y Fe²⁺ los entrega."
         }
       ],
       "final": "Fe²⁺ se oxida (reductor); Cl₂ se reduce (oxidante). Se intercambian 2 e⁻."
@@ -1787,7 +1890,8 @@ window.MAER = {
             "3(+1) + x + 3(−2) = −1",
             "x + 3(−2) = 0"
           ],
-          "explain": "Hay tres H y tres O; la carga total es cero."
+          "explain": "Hay tres H y tres O; la carga total es cero.",
+          "paper": "3(+1) + x + 3(−2) = 0 · Hay tres H y tres O; la carga total es cero."
         },
         {
           "what": "Despeja",
@@ -1799,7 +1903,8 @@ window.MAER = {
             "+5",
             "−3"
           ],
-          "explain": "x=6−3=+3."
+          "explain": "x=6−3=+3.",
+          "paper": "+3 · x=6−3=+3."
         },
         {
           "what": "Repite",
@@ -1811,7 +1916,8 @@ window.MAER = {
             "+3",
             "−5"
           ],
-          "explain": "3+x−8=0, por tanto x=+5."
+          "explain": "3+x−8=0, por tanto x=+5.",
+          "paper": "+5 · 3+x−8=0, por tanto x=+5."
         },
         {
           "what": "Traduce a electrones",
@@ -1823,7 +1929,8 @@ window.MAER = {
             "Gana 2 e⁻; se reduce",
             "Pierde 1 e⁻; se oxida"
           ],
-          "explain": "Pasa de +3 a +5: diferencia +2."
+          "explain": "Pasa de +3 a +5: diferencia +2.",
+          "paper": "Pierde 2 e⁻; se oxida · Pasa de +3 a +5: diferencia +2."
         }
       ],
       "final": "As: +3 → +5. H₃AsO₃ es reductor y pierde 2 e⁻ por molécula."
@@ -1845,7 +1952,8 @@ window.MAER = {
             "Fe²⁺ → Fe³⁺",
             "H⁺ → H₂O"
           ],
-          "explain": "Mn pasa de +7 a +2; Fe de +2 a +3."
+          "explain": "Mn pasa de +7 a +2; Fe de +2 a +3.",
+          "paper": "Reducción: MnO₄⁻ → Mn²⁺. Oxidación: Fe²⁺ → Fe³⁺."
         },
         {
           "what": "Ajusta el oxígeno y el H",
@@ -1857,7 +1965,8 @@ window.MAER = {
             "MnO₄⁻ + 4 H⁺ → Mn²⁺ + 4 H₂O",
             "MnO₄⁻ + 4 H₂O → Mn²⁺ + 8 H⁺"
           ],
-          "explain": "4 O a cada lado y 8 H a cada lado."
+          "explain": "4 O a cada lado y 8 H a cada lado.",
+          "paper": "MnO₄⁻ + 8 H⁺ → Mn²⁺ + 4 H₂O. O y H quedan ajustados."
         },
         {
           "what": "Ajusta carga",
@@ -1869,7 +1978,8 @@ window.MAER = {
             "MnO₄⁻ + 8 H⁺ → Mn²⁺ + 4 H₂O + 5 e⁻",
             "MnO₄⁻ + 8 H⁺ + 2 e⁻ → Mn²⁺ + 4 H₂O"
           ],
-          "explain": "Ambos lados tienen carga +2."
+          "explain": "Ambos lados tienen carga +2.",
+          "paper": "Izq.: −1+8=+7; der.: +2. Añade 5 e⁻ a la izq. MnO₄⁻+8H⁺+5e⁻→Mn²⁺+4H₂O."
         },
         {
           "what": "Iguala y suma",
@@ -1881,7 +1991,8 @@ window.MAER = {
             "MnO₄⁻ + 8 H⁺ + Fe²⁺ → Mn²⁺ + 4 H₂O + Fe³⁺",
             "5 MnO₄⁻ + 8 H⁺ + Fe²⁺ → 5 Mn²⁺ + 4 H₂O + Fe³⁺"
           ],
-          "explain": "Los cinco electrones se cancelan. Carga total +17 en ambos lados."
+          "explain": "Los cinco electrones se cancelan. Carga total +17 en ambos lados.",
+          "paper": "Fe²⁺ → Fe³⁺+e⁻ (×5). Suma: MnO₄⁻+8H⁺+5Fe²⁺→Mn²⁺+4H₂O+5Fe³⁺. Carga +17 en ambos lados."
         }
       ],
       "final": "MnO₄⁻ + 8 H⁺ + 5 Fe²⁺ → Mn²⁺ + 4 H₂O + 5 Fe³⁺. Oxidante MnO₄⁻; reductor Fe²⁺."
@@ -1903,7 +2014,8 @@ window.MAER = {
             "H₃AsO₃ → H₃AsO₄ + 2 H⁺",
             "H₃AsO₃ + 2 e⁻ → H₃AsO₄"
           ],
-          "explain": "Masa: As=1, O=4, H=5; carga 0 en ambos lados."
+          "explain": "Masa: As=1, O=4, H=5; carga 0 en ambos lados.",
+          "paper": "H₃AsO₃ + H₂O → H₃AsO₄ + 2 H⁺ + 2 e⁻ · Masa: As=1, O=4, H=5; carga 0 en ambos lados."
         },
         {
           "what": "Ajusta oxígeno",
@@ -1915,7 +2027,8 @@ window.MAER = {
             "O₂ + 2 H⁺ + 2 e⁻ → H₂O",
             "O₂ + 4 H⁺ → 2 H₂O + 4 e⁻"
           ],
-          "explain": "Se reducen dos O de 0 a −2."
+          "explain": "Se reducen dos O de 0 a −2.",
+          "paper": "O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O · Se reducen dos O de 0 a −2."
         },
         {
           "what": "Cancela electrones y agua",
@@ -1927,7 +2040,8 @@ window.MAER = {
             "H₃AsO₃ + O₂ → H₃AsO₄",
             "2 H₃AsO₃ + 2 O₂ → 2 H₃AsO₄"
           ],
-          "explain": "Quedan 2 As, 6 H, 8 O en cada lado."
+          "explain": "Quedan 2 As, 6 H, 8 O en cada lado.",
+          "paper": "2 H₃AsO₃ + O₂ → 2 H₃AsO₄ · Quedan 2 As, 6 H, 8 O en cada lado."
         },
         {
           "what": "Clasifica",
@@ -1939,7 +2053,8 @@ window.MAER = {
             "H₃AsO₃, agente oxidante",
             "H₃AsO₄, agente reductor"
           ],
-          "explain": "El oxígeno se reduce; el ácido arsenioso se oxida."
+          "explain": "El oxígeno se reduce; el ácido arsenioso se oxida.",
+          "paper": "O₂, agente oxidante · El oxígeno se reduce; el ácido arsenioso se oxida."
         }
       ],
       "final": "2 H₃AsO₃ + O₂ → 2 H₃AsO₄. Oxidante O₂; reductor H₃AsO₃. En medio ácido se puede trabajar directamente con las moléculas débiles."
@@ -1961,7 +2076,8 @@ window.MAER = {
             "Mn²⁺ + 4 H₂O → MnO₂ + 2 H⁺",
             "Mn²⁺ + 2 H⁺ → MnO₂ + H₂O"
           ],
-          "explain": "Hay 2 O y 4 H a cada lado."
+          "explain": "Hay 2 O y 4 H a cada lado.",
+          "paper": "Mn²⁺ + 2 H₂O → MnO₂ + 4 H⁺ · Hay 2 O y 4 H a cada lado."
         },
         {
           "what": "Ajusta carga",
@@ -1973,7 +2089,8 @@ window.MAER = {
             "Mn²⁺ + 2 H₂O + 2 e⁻ → MnO₂ + 4 H⁺",
             "Mn²⁺ → MnO₂ + 4 H⁺ + 4 e⁻"
           ],
-          "explain": "Mn pasa de +2 a +4, una oxidación."
+          "explain": "Mn pasa de +2 a +4, una oxidación.",
+          "paper": "Mn²⁺ + 2 H₂O → MnO₂ + 4 H⁺ + 2 e⁻ · Mn pasa de +2 a +4, una oxidación."
         },
         {
           "what": "Neutraliza",
@@ -1985,7 +2102,8 @@ window.MAER = {
             "2 H₂O",
             "4 H⁺"
           ],
-          "explain": "Cada H⁺ se neutraliza con un OH⁻."
+          "explain": "Cada H⁺ se neutraliza con un OH⁻.",
+          "paper": "4 H₂O · Cada H⁺ se neutraliza con un OH⁻."
         },
         {
           "what": "Simplifica",
@@ -1997,7 +2115,8 @@ window.MAER = {
             "Mn²⁺ + 2 OH⁻ → MnO₂ + 2 e⁻",
             "Mn²⁺ + 4 OH⁻ + 2 e⁻ → MnO₂ + 2 H₂O"
           ],
-          "explain": "Carga −2 a ambos lados y átomos conservados."
+          "explain": "Carga −2 a ambos lados y átomos conservados.",
+          "paper": "Mn²⁺ + 4 OH⁻ → MnO₂ + 2 H₂O + 2 e⁻ · Carga −2 a ambos lados y átomos conservados."
         }
       ],
       "final": "Mn²⁺ + 4 OH⁻ → MnO₂ + 2 H₂O + 2 e⁻."
@@ -2019,7 +2138,8 @@ window.MAER = {
             "S + 2 OH⁻ → SO₂ + H₂O + 2 e⁻",
             "S + 4 OH⁻ + 4 e⁻ → SO₂ + 2 H₂O"
           ],
-          "explain": "S pierde cuatro electrones. Carga −4 en ambos miembros."
+          "explain": "S pierde cuatro electrones. Carga −4 en ambos miembros.",
+          "paper": "S + 4 OH⁻ → SO₂ + 2 H₂O + 4 e⁻ · S pierde cuatro electrones. Carga −4 en ambos miembros."
         },
         {
           "what": "Reducción del dicromato",
@@ -2031,7 +2151,8 @@ window.MAER = {
             "Cr₂O₇²⁻ + 4 H₂O → Cr₂O₃ + 8 OH⁻ + 6 e⁻",
             "Cr₂O₇²⁻ + 2 H₂O + 3 e⁻ → Cr₂O₃ + 4 OH⁻"
           ],
-          "explain": "Hay 2 Cr, 11 O, 8 H y carga −8 a cada lado."
+          "explain": "Hay 2 Cr, 11 O, 8 H y carga −8 a cada lado.",
+          "paper": "Cr₂O₇²⁻ + 4 H₂O + 6 e⁻ → Cr₂O₃ + 8 OH⁻ · Hay 2 Cr, 11 O, 8 H y carga −8 a cada lado."
         },
         {
           "what": "Iguala electrones",
@@ -2043,7 +2164,8 @@ window.MAER = {
             "2 y 3",
             "4 y 6"
           ],
-          "explain": "3×4 = 2×6 = 12. Cancela 12 e⁻, 12 OH⁻ y 6 H₂O."
+          "explain": "3×4 = 2×6 = 12. Cancela 12 e⁻, 12 OH⁻ y 6 H₂O.",
+          "paper": "3 y 2 · 3×4 = 2×6 = 12. Cancela 12 e⁻, 12 OH⁻ y 6 H₂O."
         },
         {
           "what": "Recupera los espectadores",
@@ -2055,7 +2177,8 @@ window.MAER = {
             "3 S + K₂Cr₂O₇ + 2 H₂O → 3 SO₂ + Cr₂O₃ + 4 KOH",
             "2 S + 3 K₂Cr₂O₇ → 2 SO₂ + 3 Cr₂O₃ + 6 KOH"
           ],
-          "explain": "K=4, Cr=4, S=3, O=16 y H=4 en ambos lados."
+          "explain": "K=4, Cr=4, S=3, O=16 y H=4 en ambos lados.",
+          "paper": "3 S + 2 K₂Cr₂O₇ + 2 H₂O → 3 SO₂ + 2 Cr₂O₃ + 4 KOH · K=4, Cr=4, S=3, O=16 y H=4 en ambos lados."
         },
         {
           "what": "Agentes",
@@ -2067,7 +2190,8 @@ window.MAER = {
             "S",
             "SO₂"
           ],
-          "explain": "El dicromato acepta electrones; el azufre los cede."
+          "explain": "El dicromato acepta electrones; el azufre los cede.",
+          "paper": "Cr₂O₇²⁻ · El dicromato acepta electrones; el azufre los cede."
         }
       ],
       "final": "Iónica: 3 S + 2 Cr₂O₇²⁻ + 2 H₂O → 3 SO₂ + 2 Cr₂O₃ + 4 OH⁻. Molecular: 3 S + 2 K₂Cr₂O₇ + 2 H₂O → 3 SO₂ + 2 Cr₂O₃ + 4 KOH."
@@ -2089,7 +2213,8 @@ window.MAER = {
             "Zn²⁺/Zn, cátodo",
             "En ambos electrodos"
           ],
-          "explain": "0,34 > −0,76; Cu²⁺ recibe electrones."
+          "explain": "0,34 > −0,76; Cu²⁺ recibe electrones.",
+          "paper": "E°(Cu²⁺/Cu)=+0,34 V > E°(Zn²⁺/Zn)=−0,76 V. Cátodo: Cu (+). Ánodo: Zn (−)."
         },
         {
           "what": "Escribe cada proceso",
@@ -2101,7 +2226,8 @@ window.MAER = {
             "Zn²⁺ + 2 e⁻ → Zn (+)",
             "Cu²⁺ + 2 e⁻ → Cu (−)"
           ],
-          "explain": "El metal Zn pierde masa al oxidarse; los e⁻ salen por el cable."
+          "explain": "El metal Zn pierde masa al oxidarse; los e⁻ salen por el cable.",
+          "paper": "Oxidación: Zn → Zn²⁺ + 2 e⁻. Reducción: Cu²⁺ + 2 e⁻ → Cu. Suma y cancela 2 e⁻: Zn + Cu²⁺ → Zn²⁺ + Cu."
         },
         {
           "what": "Cierra el circuito",
@@ -2113,7 +2239,8 @@ window.MAER = {
             "Cátodo Cu → ánodo Zn por el puente",
             "Por dentro del puente salino"
           ],
-          "explain": "Los aniones del puente van al ánodo y los cationes al cátodo; no pasan electrones por el puente."
+          "explain": "Los aniones del puente van al ánodo y los cationes al cátodo; no pasan electrones por el puente.",
+          "paper": "Dibuja los dos vasos y el cable. e⁻: Zn → Cu. Puente: aniones → Zn; cationes → Cu."
         },
         {
           "what": "Calcula la fem",
@@ -2125,7 +2252,8 @@ window.MAER = {
             "0,34 + (−0,76) = −0,42 V",
             "−0,76 − 0,34 = −1,10 V"
           ],
-          "explain": "E° > 0 indica proceso espontáneo en condiciones estándar."
+          "explain": "E° > 0 indica proceso espontáneo en condiciones estándar.",
+          "paper": "E°pila = E°cátodo − E°ánodo = 0,34 − (−0,76) = 0,34 + 0,76 = 1,10 V."
         },
         {
           "what": "Lee la notación",
@@ -2137,7 +2265,8 @@ window.MAER = {
             "Cu(s) | Cu²⁺(aq) || Zn²⁺(aq) | Zn(s)",
             "Zn²⁺(aq) || Cu(s) | Zn(s)"
           ],
-          "explain": "Las fases se separan con una barra; las semiceldas con dos."
+          "explain": "Las fases se separan con una barra; las semiceldas con dos.",
+          "paper": "Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s)."
         }
       ],
       "final": "Ánodo Zn (−), cátodo Cu (+), E° = 1,10 V. Global Zn + Cu²⁺ → Zn²⁺ + Cu. Oxidante Cu²⁺; reductor Zn."
@@ -2159,7 +2288,8 @@ window.MAER = {
             "Pb y Ni",
             "Ag y Pb"
           ],
-          "explain": "−3,05 y −2,71 son inferiores a −0,44 V."
+          "explain": "−3,05 y −2,71 son inferiores a −0,44 V.",
+          "paper": "Orden: Li (−3,05) < Na (−2,71) < Fe (−0,44) < Ni (−0,25) < Pb (−0,13) < Ag (+0,80). Li y Na por debajo de Fe."
         },
         {
           "what": "Busca los extremos",
@@ -2171,7 +2301,8 @@ window.MAER = {
             "Ánodo Ag; cátodo Li",
             "Ánodo Ni; cátodo Pb"
           ],
-          "explain": "Li es el más reductor; Ag⁺ es el ion más oxidante."
+          "explain": "Li es el más reductor; Ag⁺ es el ion más oxidante.",
+          "paper": "Ánodo Li (menor, −); cátodo Ag (mayor, +)."
         },
         {
           "what": "Escribe inversiones",
@@ -2183,7 +2314,8 @@ window.MAER = {
             "Li⁺ + e⁻ → Li; Ag → Ag⁺ + e⁻",
             "Li → Li⁺ + 2 e⁻; Ag⁺ + 2 e⁻ → Ag"
           ],
-          "explain": "Cada metal intercambia 1 e⁻ en los pares dados."
+          "explain": "Cada metal intercambia 1 e⁻ en los pares dados.",
+          "paper": "Oxidación: Li → Li⁺ + e⁻. Reducción: Ag⁺ + e⁻ → Ag. Global: Li + Ag⁺ → Li⁺ + Ag."
         },
         {
           "what": "Resta con paréntesis",
@@ -2195,7 +2327,8 @@ window.MAER = {
             "0,80 − 3,05 = −2,25 V",
             "−3,05 − 0,80 = −3,85 V"
           ],
-          "explain": "3,85 V y ΔG° < 0 en el modelo termodinámico. Li metálico no debe usarse en agua."
+          "explain": "3,85 V y ΔG° < 0 en el modelo termodinámico. Li metálico no debe usarse en agua.",
+          "paper": "E°pila = 0,80 − (−3,05) = 3,85 V. Cálculo formal; no es una pila acuosa de litio real."
         },
         {
           "what": "Concluye con los agentes",
@@ -2207,7 +2340,8 @@ window.MAER = {
             "Ag oxidante; Li⁺ reductor",
             "Li oxidante; Ag⁺ reductor"
           ],
-          "explain": "No confundas las especies iónicas y metálicas. Es una pila formal calculada con potenciales estándar."
+          "explain": "No confundas las especies iónicas y metálicas. Es una pila formal calculada con potenciales estándar.",
+          "paper": "Oxidante Ag⁺ (gana e⁻); reductor Li (pierde e⁻)."
         }
       ],
       "final": "Li + Ag⁺ → Li⁺ + Ag. E° = 3,85 V; Li y Na se oxidan más fácilmente que Fe. Esquema formal: Li(−) | Li⁺ || Ag⁺ | Ag(+); no es un montaje acuoso real con litio."
@@ -2229,7 +2363,8 @@ window.MAER = {
             "Cationes",
             "Electrones"
           ],
-          "explain": "Contrarrestan el exceso de carga positiva."
+          "explain": "Contrarrestan el exceso de carga positiva.",
+          "paper": "Aniones · Contrarrestan el exceso de carga positiva."
         },
         {
           "what": "Compensa el cátodo",
@@ -2241,7 +2376,8 @@ window.MAER = {
             "Aniones",
             "Electrones"
           ],
-          "explain": "Compensan la disminución de carga positiva en esa disolución."
+          "explain": "Compensan la disminución de carga positiva en esa disolución.",
+          "paper": "Cationes · Compensan la disminución de carga positiva en esa disolución."
         },
         {
           "what": "Distingue flechas",
@@ -2253,7 +2389,8 @@ window.MAER = {
             "Ánodo → cátodo",
             "Por el puente como electrones"
           ],
-          "explain": "La corriente convencional en el cable tiene sentido opuesto al movimiento electrónico."
+          "explain": "La corriente convencional en el cable tiene sentido opuesto al movimiento electrónico.",
+          "paper": "Cátodo → ánodo · La corriente convencional en el cable tiene sentido opuesto al movimiento electrónico."
         },
         {
           "what": "Predice el fallo",
@@ -2265,7 +2402,8 @@ window.MAER = {
             "Aporta electrones al ánodo",
             "Aumenta el potencial estándar del cobre"
           ],
-          "explain": "El puente permite el flujo iónico, no el electrónico."
+          "explain": "El puente permite el flujo iónico, no el electrónico.",
+          "paper": "Mantiene electroneutralidad y cierra circuito iónico · El puente permite el flujo iónico, no el electrónico."
         }
       ],
       "final": "Electrones: ánodo → cátodo. Corriente convencional externa: cátodo → ánodo. Aniones → ánodo, cationes → cátodo."
@@ -2287,7 +2425,8 @@ window.MAER = {
             "Ag → Ag⁺ + e⁻",
             "Ag⁺ → Ag + e⁻"
           ],
-          "explain": "Reducción de un catión a metal."
+          "explain": "Reducción de un catión a metal.",
+          "paper": "Ag⁺ + e⁻ → Ag · Reducción de un catión a metal."
         },
         {
           "what": "Compara",
@@ -2299,7 +2438,8 @@ window.MAER = {
             "Au y Fe",
             "Au y Cu"
           ],
-          "explain": "Au tiene 1,52 V y no actuaría espontáneamente como ánodo frente a Ag⁺."
+          "explain": "Au tiene 1,52 V y no actuaría espontáneamente como ánodo frente a Ag⁺.",
+          "paper": "Cu y Fe · Au tiene 1,52 V y no actuaría espontáneamente como ánodo frente a Ag⁺."
         },
         {
           "what": "Calcula la primera opción",
@@ -2311,7 +2451,8 @@ window.MAER = {
             "1,14 V",
             "−0,46 V"
           ],
-          "explain": "0,80−0,34=0,46."
+          "explain": "0,80−0,34=0,46.",
+          "paper": "0,46 V · 0,80−0,34=0,46."
         },
         {
           "what": "Calcula la segunda opción",
@@ -2323,7 +2464,8 @@ window.MAER = {
             "0,36 V",
             "−1,24 V"
           ],
-          "explain": "0,80−(−0,44)=1,24. La pila con Fe tiene mayor fem."
+          "explain": "0,80−(−0,44)=1,24. La pila con Fe tiene mayor fem.",
+          "paper": "1,24 V · 0,80−(−0,44)=1,24. La pila con Fe tiene mayor fem."
         },
         {
           "what": "Iguala e⁻",
@@ -2335,7 +2477,8 @@ window.MAER = {
             "Fe + Ag⁺ → Fe²⁺ + Ag",
             "2 Fe + Ag⁺ → 2 Fe²⁺ + Ag"
           ],
-          "explain": "Los potenciales no se multiplican, aunque sí las semirreacciones."
+          "explain": "Los potenciales no se multiplican, aunque sí las semirreacciones.",
+          "paper": "Fe + 2 Ag⁺ → Fe²⁺ + 2 Ag · Los potenciales no se multiplican, aunque sí las semirreacciones."
         }
       ],
       "final": "Cu/Ag 0,46 V; Fe/Ag 1,24 V. Globales M + 2 Ag⁺ → M²⁺ + 2 Ag (M=Cu o Fe)."
@@ -2357,7 +2500,8 @@ window.MAER = {
             "−0,44 − 0,80 = −1,24 V",
             "0,80 − 0,44 = 0,36 V"
           ],
-          "explain": "Es favorable estándar: Ag⁺ se reduce sobre el metal."
+          "explain": "Es favorable estándar: Ag⁺ se reduce sobre el metal.",
+          "paper": "0,80 − (−0,44) = 1,24 V · Es favorable estándar: Ag⁺ se reduce sobre el metal."
         },
         {
           "what": "Ajusta electrones",
@@ -2369,7 +2513,8 @@ window.MAER = {
             "2 Fe + Ag⁺ → 2 Fe²⁺ + Ag",
             "Fe²⁺ + 2 Ag → Fe + 2 Ag⁺"
           ],
-          "explain": "Masa y carga +2 en ambos lados."
+          "explain": "Masa y carga +2 en ambos lados.",
+          "paper": "Fe + 2 Ag⁺ → Fe²⁺ + 2 Ag · Masa y carga +2 en ambos lados."
         },
         {
           "what": "Prueba manganeso",
@@ -2381,7 +2526,8 @@ window.MAER = {
             "0,74 V",
             "−1,62 V"
           ],
-          "explain": "El proceso propuesto tiene E° negativo; no es espontáneo en estándar."
+          "explain": "El proceso propuesto tiene E° negativo; no es espontáneo en estándar.",
+          "paper": "−1,18 − (−0,44) = −0,74 V · El proceso propuesto tiene E° negativo; no es espontáneo en estándar."
         },
         {
           "what": "Justifica",
@@ -2393,7 +2539,8 @@ window.MAER = {
             "Ambos se depositan",
             "Mn sí; Ag no"
           ],
-          "explain": "La reducción de Ag⁺ acoplada a oxidación Fe es favorable; Mn²⁺ no."
+          "explain": "La reducción de Ag⁺ acoplada a oxidación Fe es favorable; Mn²⁺ no.",
+          "paper": "Ag sí; Mn no, en condiciones estándar · La reducción de Ag⁺ acoplada a oxidación Fe es favorable; Mn²⁺ no."
         }
       ],
       "final": "Ag se deposita (1,24 V); Mn no (−0,74 V para esa reacción)."
@@ -2415,7 +2562,8 @@ window.MAER = {
             "Ni ánodo, Cr cátodo",
             "Ambos cátodos"
           ],
-          "explain": "Cr se oxida, Ni²⁺ se reduce."
+          "explain": "Cr se oxida, Ni²⁺ se reduce.",
+          "paper": "E°(Ni²⁺/Ni)=−0,25 > E°(Cr³⁺/Cr)=−0,74. Cr ánodo (−); Ni cátodo (+)."
         },
         {
           "what": "Iguala los electrones",
@@ -2427,7 +2575,8 @@ window.MAER = {
             "Cr + Ni²⁺ → Cr³⁺ + Ni",
             "3 Cr + 2 Ni²⁺ → 3 Cr³⁺ + 2 Ni"
           ],
-          "explain": "MCM(3,2)=6. Cargas +6 en ambos lados."
+          "explain": "MCM(3,2)=6. Cargas +6 en ambos lados.",
+          "paper": "Cr→Cr³⁺+3e⁻ (×2). Ni²⁺+2e⁻→Ni (×3). Global: 2Cr+3Ni²⁺→2Cr³⁺+3Ni."
         },
         {
           "what": "Escribe fases",
@@ -2439,7 +2588,8 @@ window.MAER = {
             "Ni(s) | Ni²⁺(aq) || Cr³⁺(aq) | Cr(s)",
             "Cr(s) || Ni(s)"
           ],
-          "explain": "El puente salino se representa con ||."
+          "explain": "El puente salino se representa con ||.",
+          "paper": "Cr(s)|Cr³⁺(aq)||Ni²⁺(aq)|Ni(s)."
         },
         {
           "what": "Calcula fem y signo",
@@ -2451,7 +2601,8 @@ window.MAER = {
             "−0,49 V; espontánea",
             "0,99 V; no espontánea"
           ],
-          "explain": "E° positivo implica ΔG° negativo."
+          "explain": "E° positivo implica ΔG° negativo.",
+          "paper": "E°pila=−0,25−(−0,74)=0,49 V; favorable en estándar."
         },
         {
           "what": "Aplica al contacto directo",
@@ -2463,7 +2614,8 @@ window.MAER = {
             "Sí, porque Cr es el cátodo",
             "Sí, porque no hay puente salino"
           ],
-          "explain": "La reacción directa puede suceder sin puente; en la práctica influyen cinética y pasivación."
+          "explain": "La reacción directa puede suceder sin puente; en la práctica influyen cinética y pasivación.",
+          "paper": "Cr + Ni²⁺: se oxida Cr y se deposita Ni en el modelo termodinámico. La cinética puede cambiar la observación."
         }
       ],
       "final": "E°=0,49 V. 2 Cr + 3 Ni²⁺ → 2 Cr³⁺ + 3 Ni. Cr(s)|Cr³⁺(aq)||Ni²⁺(aq)|Ni(s)."
@@ -2485,7 +2637,8 @@ window.MAER = {
             "Au y Mn²⁺",
             "Ag y Mn"
           ],
-          "explain": "Mn metal cede electrones; Au³⁺ los gana."
+          "explain": "Mn metal cede electrones; Au³⁺ los gana.",
+          "paper": "Mn y Au³⁺ · Mn metal cede electrones; Au³⁺ los gana."
         },
         {
           "what": "Ajuste",
@@ -2497,7 +2650,8 @@ window.MAER = {
             "2 Mn + 3 Au³⁺ → 2 Mn²⁺ + 3 Au",
             "Mn + Au³⁺ → Mn²⁺ + Au"
           ],
-          "explain": "Se intercambian 6 e⁻."
+          "explain": "Se intercambian 6 e⁻.",
+          "paper": "3 Mn + 2 Au³⁺ → 3 Mn²⁺ + 2 Au · Se intercambian 6 e⁻."
         },
         {
           "what": "Potencial intensivo",
@@ -2509,7 +2663,8 @@ window.MAER = {
             "6,40 V",
             "0,34 V"
           ],
-          "explain": "1,52−(−1,18)=2,70 V."
+          "explain": "1,52−(−1,18)=2,70 V.",
+          "paper": "2,70 V · 1,52−(−1,18)=2,70 V."
         },
         {
           "what": "Relaciona con Gibbs",
@@ -2521,7 +2676,8 @@ window.MAER = {
             "Positivo, proceso espontáneo",
             "Cero, proceso espontáneo"
           ],
-          "explain": "No se exige memorizar ΔG°=−nFE° en este examen; basta la relación de signos."
+          "explain": "No se exige memorizar ΔG°=−nFE° en este examen; basta la relación de signos.",
+          "paper": "Negativo, proceso espontáneo estándar · No se exige memorizar ΔG°=−nFE° en este examen; basta la relación de signos."
         }
       ],
       "final": "3 Mn + 2 Au³⁺ → 3 Mn²⁺ + 2 Au; E°=2,70 V, ΔG°<0."
@@ -2543,7 +2699,8 @@ window.MAER = {
             "Ag⁺ → Ag",
             "H₂O → O₂"
           ],
-          "explain": "El N pasa de +5 en nitrato a +2 en NO."
+          "explain": "El N pasa de +5 en nitrato a +2 en NO.",
+          "paper": "NO₃⁻ → NO · El N pasa de +5 en nitrato a +2 en NO."
         },
         {
           "what": "Ajusta reducción",
@@ -2555,7 +2712,8 @@ window.MAER = {
             "NO₃⁻ + 2 H⁺ + e⁻ → NO + H₂O",
             "NO₃⁻ + 4 H⁺ → NO + 2 H₂O + 3 e⁻"
           ],
-          "explain": "Carga izquierda −1+4−3=0."
+          "explain": "Carga izquierda −1+4−3=0.",
+          "paper": "NO₃⁻ + 4 H⁺ + 3 e⁻ → NO + 2 H₂O · Carga izquierda −1+4−3=0."
         },
         {
           "what": "Suma con Ag",
@@ -2567,7 +2725,8 @@ window.MAER = {
             "NO₃⁻ + 4 H⁺ + Ag → NO + 2 H₂O + Ag⁺",
             "NO₃⁻ + 3 Ag⁺ → NO + 3 Ag"
           ],
-          "explain": "Se cancelan 3 electrones."
+          "explain": "Se cancelan 3 electrones.",
+          "paper": "NO₃⁻ + 4 H⁺ + 3 Ag → NO + 2 H₂O + 3 Ag⁺ · Se cancelan 3 electrones."
         },
         {
           "what": "Justifica con potencial",
@@ -2579,7 +2738,8 @@ window.MAER = {
             "−0,16 V; Ag puede oxidarse",
             "1,76 V; Ag se reduce"
           ],
-          "explain": "E° estándar positivo. En condiciones reales depende de concentración y cinética."
+          "explain": "E° estándar positivo. En condiciones reales depende de concentración y cinética.",
+          "paper": "0,16 V; Ag puede oxidarse · E° estándar positivo. En condiciones reales depende de concentración y cinética."
         }
       ],
       "final": "NO₃⁻ + 4 H⁺ + 3 Ag → NO + 2 H₂O + 3 Ag⁺; E°=0,16 V."
@@ -2601,7 +2761,8 @@ window.MAER = {
             "2 mol",
             "1 mol"
           ],
-          "explain": "1×(1/2)=0,5 mol de O₂."
+          "explain": "1×(1/2)=0,5 mol de O₂.",
+          "paper": "n(O₂)=1 mol H₃AsO₃ × (1 mol O₂ / 2 mol H₃AsO₃)=0,5 mol O₂."
         },
         {
           "what": "Pasa a litros",
@@ -2613,7 +2774,8 @@ window.MAER = {
             "22,4 L",
             "44,8 L"
           ],
-          "explain": "0,5×22,4=11,2 L."
+          "explain": "0,5×22,4=11,2 L.",
+          "paper": "V(O₂)=0,5 mol × 22,4 L/mol =11,2 L."
         },
         {
           "what": "Corrige por fracción de aire",
@@ -2625,7 +2787,8 @@ window.MAER = {
             "2,35 L",
             "11,2 L"
           ],
-          "explain": "11,2/0,21=53,33 L."
+          "explain": "11,2/0,21=53,33 L.",
+          "paper": "V(aire)=11,2 L / 0,21 = 53,33 L."
         },
         {
           "what": "Calcula el sobrante",
@@ -2637,7 +2800,8 @@ window.MAER = {
             "6,38 L",
             "0,43 L"
           ],
-          "explain": "11,2×0,43=4,816 L."
+          "explain": "11,2×0,43=4,816 L.",
+          "paper": "Fracción no reaccionada=1−0,57=0,43. V(O₂ sobrante)=11,2 L × 0,43=4,82 L."
         }
       ],
       "final": "0,5 mol O₂; 11,2 L O₂; 53,33 L de aire; 4,82 L de O₂ sobrantes."
@@ -2659,7 +2823,8 @@ window.MAER = {
             "4,413 mol",
             "19,61 mol"
           ],
-          "explain": "15/294,2=0,0509857 mol."
+          "explain": "15/294,2=0,0509857 mol.",
+          "paper": "0,0510 mol · 15/294,2=0,0509857 mol."
         },
         {
           "what": "Aplica la proporción 3/2",
@@ -2671,7 +2836,8 @@ window.MAER = {
             "0,0340 mol de cada uno",
             "0,0510 mol de cada uno"
           ],
-          "explain": "0,0509857×3/2=0,0764786 mol."
+          "explain": "0,0509857×3/2=0,0764786 mol.",
+          "paper": "0,0765 mol de cada uno · 0,0509857×3/2=0,0764786 mol."
         },
         {
           "what": "Pasa a gramos",
@@ -2683,7 +2849,8 @@ window.MAER = {
             "1,63 g",
             "0,00239 g"
           ],
-          "explain": "0,0764786×32=2,4473 g."
+          "explain": "0,0764786×32=2,4473 g.",
+          "paper": "2,45 g · 0,0764786×32=2,4473 g."
         },
         {
           "what": "Temperatura absoluta",
@@ -2695,7 +2862,8 @@ window.MAER = {
             "0,157 L",
             "22,4 L"
           ],
-          "explain": "0,0764786×0,082×298,15/1≈1,87 L."
+          "explain": "0,0764786×0,082×298,15/1≈1,87 L.",
+          "paper": "1,87 L · 0,0764786×0,082×298,15/1≈1,87 L."
         }
       ],
       "final": "S: 2,45 g; SO₂: 1,87 L (1 atm, 298,15 K)."
@@ -2717,7 +2885,8 @@ window.MAER = {
             "m=n/M",
             "m=M/n"
           ],
-          "explain": "Las unidades mol × g/mol = g."
+          "explain": "Las unidades mol × g/mol = g.",
+          "paper": "m=n×M · Las unidades mol × g/mol = g."
         },
         {
           "what": "Calcula",
@@ -2729,7 +2898,8 @@ window.MAER = {
             "176 g",
             "0,00568 g"
           ],
-          "explain": "Un cuarto de 44 es 11."
+          "explain": "Un cuarto de 44 es 11.",
+          "paper": "11 g · Un cuarto de 44 es 11."
         },
         {
           "what": "Invierte",
@@ -2741,7 +2911,8 @@ window.MAER = {
             "484 mol",
             "4 mol"
           ],
-          "explain": "11/44=0,25."
+          "explain": "11/44=0,25.",
+          "paper": "0,25 mol · 11/44=0,25."
         },
         {
           "what": "Aplica CN",
@@ -2753,7 +2924,8 @@ window.MAER = {
             "89,6 L",
             "11 L"
           ],
-          "explain": "0,25×22,4=5,6 L."
+          "explain": "0,25×22,4=5,6 L.",
+          "paper": "5,6 L · 0,25×22,4=5,6 L."
         }
       ],
       "final": "11 g; 0,25 mol; 5,6 L a CN."
@@ -2775,7 +2947,8 @@ window.MAER = {
             "Al → Al³⁺ + 3 e⁻ (+)",
             "Al³⁺ + e⁻ → Al (+)"
           ],
-          "explain": "La carga +3 requiere tres electrones."
+          "explain": "La carga +3 requiere tres electrones.",
+          "paper": "Al³⁺ + 3 e⁻ → Al (−) · La carga +3 requiere tres electrones."
         },
         {
           "what": "Calcula electrones",
@@ -2787,7 +2960,8 @@ window.MAER = {
             "12,35 mol",
             "37,04 mol"
           ],
-          "explain": "3×1000/27=111,11."
+          "explain": "3×1000/27=111,11.",
+          "paper": "111,11 mol · 3×1000/27=111,11."
         },
         {
           "what": "Calcula tiempo",
@@ -2799,7 +2973,8 @@ window.MAER = {
             "2,48 h",
             "26,8 h"
           ],
-          "explain": "111,11×96485/400=26801,4 s; /3600≈7,44 h."
+          "explain": "111,11×96485/400=26801,4 s; /3600≈7,44 h.",
+          "paper": "7,44 h · 111,11×96485/400=26801,4 s; /3600≈7,44 h."
         },
         {
           "what": "Distingue modelo",
@@ -2811,7 +2986,8 @@ window.MAER = {
             "O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O",
             "O²⁻ + H₂O → O₂ + e⁻"
           ],
-          "explain": "En fundido: 2 O²⁻ → O₂ + 4 e⁻; en ácido libre O²⁻ se protona. El carbono puede consumirse formando CO₂."
+          "explain": "En fundido: 2 O²⁻ → O₂ + 4 e⁻; en ácido libre O²⁻ se protona. El carbono puede consumirse formando CO₂.",
+          "paper": "2 H₂O → O₂ + 4 H⁺ + 4 e⁻ · En fundido: 2 O²⁻ → O₂ + 4 e⁻; en ácido libre O²⁻ se protona. El carbono puede consumirse formando CO₂."
         },
         {
           "what": "Calcula potencial de la reacción impuesta",
@@ -2823,7 +2999,8 @@ window.MAER = {
             "2,89 V; espontáneo",
             "−0,43 V; espontáneo"
           ],
-          "explain": "−1,66−1,23=−2,89. Requiere energía eléctrica. No es el voltaje operativo industrial real."
+          "explain": "−1,66−1,23=−2,89. Requiere energía eléctrica. No es el voltaje operativo industrial real.",
+          "paper": "−2,89 V; no espontáneo · −1,66−1,23=−2,89. Requiere energía eléctrica. No es el voltaje operativo industrial real."
         }
       ],
       "final": "t≈7,44 h; E° formal=−2,89 V. En fundido 2 O²⁻ → O₂ + 4 e⁻; en agua ácida 2 H₂O → O₂ + 4 H⁺ + 4 e⁻."
@@ -2845,7 +3022,8 @@ window.MAER = {
             "Ag → Ag⁺ + e⁻",
             "Ag⁺ + 2 e⁻ → Ag"
           ],
-          "explain": "Conserva carga: +1−1=0."
+          "explain": "Conserva carga: +1−1=0.",
+          "paper": "Ag⁺ + e⁻ → Ag · Conserva carga: +1−1=0."
         },
         {
           "what": "Calcula mol de plata",
@@ -2857,7 +3035,8 @@ window.MAER = {
             "10 mol",
             "0,1854 mol"
           ],
-          "explain": "10/107,87 = 0,09270 mol; relación 1:1."
+          "explain": "10/107,87 = 0,09270 mol; relación 1:1.",
+          "paper": "0,0927 mol · 10/107,87 = 0,09270 mol; relación 1:1."
         },
         {
           "what": "Calcula carga",
@@ -2869,7 +3048,8 @@ window.MAER = {
             "0,000000961 C",
             "96485 C"
           ],
-          "explain": "0,09270×96485≈8945 C."
+          "explain": "0,09270×96485≈8945 C.",
+          "paper": "8945 C · 0,09270×96485≈8945 C."
         },
         {
           "what": "Calcula duración",
@@ -2881,7 +3061,8 @@ window.MAER = {
             "2,48 h",
             "0,0927 h"
           ],
-          "explain": "8945/0,70≈12778 s; /3600≈3,55 h."
+          "explain": "8945/0,70≈12778 s; /3600≈3,55 h.",
+          "paper": "3,55 h · 8945/0,70≈12778 s; /3600≈3,55 h."
         }
       ],
       "final": "t≈12 778 s = 3,55 h. Las cifras varían ligeramente si M(Ag) se redondea."
@@ -2903,7 +3084,8 @@ window.MAER = {
             "Ácido arsénico y ácido arsenioso",
             "Ácido perarsénico y ácido hipoarsenioso"
           ],
-          "explain": "También se admiten ortoarsenioso y ortoarsénico."
+          "explain": "También se admiten ortoarsenioso y ortoarsénico.",
+          "paper": "Ácido arsenioso y ácido arsénico · También se admiten ortoarsenioso y ortoarsénico."
         },
         {
           "what": "Calcula Cl",
@@ -2915,7 +3097,8 @@ window.MAER = {
             "Ácido clórico",
             "Ácido perclórico"
           ],
-          "explain": "El menor estado de oxidación de la serie usa hipo−...−oso."
+          "explain": "El menor estado de oxidación de la serie usa hipo−...−oso.",
+          "paper": "Ácido hipocloroso · El menor estado de oxidación de la serie usa hipo−...−oso."
         },
         {
           "what": "Reconoce peróxido",
@@ -2927,7 +3110,8 @@ window.MAER = {
             "H₂O",
             "HO₂⁻"
           ],
-          "explain": "Peróxido de hidrógeno es agua oxigenada."
+          "explain": "Peróxido de hidrógeno es agua oxigenada.",
+          "paper": "H₂O₂ · Peróxido de hidrógeno es agua oxigenada."
         },
         {
           "what": "Combina iones",
@@ -2939,7 +3123,8 @@ window.MAER = {
             "K₂MnO₄",
             "KMnO₃"
           ],
-          "explain": "Las cargas +1 y −1 se neutralizan."
+          "explain": "Las cargas +1 y −1 se neutralizan.",
+          "paper": "KMnO₄ · Las cargas +1 y −1 se neutralizan."
         }
       ],
       "final": "H₃AsO₃ arsenioso; H₃AsO₄ arsénico; HClO hipocloroso; H₂O₂; KMnO₄."
@@ -2961,7 +3146,8 @@ window.MAER = {
             "2-metilpentan-4-ona",
             "4-metilpentanal"
           ],
-          "explain": "Cadena principal 5 C, carbonilo en 2, metilo en 4."
+          "explain": "Cadena principal 5 C, carbonilo en 2, metilo en 4.",
+          "paper": "4-metilpentan-2-ona · Cadena principal 5 C, carbonilo en 2, metilo en 4."
         },
         {
           "what": "B: localiza OH",
@@ -2973,7 +3159,8 @@ window.MAER = {
             "3-metilpentan-4-ol",
             "2-metilpentan-3-ol"
           ],
-          "explain": "OH en 2; CH₃ ramificado en 3."
+          "explain": "OH en 2; CH₃ ramificado en 3.",
+          "paper": "3-metilpentan-2-ol · OH en 2; CH₃ ramificado en 3."
         },
         {
           "what": "C: aldehído",
@@ -2985,7 +3172,8 @@ window.MAER = {
             "2,2-dimetilbutanal",
             "3-metilpentan-2-ona"
           ],
-          "explain": "Dos metilos en C3."
+          "explain": "Dos metilos en C3.",
+          "paper": "3,3-dimetilbutanal · Dos metilos en C3."
         },
         {
           "what": "D: éter",
@@ -2997,7 +3185,8 @@ window.MAER = {
             "Propanona; C₆H₁₂O",
             "Propanoato de propilo; C₆H₁₂O₂"
           ],
-          "explain": "También éter dipropílico. El enlace C–O–C es éter."
+          "explain": "También éter dipropílico. El enlace C–O–C es éter.",
+          "paper": "1-propoxipropano; C₆H₁₄O · También éter dipropílico. El enlace C–O–C es éter."
         },
         {
           "what": "Compara fórmulas",
@@ -3009,7 +3198,8 @@ window.MAER = {
             "A/B y C/D",
             "A/D y B/C"
           ],
-          "explain": "Misma fórmula molecular, diferente grupo funcional."
+          "explain": "Misma fórmula molecular, diferente grupo funcional.",
+          "paper": "A/C y B/D · Misma fórmula molecular, diferente grupo funcional."
         }
       ],
       "final": "A 4-metilpentan-2-ona, C₆H₁₂O; B 3-metilpentan-2-ol, C₆H₁₄O; C 3,3-dimetilbutanal, C₆H₁₂O; D 1-propoxipropano, C₆H₁₄O. A/C y B/D isómeros de función."
@@ -3031,7 +3221,8 @@ window.MAER = {
             "NH₂ en C4; CH₃ en C2",
             "NH₂ en C1; CH₃ en C5"
           ],
-          "explain": "Los números son posiciones de sustituyentes."
+          "explain": "Los números son posiciones de sustituyentes.",
+          "paper": "NH₂ en C2; CH₃ en C4 · Los números son posiciones de sustituyentes."
         },
         {
           "what": "Monta la cadena",
@@ -3043,7 +3234,8 @@ window.MAER = {
             "HOOC–CH₂–CH(NH₂)–CH(CH₃)–CH₃",
             "HOOC–CH(NH₂)–CH₂–CH₂–CH₃"
           ],
-          "explain": "La tercera pierde un carbono; la segunda cambia posición amino."
+          "explain": "La tercera pierde un carbono; la segunda cambia posición amino.",
+          "paper": "HOOC–CH(NH₂)–CH₂–CH(CH₃)–CH₃ · La tercera pierde un carbono; la segunda cambia posición amino."
         },
         {
           "what": "Cuenta todos los átomos",
@@ -3055,7 +3247,8 @@ window.MAER = {
             "C₅H₁₁NO₂",
             "C₆H₁₂NO₂"
           ],
-          "explain": "C=6; H=1+1+2+1+3+3+2=13."
+          "explain": "C=6; H=1+1+2+1+3+3+2=13.",
+          "paper": "C₆H₁₃NO₂ · C=6; H=1+1+2+1+3+3+2=13."
         },
         {
           "what": "Desramifica sin cambiar fórmula",
@@ -3067,7 +3260,8 @@ window.MAER = {
             "Ácido 2-aminopentanoico",
             "Ácido 2-amino-4-metilpentanoico"
           ],
-          "explain": "HOOC–CH(NH₂)–CH₂–CH₂–CH₂–CH₃ es lineal; conserva C₆H₁₃NO₂."
+          "explain": "HOOC–CH(NH₂)–CH₂–CH₂–CH₂–CH₃ es lineal; conserva C₆H₁₃NO₂.",
+          "paper": "Ácido 2-aminohexanoico · HOOC–CH(NH₂)–CH₂–CH₂–CH₂–CH₃ es lineal; conserva C₆H₁₃NO₂."
         }
       ],
       "final": "Leucina HOOC–CH(NH₂)–CH₂–CH(CH₃)–CH₃, C₆H₁₃NO₂. Isómero: ácido 2-aminohexanoico."
@@ -3089,7 +3283,8 @@ window.MAER = {
             "Eliminación",
             "Esterificación"
           ],
-          "explain": "Se añade HBr al enlace doble (sin peróxidos)."
+          "explain": "Se añade HBr al enlace doble (sin peróxidos).",
+          "paper": "Adición electrófila · Se añade HBr al enlace doble (sin peróxidos)."
         },
         {
           "what": "Busca simetría",
@@ -3101,7 +3296,8 @@ window.MAER = {
             "Hex-1-eno",
             "Hex-2-eno"
           ],
-          "explain": "CH₃CH₂CH=CHCH₂CH₃ es simétrico."
+          "explain": "CH₃CH₂CH=CHCH₂CH₃ es simétrico.",
+          "paper": "Hex-3-eno · CH₃CH₂CH=CHCH₂CH₃ es simétrico."
         },
         {
           "what": "Completa producto",
@@ -3113,7 +3309,8 @@ window.MAER = {
             "CH₃–CH(Br)–CH₂–CH₂–CH₂–CH₃",
             "CH₃–CH₂–CHBr=CH–CH₂–CH₃"
           ],
-          "explain": "3-bromohexano. En un medio aquiral pueden formarse los dos enantiómeros."
+          "explain": "3-bromohexano. En un medio aquiral pueden formarse los dos enantiómeros.",
+          "paper": "CH₃–CH₂–CH(Br)–CH₂–CH₂–CH₃ · 3-bromohexano. En un medio aquiral pueden formarse los dos enantiómeros."
         },
         {
           "what": "Nombra regla",
@@ -3125,7 +3322,8 @@ window.MAER = {
             "Záitsev",
             "Faraday"
           ],
-          "explain": "En el hex-3-eno no hay una preferencia constitucional entre los dos C equivalentes."
+          "explain": "En el hex-3-eno no hay una preferencia constitucional entre los dos C equivalentes.",
+          "paper": "Markovnikov · En el hex-3-eno no hay una preferencia constitucional entre los dos C equivalentes."
         }
       ],
       "final": "Hex-3-eno + HBr → 3-bromohexano; adición electrófila, regla de Markovnikov (simetría; puede ser racémico)."
@@ -3147,7 +3345,8 @@ window.MAER = {
             "Adición de agua",
             "Sustitución nucleófila"
           ],
-          "explain": "Se elimina OH y un H de carbono vecino."
+          "explain": "Se elimina OH y un H de carbono vecino.",
+          "paper": "Eliminación (deshidratación) · Se elimina OH y un H de carbono vecino."
         },
         {
           "what": "Elimina hacia C3",
@@ -3159,7 +3358,8 @@ window.MAER = {
             "3-metilpent-1-eno",
             "3-metilpentano"
           ],
-          "explain": "CH₃–CH=C(CH₃)–CH₂–CH₃ posee tres sustituyentes carbonados en el doble enlace."
+          "explain": "CH₃–CH=C(CH₃)–CH₂–CH₃ posee tres sustituyentes carbonados en el doble enlace.",
+          "paper": "3-metilpent-2-eno · CH₃–CH=C(CH₃)–CH₂–CH₃ posee tres sustituyentes carbonados en el doble enlace."
         },
         {
           "what": "Elimina hacia C1",
@@ -3171,7 +3371,8 @@ window.MAER = {
             "3-metilpent-3-eno",
             "3-metilpentan-2-ona"
           ],
-          "explain": "CH₂=CH–CH(CH₃)–CH₂–CH₃. En una reacción real pueden existir otros productos por reorganización."
+          "explain": "CH₂=CH–CH(CH₃)–CH₂–CH₃. En una reacción real pueden existir otros productos por reorganización.",
+          "paper": "3-metilpent-1-eno · CH₂=CH–CH(CH₃)–CH₂–CH₃. En una reacción real pueden existir otros productos por reorganización."
         },
         {
           "what": "Nombra regla y subproducto",
@@ -3183,7 +3384,8 @@ window.MAER = {
             "Markovnikov; H₂",
             "Faraday; O₂"
           ],
-          "explain": "El alqueno más sustituido suele ser mayoritario."
+          "explain": "El alqueno más sustituido suele ser mayoritario.",
+          "paper": "Záitsev; H₂O · El alqueno más sustituido suele ser mayoritario."
         }
       ],
       "final": "Productos directos: 3-metilpent-2-eno (mayoritario) o 3-metilpent-1-eno (minoritario), más H₂O; eliminación, Záitsev."
@@ -3205,7 +3407,8 @@ window.MAER = {
             "NH₂ → NHCH₃",
             "CH₃ → COOH"
           ],
-          "explain": "El carboxilo se esterifica."
+          "explain": "El carboxilo se esterifica.",
+          "paper": "COOH → COOCH₃ · El carboxilo se esterifica."
         },
         {
           "what": "Escribe producto",
@@ -3217,7 +3420,8 @@ window.MAER = {
             "2-aminohexanoato de metilo",
             "4-metilpentan-2-amina"
           ],
-          "explain": "El radical metilo viene del metanol."
+          "explain": "El radical metilo viene del metanol.",
+          "paper": "2-amino-4-metilpentanoato de metilo · El radical metilo viene del metanol."
         },
         {
           "what": "Clasifica",
@@ -3229,7 +3433,8 @@ window.MAER = {
             "Eliminación; HBr",
             "Adición; agua"
           ],
-          "explain": "Esterificación de Fischer, suele catalizarse con ácido."
+          "explain": "Esterificación de Fischer, suele catalizarse con ácido.",
+          "paper": "Esterificación; agua · Esterificación de Fischer, suele catalizarse con ácido."
         },
         {
           "what": "Cambia solo el amino",
@@ -3241,7 +3446,8 @@ window.MAER = {
             "Ácido 2-hidroxipentanoico",
             "Ácido 4-hidroxi-2-metilpentanoico"
           ],
-          "explain": "La corrección manuscrita omite 4-metil en el nombre, aunque lo conserva en el dibujo."
+          "explain": "La corrección manuscrita omite 4-metil en el nombre, aunque lo conserva en el dibujo.",
+          "paper": "Ácido 2-hidroxi-4-metilpentanoico · La corrección manuscrita omite 4-metil en el nombre, aunque lo conserva en el dibujo."
         }
       ],
       "final": "CH₃O–C(=O)–CH(NH₂)–CH₂–CH(CH₃)–CH₃ + H₂O; ácido 2-hidroxi-4-metilpentanoico HOOC–CH(OH)–CH₂–CH(CH₃)–CH₃."
@@ -3263,7 +3469,8 @@ window.MAER = {
             "–CH₃",
             "–NH₂"
           ],
-          "explain": "Con un reductor fuerte apropiado, el carbono carboxílico baja su número de oxidación."
+          "explain": "Con un reductor fuerte apropiado, el carbono carboxílico baja su número de oxidación.",
+          "paper": "–COOH · Con un reductor fuerte apropiado, el carbono carboxílico baja su número de oxidación."
         },
         {
           "what": "Reducción completa",
@@ -3275,7 +3482,8 @@ window.MAER = {
             "–COOCH₃",
             "–COOH"
           ],
-          "explain": "Con condiciones compatibles con el resto de la molécula, el producto es un aminoalcohol."
+          "explain": "Con condiciones compatibles con el resto de la molécula, el producto es un aminoalcohol.",
+          "paper": "–CH₂OH · Con condiciones compatibles con el resto de la molécula, el producto es un aminoalcohol."
         },
         {
           "what": "Nombra sin perder rama",
@@ -3287,7 +3495,8 @@ window.MAER = {
             "2-aminopentan-1-ol",
             "Ácido 2-amino-4-metilpentanoico"
           ],
-          "explain": "El OH tiene prioridad de nomenclatura sobre amino."
+          "explain": "El OH tiene prioridad de nomenclatura sobre amino.",
+          "paper": "2-amino-4-metilpentan-1-ol · El OH tiene prioridad de nomenclatura sobre amino."
         },
         {
           "what": "Distingue reducción parcial",
@@ -3299,7 +3508,8 @@ window.MAER = {
             "2-aminopentanal",
             "2-amino-4-metilpentan-1-ol"
           ],
-          "explain": "La rama 4-metil no desaparece. En examen indica hipótesis y consulta al profesor qué producto espera."
+          "explain": "La rama 4-metil no desaparece. En examen indica hipótesis y consulta al profesor qué producto espera.",
+          "paper": "2-amino-4-metilpentanal · La rama 4-metil no desaparece. En examen indica hipótesis y consulta al profesor qué producto espera."
         }
       ],
       "final": "Reducción completa usual: 2-amino-4-metilpentan-1-ol. Reducción parcial según dibujo del profesor: 2-amino-4-metilpentanal; requiere una ruta selectiva."
@@ -3321,7 +3531,8 @@ window.MAER = {
             "Cu",
             "Cu²⁺"
           ],
-          "explain": "Fe metálico tiene E° menor y se oxida."
+          "explain": "Fe metálico tiene E° menor y se oxida.",
+          "paper": "Fe · Fe metálico tiene E° menor y se oxida."
         },
         {
           "what": "Ajusta semirreacciones",
@@ -3333,7 +3544,8 @@ window.MAER = {
             "Fe²⁺ + Cu → Fe + Cu²⁺",
             "2 Fe + Cu²⁺ → 2 Fe²⁺ + Cu"
           ],
-          "explain": "Carga +2 y un Fe y Cu en cada miembro."
+          "explain": "Carga +2 y un Fe y Cu en cada miembro.",
+          "paper": "Fe + Cu²⁺ → Fe²⁺ + Cu · Carga +2 y un Fe y Cu en cada miembro."
         },
         {
           "what": "Calcula",
@@ -3345,7 +3557,8 @@ window.MAER = {
             "−0,10 V",
             "−0,78 V"
           ],
-          "explain": "Resta un negativo: suma."
+          "explain": "Resta un negativo: suma.",
+          "paper": "0,78 V · Resta un negativo: suma."
         },
         {
           "what": "Identifica agentes",
@@ -3357,7 +3570,8 @@ window.MAER = {
             "Cu reductor, Fe²⁺ oxidante",
             "Fe²⁺ reductor, Cu oxidante"
           ],
-          "explain": "El metal Fe da electrones al catión Cu²⁺."
+          "explain": "El metal Fe da electrones al catión Cu²⁺.",
+          "paper": "Fe reductor, Cu²⁺ oxidante · El metal Fe da electrones al catión Cu²⁺."
         }
       ],
       "final": "Fe(−)|Fe²⁺||Cu²⁺|Cu(+); E°=0,78 V."
@@ -3379,7 +3593,8 @@ window.MAER = {
             "Cr³⁺",
             "2 Fe³⁺"
           ],
-          "explain": "Conserva dos Cr."
+          "explain": "Conserva dos Cr.",
+          "paper": "2 Cr³⁺ · Conserva dos Cr."
         },
         {
           "what": "Completa masa",
@@ -3391,7 +3606,8 @@ window.MAER = {
             "6 e⁻ a la derecha",
             "7 e⁻ a la izquierda"
           ],
-          "explain": "Cr: +6 a +3, 3 e⁻ por Cr; total 6."
+          "explain": "Cr: +6 a +3, 3 e⁻ por Cr; total 6.",
+          "paper": "6 e⁻ a la izquierda · Cr: +6 a +3, 3 e⁻ por Cr; total 6."
         },
         {
           "what": "Une semirreacciones",
@@ -3403,7 +3619,8 @@ window.MAER = {
             "Cr₂O₇²⁻ + 14 H⁺ + Fe²⁺ → 2 Cr³⁺ + 7 H₂O + Fe³⁺",
             "Cr₂O₇²⁻ + 7 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺"
           ],
-          "explain": "Carga izquierda +24; derecha +24."
+          "explain": "Carga izquierda +24; derecha +24.",
+          "paper": "Cr₂O₇²⁻ + 14 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺ · Carga izquierda +24; derecha +24."
         },
         {
           "what": "Revisa",
@@ -3415,7 +3632,8 @@ window.MAER = {
             "Fe²⁺",
             "Fe³⁺"
           ],
-          "explain": "El Cr(VI) se reduce a Cr(III)."
+          "explain": "El Cr(VI) se reduce a Cr(III).",
+          "paper": "Cr₂O₇²⁻ · El Cr(VI) se reduce a Cr(III)."
         }
       ],
       "final": "Cr₂O₇²⁻ + 14 H⁺ + 6 Fe²⁺ → 2 Cr³⁺ + 7 H₂O + 6 Fe³⁺."
@@ -3437,7 +3655,8 @@ window.MAER = {
             "30 s",
             "0,5 s"
           ],
-          "explain": "30×60=1800."
+          "explain": "30×60=1800.",
+          "paper": "1800 s · 30×60=1800."
         },
         {
           "what": "Calcula Q",
@@ -3449,7 +3668,8 @@ window.MAER = {
             "60 C",
             "900 C"
           ],
-          "explain": "2×1800=3600 C."
+          "explain": "2×1800=3600 C.",
+          "paper": "3600 C · 2×1800=3600 C."
         },
         {
           "what": "Relaciona cobre y e⁻",
@@ -3461,7 +3681,8 @@ window.MAER = {
             "0,03731 mol",
             "0,07462 mol"
           ],
-          "explain": "3600/(2×96485)=0,0186558."
+          "explain": "3600/(2×96485)=0,0186558.",
+          "paper": "0,01866 mol · 3600/(2×96485)=0,0186558."
         },
         {
           "what": "Convierte",
@@ -3473,7 +3694,8 @@ window.MAER = {
             "2,37 g",
             "0,000294 g"
           ],
-          "explain": "0,0186558×63,5≈1,18 g."
+          "explain": "0,0186558×63,5≈1,18 g.",
+          "paper": "1,18 g · 0,0186558×63,5≈1,18 g."
         }
       ],
       "final": "1,18 g de Cu."
@@ -3495,7 +3717,8 @@ window.MAER = {
             "CH₃–CO–CH₂–CH₃",
             "CH₃–O–CH₃"
           ],
-          "explain": "Tiene 4 C y OH terminal."
+          "explain": "Tiene 4 C y OH terminal.",
+          "paper": "CH₃–CH₂–CH₂–CH₂OH · Tiene 4 C y OH terminal."
         },
         {
           "what": "Posición",
@@ -3507,7 +3730,8 @@ window.MAER = {
             "Isómeros de cadena",
             "Isómeros de función"
           ],
-          "explain": "Los dos son alcoholes lineales."
+          "explain": "Los dos son alcoholes lineales.",
+          "paper": "Isómeros de posición · Los dos son alcoholes lineales."
         },
         {
           "what": "Cadena",
@@ -3519,7 +3743,8 @@ window.MAER = {
             "Isómeros de función",
             "No son isómeros"
           ],
-          "explain": "Misma fórmula C₄H₁₀O, esqueleto distinto."
+          "explain": "Misma fórmula C₄H₁₀O, esqueleto distinto.",
+          "paper": "Isómeros de cadena · Misma fórmula C₄H₁₀O, esqueleto distinto."
         },
         {
           "what": "Función",
@@ -3531,7 +3756,8 @@ window.MAER = {
             "Isómeros de posición",
             "Isómeros geométricos"
           ],
-          "explain": "Alcohol frente a éter."
+          "explain": "Alcohol frente a éter.",
+          "paper": "Isómeros de función · Alcohol frente a éter."
         }
       ],
       "final": "C₄H₁₀O; posición, cadena y función según los pares indicados."
@@ -3553,7 +3779,8 @@ window.MAER = {
             "0,20 mol",
             "0,40 mol"
           ],
-          "explain": "0,40×2=0,80."
+          "explain": "0,40×2=0,80.",
+          "paper": "0,80 mol · 0,40×2=0,80."
         },
         {
           "what": "Rendimiento",
@@ -3565,7 +3792,8 @@ window.MAER = {
             "1,07 mol",
             "0,20 mol"
           ],
-          "explain": "0,80×0,75=0,60."
+          "explain": "0,80×0,75=0,60.",
+          "paper": "0,60 mol · 0,80×0,75=0,60."
         },
         {
           "what": "Temperatura",
@@ -3577,7 +3805,8 @@ window.MAER = {
             "27 K",
             "246 K"
           ],
-          "explain": "27+273,15=300,15 K."
+          "explain": "27+273,15=300,15 K.",
+          "paper": "300 K (aprox.) · 27+273,15=300,15 K."
         },
         {
           "what": "Volumen",
@@ -3589,7 +3818,8 @@ window.MAER = {
             "1,33 L",
             "19,7 L"
           ],
-          "explain": "0,60×0,082×300,15/1=14,77 L."
+          "explain": "0,60×0,082×300,15/1=14,77 L.",
+          "paper": "14,8 L · 0,60×0,082×300,15/1=14,77 L."
         }
       ],
       "final": "14,8 L de gas."
@@ -3611,7 +3841,8 @@ window.MAER = {
             "1-bromopropano",
             "Prop-1-eno"
           ],
-          "explain": "CH₃–CHBr–CH₃ según Markovnikov."
+          "explain": "CH₃–CHBr–CH₃ según Markovnikov.",
+          "paper": "2-bromopropano · CH₃–CHBr–CH₃ según Markovnikov."
         },
         {
           "what": "Clasifica",
@@ -3623,7 +3854,8 @@ window.MAER = {
             "Eliminación",
             "Esterificación"
           ],
-          "explain": "Se añade HBr."
+          "explain": "Se añade HBr.",
+          "paper": "Adición electrófila · Se añade HBr."
         },
         {
           "what": "Esterifica",
@@ -3635,7 +3867,8 @@ window.MAER = {
             "CH₃COOCH₃ + H₂",
             "CH₃CH₂COOH + H₂O"
           ],
-          "explain": "El grupo etilo procede de etanol."
+          "explain": "El grupo etilo procede de etanol.",
+          "paper": "CH₃COOCH₂CH₃ + H₂O · El grupo etilo procede de etanol."
         },
         {
           "what": "Nombra",
@@ -3647,7 +3880,8 @@ window.MAER = {
             "Propanoato de metilo",
             "Etanoato de metilo"
           ],
-          "explain": "El ácido da el nombre etanoato y el alcohol etilo."
+          "explain": "El ácido da el nombre etanoato y el alcohol etilo.",
+          "paper": "Etanoato de etilo · El ácido da el nombre etanoato y el alcohol etilo."
         }
       ],
       "final": "2-bromopropano; etanoato de etilo + H₂O."
@@ -3669,7 +3903,8 @@ window.MAER = {
             "MnO₂ + 2 H₂O + 2 e⁻ → Mn²⁺ + 4 OH⁻",
             "Mn²⁺ + 2 OH⁻ → MnO₂ + e⁻"
           ],
-          "explain": "Se cumple masa y carga."
+          "explain": "Se cumple masa y carga.",
+          "paper": "Mn²⁺ + 4 OH⁻ → MnO₂ + 2 H₂O + 2 e⁻ · Se cumple masa y carga."
         },
         {
           "what": "Reducción",
@@ -3681,7 +3916,8 @@ window.MAER = {
             "Au → Au³⁺ + 3 e⁻",
             "Au³⁺ + e⁻ → Au"
           ],
-          "explain": "Se reduce de +3 a 0."
+          "explain": "Se reduce de +3 a 0.",
+          "paper": "Au³⁺ + 3 e⁻ → Au · Se reduce de +3 a 0."
         },
         {
           "what": "Combina",
@@ -3693,7 +3929,8 @@ window.MAER = {
             "2 Mn²⁺ + 3 Au³⁺ → 2 MnO₂ + 3 Au",
             "3 Mn²⁺ + 6 OH⁻ + 2 Au³⁺ → 3 MnO₂ + 2 Au"
           ],
-          "explain": "Multiplica Mn por 3 y Au por 2; carga 0."
+          "explain": "Multiplica Mn por 3 y Au por 2; carga 0.",
+          "paper": "3 Mn²⁺ + 12 OH⁻ + 2 Au³⁺ → 3 MnO₂ + 6 H₂O + 2 Au · Multiplica Mn por 3 y Au por 2; carga 0."
         },
         {
           "what": "Resta",
@@ -3705,10 +3942,496 @@ window.MAER = {
             "2,73 V",
             "−0,27 V"
           ],
-          "explain": "1,50−1,23=0,27. El potencial real de pares que dependen del pH cambia con el medio."
+          "explain": "1,50−1,23=0,27. El potencial real de pares que dependen del pH cambia con el medio.",
+          "paper": "0,27 V · 1,50−1,23=0,27. El potencial real de pares que dependen del pH cambia con el medio."
         }
       ],
       "final": "Fem formal 0,27 V; ΔG° negativa al usar los valores dados. El E del par MnO₂/Mn²⁺ depende del pH."
+    },
+    {
+      "code": "Q-FIC-01",
+      "topic": "CERO",
+      "title": "Lee el agua",
+      "level": "Principiante",
+      "statement": "¿Cuántos átomos H y O hay en una molécula de H₂O?",
+      "concept": "Un átomo es una unidad de un elemento químico. Elementos distintos tienen distinto número de protones. La tabla periódica asigna a cada elemento un símbolo: H hidrógeno, O oxígeno, C carbono, Fe hierro, Zn cinc, Cu cobre, Ag plata, Li litio. Una molécula es un conjunto de átomos unidos; no todos los materiales están formados por moléculas independientes (un metal o una sal son ejemplos).",
+      "analogy": "Las letras forman palabras: H y O son los símbolos, H₂O es una fórmula que representa una molécula de agua. No confundir la analogía con letras reales.",
+      "example": "En CO₂ hay un átomo de C y dos de O; por tanto, 3 átomos en esa molécula.",
+      "board": [
+        "H = hidrógeno; O = oxígeno; Fe = hierro",
+        "H₂O = 2 H + 1 O; CO₂ = 1 C + 2 O",
+        "NaCl tiene Na y Cl en proporción 1:1; es una sal."
+      ],
+      "steps": [
+        {
+          "what": "Aplica lo aprendido",
+          "why": "Lee el enunciado y aplica el concepto anterior. Resuelve en papel antes de elegir.",
+          "q": "¿Cuántos átomos H y O hay en una molécula de H₂O?",
+          "answer": "H=2; O=1",
+          "options": [
+            "H=2; O=1",
+            "H=1; O=2",
+            "H=2; O=2"
+          ],
+          "explain": "El ₂ va detrás de H, y O sin subíndice vale uno.",
+          "paper": "H₂O: 2 átomos H y 1 átomo O."
+        }
+      ],
+      "final": "H₂O: 2 átomos H y 1 átomo O.",
+      "check": "Resuélvelo sin mirar y explica por qué.",
+      "support": "Q-CER-01",
+      "variant": true
+    },
+    {
+      "code": "Q-FIC-02",
+      "topic": "CERO",
+      "title": "Cuenta tres moléculas",
+      "level": "Principiante",
+      "statement": "¿Cuántos H y O hay en 3 H₂O?",
+      "concept": "Los números pequeños abajo indican cuántos átomos o grupos hay en una unidad. El número grande delante multiplica toda la fórmula. El subíndice tras paréntesis multiplica todo lo encerrado.",
+      "analogy": "Una caja trae dos botellas; tres cajas traen seis. El coeficiente cuenta cajas; el subíndice cuenta lo que hay dentro.",
+      "example": "2 Ca(OH)₂ significa dos unidades de fórmula: 2 Ca, 4 O y 4 H.",
+      "board": [
+        "H₂O: H=2, O=1",
+        "3 H₂O: H=3×2=6, O=3×1=3",
+        "Ca(OH)₂: O=2 y H=2; 2 Ca(OH)₂: Ca=2, O=4, H=4"
+      ],
+      "steps": [
+        {
+          "what": "Aplica lo aprendido",
+          "why": "Lee el enunciado y aplica el concepto anterior. Resuelve en papel antes de elegir.",
+          "q": "¿Cuántos H y O hay en 3 H₂O?",
+          "answer": "H=6; O=3",
+          "options": [
+            "H=6; O=3",
+            "H=2; O=3",
+            "H=3; O=6"
+          ],
+          "explain": "El 3 multiplica cada átomo de la fórmula; H=3×2 y O=3×1.",
+          "paper": "3 H₂O: H=3×2=6; O=3×1=3."
+        }
+      ],
+      "final": "3 H₂O: H=3×2=6; O=3×1=3.",
+      "check": "Resuélvelo sin mirar y explica por qué.",
+      "support": "Q-CER-02",
+      "variant": true
+    },
+    {
+      "code": "Q-FIC-03",
+      "topic": "CERO",
+      "title": "Ganar electrones",
+      "level": "Principiante",
+      "statement": "Un átomo neutro gana 2 electrones. ¿Qué carga queda?",
+      "concept": "Los protones tienen carga +1; los electrones carga −1; los neutrones no aportan carga. Un átomo neutro tiene iguales cantidades de protones y electrones. Un ion es un átomo o grupo con carga neta. Si pierde electrones queda positivo (catión); si gana electrones queda negativo (anión). La carga del electrón se escribe e⁻. Los protones del núcleo no se intercambian en una reacción química ordinaria.",
+      "analogy": "Piensa en una cuenta de puntos: cada + suma 1, cada − resta 1. Quitar un − hace que el resultado suba.",
+      "example": "Na neutro tiene 11 protones y 11 electrones. Na⁺ tiene 11 protones y 10 electrones; ha perdido un electrón. Cl⁻ tiene un electrón de más respecto a Cl neutro.",
+      "board": [
+        "Carga = protones − electrones",
+        "11 − 11 = 0 (Na)",
+        "11 − 10 = +1 (Na⁺)",
+        "Cl + e⁻ → Cl⁻"
+      ],
+      "steps": [
+        {
+          "what": "Aplica lo aprendido",
+          "why": "Lee el enunciado y aplica el concepto anterior. Resuelve en papel antes de elegir.",
+          "q": "Un átomo neutro gana 2 electrones. ¿Qué carga queda?",
+          "answer": "−2",
+          "options": [
+            "−2",
+            "+2",
+            "0"
+          ],
+          "explain": "Un electrón tiene carga negativa; 0−2=−2.",
+          "paper": "Carga inicial 0; gana 2 e⁻, carga final −2."
+        }
+      ],
+      "final": "Carga inicial 0; gana 2 e⁻, carga final −2.",
+      "check": "Resuélvelo sin mirar y explica por qué.",
+      "support": "Q-CER-03",
+      "variant": true
+    },
+    {
+      "code": "Q-FIC-04",
+      "topic": "CERO",
+      "title": "Interpreta una flecha",
+      "level": "Principiante",
+      "statement": "En Fe(s) → Fe²⁺(aq) + 2 e⁻, ¿qué hay a la izquierda y a la derecha?",
+      "concept": "Una reacción transforma sustancias. A la izquierda de → están los reactivos (lo que entra); a la derecha los productos (lo que sale). Entre fórmulas, + significa «junto con»; arriba junto al símbolo puede ser carga. (s) sólido, (l) líquido, (g) gas, (aq) disuelto en agua. Una semirreacción describe solo una parte del intercambio electrónico.",
+      "analogy": "La flecha es una receta: ingredientes → resultado. No crea ni destruye átomos.",
+      "example": "2 H₂(g) + O₂(g) → 2 H₂O(l). Entran hidrógeno y oxígeno; se forma agua.",
+      "board": [
+        "Reactivos | → | Productos",
+        "2 H₂ + O₂ → 2 H₂O",
+        "H a izquierda = 4, derecha = 4; O: 2 y 2"
+      ],
+      "steps": [
+        {
+          "what": "Aplica lo aprendido",
+          "why": "Lee el enunciado y aplica el concepto anterior. Resuelve en papel antes de elegir.",
+          "q": "En Fe(s) → Fe²⁺(aq) + 2 e⁻, ¿qué hay a la izquierda y a la derecha?",
+          "answer": "Fe sólido a la izquierda; ion Fe²⁺ y 2 e⁻ a la derecha",
+          "options": [
+            "Fe sólido a la izquierda; ion Fe²⁺ y 2 e⁻ a la derecha",
+            "Ion Fe²⁺ y e⁻ a la izquierda",
+            "Fe sólido y Fe²⁺ a la izquierda"
+          ],
+          "explain": "La flecha va del reactivo Fe al ion y los electrones; (s) es sólido, (aq) disuelto en agua.",
+          "paper": "Reactivo: Fe(s). Productos de la semirreacción: Fe²⁺(aq) y 2 e⁻."
+        }
+      ],
+      "final": "Reactivo: Fe(s). Productos de la semirreacción: Fe²⁺(aq) y 2 e⁻.",
+      "check": "Resuélvelo sin mirar y explica por qué.",
+      "support": "Q-CER-04",
+      "variant": true
+    },
+    {
+      "code": "Q-FIC-05",
+      "topic": "CERO",
+      "title": "Ajustar amoníaco",
+      "level": "Principiante",
+      "statement": "Ajusta N₂ + H₂ → NH₃ sin cambiar los subíndices.",
+      "concept": "En una ecuación ajustada hay igual número de átomos de cada elemento a ambos lados. Solo cambia el coeficiente delante de la fórmula; nunca el subíndice de una sustancia.",
+      "analogy": "Si montas bicicletas, hacen falta dos ruedas por bicicleta: no desaparecen ruedas, cambia el número de bicicletas.",
+      "example": "H₂ + O₂ → H₂O. O: 2 a izquierda, 1 derecha. Pon 2 delante de H₂O. Ahora H: 2 izquierda, 4 derecha. Pon 2 delante de H₂. Resultado 2 H₂ + O₂ → 2 H₂O.",
+      "board": [
+        "H₂ + O₂ → H₂O",
+        "O: 2 ≠ 1 → 2 H₂O",
+        "H: 2 ≠ 4 → 2 H₂",
+        "2 H₂ + O₂ → 2 H₂O; H: 4=4, O: 2=2"
+      ],
+      "steps": [
+        {
+          "what": "Aplica lo aprendido",
+          "why": "Lee el enunciado y aplica el concepto anterior. Resuelve en papel antes de elegir.",
+          "q": "Ajusta N₂ + H₂ → NH₃ sin cambiar los subíndices.",
+          "answer": "N₂ + 3 H₂ → 2 NH₃",
+          "options": [
+            "N₂ + 3 H₂ → 2 NH₃",
+            "N₂ + H₂ → 2 NH₃",
+            "2 N₂ + 3 H₂ → NH₃"
+          ],
+          "explain": "Primero N: coloca 2 delante de NH₃. Ahora hay 6 H a la derecha, coloca 3 delante de H₂.",
+          "paper": "N₂ + 3 H₂ → 2 NH₃. N: 2=2; H: 6=6."
+        }
+      ],
+      "final": "N₂ + 3 H₂ → 2 NH₃. N: 2=2; H: 6=6.",
+      "check": "Resuélvelo sin mirar y explica por qué.",
+      "support": "Q-CER-05",
+      "variant": true
+    },
+    {
+      "code": "Q-FIC-06",
+      "topic": "CERO",
+      "title": "Ordena números negativos",
+      "level": "Principiante",
+      "statement": "Ordena −3,05; +0,80; −0,44 de menor a mayor.",
+      "concept": "Restar un negativo equivale a sumar: a−(−b)=a+b. Una igualdad se conserva si haces la misma operación en ambos miembros. El mínimo común múltiplo (MCM) de dos enteros positivos es el menor múltiplo positivo que comparten.",
+      "analogy": "Una deuda de 3 euros que se elimina equivale a ganar 3. Para igualar paquetes de 2 y de 3, usa 6 unidades.",
+      "example": "0,34−(−0,76)=1,10. Si 3+x−6=0, entonces x−3=0, suma 3: x=3. MCM(2,3)=6: 2×3 y 3×2.",
+      "board": [
+        "−0,76 < +0,34",
+        "0,34−(−0,76)=0,34+0,76=1,10",
+        "3+x−6=0 → x−3=0 → x=3",
+        "2,4,6; 3,6 → MCM=6"
+      ],
+      "steps": [
+        {
+          "what": "Aplica lo aprendido",
+          "why": "Lee el enunciado y aplica el concepto anterior. Resuelve en papel antes de elegir.",
+          "q": "Ordena −3,05; +0,80; −0,44 de menor a mayor.",
+          "answer": "−3,05; −0,44; +0,80",
+          "options": [
+            "−3,05; −0,44; +0,80",
+            "−0,44; −3,05; +0,80",
+            "+0,80; −0,44; −3,05"
+          ],
+          "explain": "En la recta numérica, los negativos más alejados de cero son menores.",
+          "paper": "−3,05 < −0,44 < +0,80."
+        }
+      ],
+      "final": "−3,05 < −0,44 < +0,80.",
+      "check": "Resuélvelo sin mirar y explica por qué.",
+      "support": "Q-CER-06",
+      "variant": true
+    },
+    {
+      "code": "Q-FIC-07",
+      "topic": "CERO",
+      "title": "Resta de potenciales",
+      "level": "Principiante",
+      "statement": "Calcula 0,34 − (−0,76).",
+      "concept": "Restar un negativo equivale a sumar: a−(−b)=a+b. Una igualdad se conserva si haces la misma operación en ambos miembros. El mínimo común múltiplo (MCM) de dos enteros positivos es el menor múltiplo positivo que comparten.",
+      "analogy": "Una deuda de 3 euros que se elimina equivale a ganar 3. Para igualar paquetes de 2 y de 3, usa 6 unidades.",
+      "example": "0,34−(−0,76)=1,10. Si 3+x−6=0, entonces x−3=0, suma 3: x=3. MCM(2,3)=6: 2×3 y 3×2.",
+      "board": [
+        "−0,76 < +0,34",
+        "0,34−(−0,76)=0,34+0,76=1,10",
+        "3+x−6=0 → x−3=0 → x=3",
+        "2,4,6; 3,6 → MCM=6"
+      ],
+      "steps": [
+        {
+          "what": "Aplica lo aprendido",
+          "why": "Lee el enunciado y aplica el concepto anterior. Resuelve en papel antes de elegir.",
+          "q": "Calcula 0,34 − (−0,76).",
+          "answer": "1,10",
+          "options": [
+            "1,10",
+            "−0,42",
+            "−1,10"
+          ],
+          "explain": "Restar un negativo equivale a sumar su valor absoluto.",
+          "paper": "0,34 − (−0,76) = 0,34 + 0,76 = 1,10."
+        }
+      ],
+      "final": "0,34 − (−0,76) = 0,34 + 0,76 = 1,10.",
+      "check": "Resuélvelo sin mirar y explica por qué.",
+      "support": "Q-CER-06",
+      "variant": true
+    },
+    {
+      "code": "Q-FIC-08",
+      "topic": "CERO",
+      "title": "Quién entrega electrones",
+      "level": "Principiante",
+      "statement": "Fe → Fe²⁺ + 2 e⁻ y Ag⁺ + e⁻ → Ag. Nombra oxidación, reducción, donante y receptor.",
+      "concept": "Redox significa reducción y oxidación. Una especie se oxida al perder electrones y se reduce al ganarlos. Siempre que una parte pierde electrones, otra los recibe. El electrón a la derecha indica pérdida; a la izquierda, ganancia. El reductor dona; el oxidante acepta.",
+      "analogy": "Imagina dos personas pasando una ficha: una la entrega, la otra la recibe. Las fichas son electrones; no son protones.",
+      "example": "Zn → Zn²⁺ + 2 e⁻ (pierde, se oxida). Cu²⁺ + 2 e⁻ → Cu (gana, se reduce). Suma: Zn + Cu²⁺ → Zn²⁺ + Cu.",
+      "board": [
+        "Zn: 0 → +2, pierde 2 e⁻",
+        "Cu²⁺: +2 → 0, gana 2 e⁻",
+        "Zn reductor, Cu²⁺ oxidante",
+        "Cancela 2 e⁻ → global"
+      ],
+      "steps": [
+        {
+          "what": "Aplica lo aprendido",
+          "why": "Lee el enunciado y aplica el concepto anterior. Resuelve en papel antes de elegir.",
+          "q": "Fe → Fe²⁺ + 2 e⁻ y Ag⁺ + e⁻ → Ag. Nombra oxidación, reducción, donante y receptor.",
+          "answer": "Fe se oxida y dona; Ag⁺ se reduce y recibe",
+          "options": [
+            "Fe se oxida y dona; Ag⁺ se reduce y recibe",
+            "Fe se reduce y recibe; Ag⁺ se oxida y dona",
+            "Ambos se reducen"
+          ],
+          "explain": "Los electrones salen a la derecha en Fe; entran a la izquierda en Ag⁺.",
+          "paper": "Oxidación: Fe → Fe²⁺ + 2 e⁻. Reducción: Ag⁺ + e⁻ → Ag. Fe reductor; Ag⁺ oxidante."
+        }
+      ],
+      "final": "Oxidación: Fe → Fe²⁺ + 2 e⁻. Reducción: Ag⁺ + e⁻ → Ag. Fe reductor; Ag⁺ oxidante.",
+      "check": "Resuélvelo sin mirar y explica por qué.",
+      "support": "Q-CER-08",
+      "variant": true
+    },
+    {
+      "code": "Q-FIC-09",
+      "topic": "CERO",
+      "title": "Lee el dióxido de carbono",
+      "level": "Principiante",
+      "statement": "¿Cuántos átomos de C y O hay en una molécula de CO₂?",
+      "concept": "Un átomo es una unidad de un elemento químico. Elementos distintos tienen distinto número de protones. La tabla periódica asigna a cada elemento un símbolo: H hidrógeno, O oxígeno, C carbono, Fe hierro, Zn cinc, Cu cobre, Ag plata, Li litio. Una molécula es un conjunto de átomos unidos; no todos los materiales están formados por moléculas independientes (un metal o una sal son ejemplos).",
+      "analogy": "Las letras forman palabras: H y O son los símbolos, H₂O es una fórmula que representa una molécula de agua. No confundir la analogía con letras reales.",
+      "example": "En CO₂ hay un átomo de C y dos de O; por tanto, 3 átomos en esa molécula.",
+      "board": [
+        "H = hidrógeno; O = oxígeno; Fe = hierro",
+        "H₂O = 2 H + 1 O; CO₂ = 1 C + 2 O",
+        "NaCl tiene Na y Cl en proporción 1:1; es una sal."
+      ],
+      "steps": [
+        {
+          "what": "Aplica lo aprendido",
+          "why": "Lee el enunciado y aplica el concepto anterior. Resuelve en papel antes de elegir.",
+          "q": "¿Cuántos átomos de C y O hay en una molécula de CO₂?",
+          "answer": "C=1; O=2",
+          "options": [
+            "C=1; O=2",
+            "C=2; O=1",
+            "C=2; O=2"
+          ],
+          "explain": "El C no tiene subíndice; el O lleva ₂.",
+          "paper": "CO₂: 1 C y 2 O."
+        }
+      ],
+      "final": "CO₂: 1 C y 2 O.",
+      "check": "Resuélvelo sin mirar y explica por qué.",
+      "support": "Q-CER-01",
+      "variant": true
+    },
+    {
+      "code": "Q-FIC-10",
+      "topic": "CERO",
+      "title": "Cuenta dos aguas",
+      "level": "Principiante",
+      "statement": "¿Cuántos átomos H y O hay en 2 H₂O?",
+      "concept": "Los números pequeños abajo indican cuántos átomos o grupos hay en una unidad. El número grande delante multiplica toda la fórmula. El subíndice tras paréntesis multiplica todo lo encerrado.",
+      "analogy": "Una caja trae dos botellas; tres cajas traen seis. El coeficiente cuenta cajas; el subíndice cuenta lo que hay dentro.",
+      "example": "2 Ca(OH)₂ significa dos unidades de fórmula: 2 Ca, 4 O y 4 H.",
+      "board": [
+        "H₂O: H=2, O=1",
+        "3 H₂O: H=3×2=6, O=3×1=3",
+        "Ca(OH)₂: O=2 y H=2; 2 Ca(OH)₂: Ca=2, O=4, H=4"
+      ],
+      "steps": [
+        {
+          "what": "Aplica lo aprendido",
+          "why": "Lee el enunciado y aplica el concepto anterior. Resuelve en papel antes de elegir.",
+          "q": "¿Cuántos átomos H y O hay en 2 H₂O?",
+          "answer": "H=4; O=2",
+          "options": [
+            "H=4; O=2",
+            "H=2; O=1",
+            "H=2; O=4"
+          ],
+          "explain": "El coeficiente 2 multiplica toda la fórmula.",
+          "paper": "2 H₂O: H=2×2=4; O=2×1=2."
+        }
+      ],
+      "final": "2 H₂O: H=2×2=4; O=2×1=2.",
+      "check": "Resuélvelo sin mirar y explica por qué.",
+      "support": "Q-CER-02",
+      "variant": true
+    },
+    {
+      "code": "Q-FIC-11",
+      "topic": "CERO",
+      "title": "Perder electrones",
+      "level": "Principiante",
+      "statement": "Un átomo neutro pierde 2 e⁻. ¿Qué carga adquiere?",
+      "concept": "Los protones tienen carga +1; los electrones carga −1; los neutrones no aportan carga. Un átomo neutro tiene iguales cantidades de protones y electrones. Un ion es un átomo o grupo con carga neta. Si pierde electrones queda positivo (catión); si gana electrones queda negativo (anión). La carga del electrón se escribe e⁻. Los protones del núcleo no se intercambian en una reacción química ordinaria.",
+      "analogy": "Piensa en una cuenta de puntos: cada + suma 1, cada − resta 1. Quitar un − hace que el resultado suba.",
+      "example": "Na neutro tiene 11 protones y 11 electrones. Na⁺ tiene 11 protones y 10 electrones; ha perdido un electrón. Cl⁻ tiene un electrón de más respecto a Cl neutro.",
+      "board": [
+        "Carga = protones − electrones",
+        "11 − 11 = 0 (Na)",
+        "11 − 10 = +1 (Na⁺)",
+        "Cl + e⁻ → Cl⁻"
+      ],
+      "steps": [
+        {
+          "what": "Aplica lo aprendido",
+          "why": "Lee el enunciado y aplica el concepto anterior. Resuelve en papel antes de elegir.",
+          "q": "Un átomo neutro pierde 2 e⁻. ¿Qué carga adquiere?",
+          "answer": "+2",
+          "options": [
+            "+2",
+            "−2",
+            "0"
+          ],
+          "explain": "Quitar dos cargas negativas deja una carga positiva neta de dos.",
+          "paper": "Carga inicial 0; pierde 2 e⁻, carga final +2."
+        }
+      ],
+      "final": "Carga inicial 0; pierde 2 e⁻, carga final +2.",
+      "check": "Resuélvelo sin mirar y explica por qué.",
+      "support": "Q-CER-03",
+      "variant": true
+    },
+    {
+      "code": "Q-FIC-12",
+      "topic": "CERO",
+      "title": "Otra resta de potenciales",
+      "level": "Principiante",
+      "statement": "Calcula 0,80 − (−0,44).",
+      "concept": "Restar un negativo equivale a sumar: a−(−b)=a+b. Una igualdad se conserva si haces la misma operación en ambos miembros. El mínimo común múltiplo (MCM) de dos enteros positivos es el menor múltiplo positivo que comparten.",
+      "analogy": "Una deuda de 3 euros que se elimina equivale a ganar 3. Para igualar paquetes de 2 y de 3, usa 6 unidades.",
+      "example": "0,34−(−0,76)=1,10. Si 3+x−6=0, entonces x−3=0, suma 3: x=3. MCM(2,3)=6: 2×3 y 3×2.",
+      "board": [
+        "−0,76 < +0,34",
+        "0,34−(−0,76)=0,34+0,76=1,10",
+        "3+x−6=0 → x−3=0 → x=3",
+        "2,4,6; 3,6 → MCM=6"
+      ],
+      "steps": [
+        {
+          "what": "Aplica lo aprendido",
+          "why": "Lee el enunciado y aplica el concepto anterior. Resuelve en papel antes de elegir.",
+          "q": "Calcula 0,80 − (−0,44).",
+          "answer": "1,24",
+          "options": [
+            "1,24",
+            "0,36",
+            "−1,24"
+          ],
+          "explain": "El doble signo cambia la resta a suma.",
+          "paper": "0,80 − (−0,44) = 0,80 + 0,44 = 1,24."
+        }
+      ],
+      "final": "0,80 − (−0,44) = 0,80 + 0,44 = 1,24.",
+      "check": "Resuélvelo sin mirar y explica por qué.",
+      "support": "Q-CER-06",
+      "variant": true
+    },
+    {
+      "code": "Q-FIC-13",
+      "topic": "CERO",
+      "title": "Plata: identificar el proceso",
+      "level": "Principiante",
+      "statement": "Ag⁺ + e⁻ → Ag: ¿qué gana y cómo se llama el proceso?",
+      "concept": "Redox significa reducción y oxidación. Una especie se oxida al perder electrones y se reduce al ganarlos. Siempre que una parte pierde electrones, otra los recibe. El electrón a la derecha indica pérdida; a la izquierda, ganancia. El reductor dona; el oxidante acepta.",
+      "analogy": "Imagina dos personas pasando una ficha: una la entrega, la otra la recibe. Las fichas son electrones; no son protones.",
+      "example": "Zn → Zn²⁺ + 2 e⁻ (pierde, se oxida). Cu²⁺ + 2 e⁻ → Cu (gana, se reduce). Suma: Zn + Cu²⁺ → Zn²⁺ + Cu.",
+      "board": [
+        "Zn: 0 → +2, pierde 2 e⁻",
+        "Cu²⁺: +2 → 0, gana 2 e⁻",
+        "Zn reductor, Cu²⁺ oxidante",
+        "Cancela 2 e⁻ → global"
+      ],
+      "steps": [
+        {
+          "what": "Aplica lo aprendido",
+          "why": "Lee el enunciado y aplica el concepto anterior. Resuelve en papel antes de elegir.",
+          "q": "Ag⁺ + e⁻ → Ag: ¿qué gana y cómo se llama el proceso?",
+          "answer": "Gana un electrón; reducción",
+          "options": [
+            "Gana un electrón; reducción",
+            "Pierde un electrón; oxidación",
+            "Gana un protón; reducción"
+          ],
+          "explain": "El electrón está a la izquierda y reacciona con el ion plata.",
+          "paper": "Ag⁺ + e⁻ → Ag. Ag⁺ gana 1 e⁻ y se reduce."
+        }
+      ],
+      "final": "Ag⁺ + e⁻ → Ag. Ag⁺ gana 1 e⁻ y se reduce.",
+      "check": "Resuélvelo sin mirar y explica por qué.",
+      "support": "Q-CER-08",
+      "variant": true
+    },
+    {
+      "code": "Q-FIC-14",
+      "topic": "CERO",
+      "title": "Dos caminos de una pila",
+      "level": "Principiante",
+      "statement": "¿Qué transporta el puente salino y qué transporta el cable?",
+      "concept": "Una pila galvánica aprovecha una reacción redox espontánea para producir energía eléctrica. Un electrodo es la superficie conductora donde ocurre una semirreacción. Dos semiceldas separan oxidación y reducción; un conductor externo transporta electrones y un puente salino permite migración de iones para conservar electroneutralidad. No es un experimento de laboratorio: dibuja el modelo.",
+      "analogy": "Dos mostradores: uno entrega fichas por un camino (cable), el otro recibe; un segundo camino para iones evita acumular carga.",
+      "example": "Zn se oxida y libera e⁻ por el cable; Cu²⁺ los recibe en el cobre. El puente compensa cargas de las disoluciones.",
+      "board": [
+        "Dibuja dos vasos con metal y disolución",
+        "Une los metales con un cable; rotula e⁻",
+        "Dibuja puente en U entre disoluciones",
+        "Ánodo oxidación (−); cátodo reducción (+)"
+      ],
+      "steps": [
+        {
+          "what": "Aplica lo aprendido",
+          "why": "Lee el enunciado y aplica el concepto anterior. Resuelve en papel antes de elegir.",
+          "q": "¿Qué transporta el puente salino y qué transporta el cable?",
+          "answer": "Puente: iones; cable: electrones",
+          "options": [
+            "Puente: iones; cable: electrones",
+            "Puente: electrones; cable: iones",
+            "Ambos: electrones"
+          ],
+          "explain": "Los iones mantienen la neutralidad en la disolución y los electrones circulan por el conductor externo.",
+          "paper": "Cable: e⁻ del ánodo al cátodo. Puente: aniones al ánodo y cationes al cátodo."
+        }
+      ],
+      "final": "Cable: e⁻ del ánodo al cátodo. Puente: aniones al ánodo y cationes al cátodo.",
+      "check": "Resuélvelo sin mirar y explica por qué.",
+      "support": "Q-CER-13",
+      "variant": true
     }
   ],
   "prereqs": {
@@ -3903,6 +4626,27 @@ window.MAER = {
         "Q-REA-03",
         "Q-REA-04"
       ]
+    },
+    {
+      "id": "fichas",
+      "title": "Práctica de las fichas impresas",
+      "description": "14 preguntas breves del cuaderno y los deberes, con su clave exacta.",
+      "codes": [
+        "Q-FIC-01",
+        "Q-FIC-02",
+        "Q-FIC-03",
+        "Q-FIC-04",
+        "Q-FIC-05",
+        "Q-FIC-06",
+        "Q-FIC-07",
+        "Q-FIC-08",
+        "Q-FIC-09",
+        "Q-FIC-10",
+        "Q-FIC-11",
+        "Q-FIC-12",
+        "Q-FIC-13",
+        "Q-FIC-14"
+      ]
     }
   ],
   "introductions": {
@@ -4033,5 +4777,137 @@ window.MAER = {
       "H⁺ / OH⁻",
       "Ion hidrógeno (abreviado en agua) / ion hidróxido."
     ]
-  ]
+  ],
+  "methods": {
+    "CERO": {
+      "title": "Leer el lenguaje químico",
+      "intro": "Cuenta las letras y números sin cambiarlos. Distingue la posición de cada número: delante multiplica, abajo cuenta átomos, arriba informa de carga.",
+      "model": "Q-CER-01",
+      "variant": "Q-CER-02",
+      "recipe": [
+        "Identifica cada símbolo y su nombre.",
+        "Lee el subíndice (si no hay, vale 1).",
+        "Multiplica si hay coeficiente o paréntesis.",
+        "Distingue cuenta de átomos y carga."
+      ]
+    },
+    "BAS": {
+      "title": "Reconocer quién se oxida",
+      "intro": "No adivines por el nombre del compuesto. Calcula el número de oxidación (una cuenta formal), compara antes/después; subir equivale a perder electrones y bajar a ganarlos.",
+      "model": "Q-BAS-01",
+      "variant": "Q-BAS-02",
+      "recipe": [
+        "Localiza los elementos que cambian.",
+        "Calcula números de oxidación antes y después; la suma da la carga.",
+        "Si sube, oxidación; si baja, reducción.",
+        "Escribe las semirreacciones y nombra los reactivos: reductor se oxida, oxidante se reduce."
+      ]
+    },
+    "ACI": {
+      "title": "Ajustar en medio ácido",
+      "intro": "La materia y la carga no desaparecen. Ajusta dos mitades sin cambiar subíndices.",
+      "model": "Q-ACI-01",
+      "variant": "Q-ACI-03",
+      "recipe": [
+        "Escribe dos semirreacciones con los elementos que cambian.",
+        "Ajusta los átomos distintos de H y O.",
+        "Pon H₂O donde falte O y H⁺ donde falte H.",
+        "Suma las cargas de cada lado y añade e⁻ al lado más positivo.",
+        "Multiplica cada semirreacción completa para igualar e⁻; suma y cancela.",
+        "Cuenta átomos y suma cargas a ambos lados."
+      ]
+    },
+    "BASICO": {
+      "title": "Ajustar en medio básico",
+      "intro": "Comienza por la técnica en ácido; luego convierte H⁺ en agua con OH⁻.",
+      "model": "Q-BASICO-01",
+      "variant": "Q-BASICO-02",
+      "recipe": [
+        "Ajusta en ácido con agua, H⁺ y electrones.",
+        "Añade a ambos lados tantos OH⁻ como H⁺ haya.",
+        "Sustituye H⁺ + OH⁻ por H₂O.",
+        "Cancela el agua que aparece a ambos lados.",
+        "Si hay dos semirreacciones, iguala electrones y suma; comprueba carga y masa."
+      ]
+    },
+    "PIL": {
+      "title": "Construir una pila y calcular voltaje",
+      "intro": "Los potenciales de la tabla son potenciales de reducción. El mayor se queda como reducción; el menor se invierte para oxidación.",
+      "model": "Q-PIL-01",
+      "variant": "Q-PIL-04",
+      "recipe": [
+        "Copia ambos pares y potenciales con sus signos.",
+        "Mayor E°: cátodo (+); menor E°: ánodo (−).",
+        "Escribe semirreacciones, iguala e⁻ y suma.",
+        "Dibuja los electrodos y dos caminos: cable (e⁻) y puente (iones).",
+        "E°pila = E°cátodo − E°ánodo, usando la tabla sin invertir signos ni multiplicar voltios.",
+        "Escribe notación ánodo | solución || solución | cátodo."
+      ]
+    },
+    "EVA": {
+      "title": "Elegir pares y predecir recubrimientos",
+      "intro": "Usa el método de la pila. Si el enunciado dice que se deposita un metal, el ion de ese metal debe reducirse.",
+      "model": "Q-EVA-02",
+      "variant": "Q-EVA-03",
+      "recipe": [
+        "Identifica la especie que debe reducirse o que se propone que se oxide.",
+        "Escribe la reacción de reducción y la de oxidación.",
+        "Resta potenciales de reducción originales; si E° > 0, favorable en condiciones estándar.",
+        "Comprueba masa y carga; indica límites del modelo (cinética, agua, pasivación)."
+      ]
+    },
+    "EST": {
+      "title": "Convertir cantidades sin perder unidades",
+      "intro": "Mol significa una cantidad de partículas. No uses gramos como coeficientes de reacción.",
+      "model": "Q-EST-03",
+      "variant": "Q-EST-04",
+      "recipe": [
+        "Copia y ajusta la reacción.",
+        "Convierte el dato a moles: n=m/M.",
+        "Usa el cociente de coeficientes: mol buscados/mol del dato.",
+        "Aplica rendimiento o composición cuando proceda.",
+        "Convierte a gramos (m=nM), litros en CN (n×22,4) o PV=nRT.",
+        "Comprueba la unidad pedida y el orden de magnitud."
+      ]
+    },
+    "ELE": {
+      "title": "Electrólisis desde unidades eléctricas",
+      "intro": "La corriente aporta carga. En el cátodo se produce reducción; en una celda electrolítica es negativo.",
+      "model": "Q-ELE-02",
+      "variant": "Q-ELE-03",
+      "recipe": [
+        "Escribe semirreacción del metal y número de e⁻.",
+        "Si hay tiempo en horas/minutos, conviértelo a segundos.",
+        "Q=I×t; luego mol e⁻=Q/F; relaciona e⁻ y metal con coeficientes.",
+        "Si piden tiempo, recorre el camino inverso desde gramos: m/M, e⁻, Q, t=Q/I.",
+        "Convierte unidades y distingue voltaje formal de voltaje aplicado."
+      ]
+    },
+    "ORG": {
+      "title": "Leer, dibujar y nombrar fórmulas",
+      "intro": "Cada C suele formar cuatro enlaces. Lee el grupo funcional antes de numerar la cadena.",
+      "model": "Q-ORG-04",
+      "variant": "Q-ORG-02",
+      "recipe": [
+        "Señala el grupo funcional (COOH, CHO, CO, OH, O entre carbonos).",
+        "Elige la cadena principal que contiene el grupo; cuenta y numera.",
+        "Coloca ramas y posiciones; comprueba cuatro enlaces por C.",
+        "Cuenta átomos para la fórmula molecular.",
+        "Si dos compuestos tienen misma fórmula, compara cadena, posición y función."
+      ]
+    },
+    "REA": {
+      "title": "Reconocer el cambio orgánico",
+      "intro": "Localiza lo que cambia y conserva los carbonos que el enunciado no modifica.",
+      "model": "Q-REA-05",
+      "variant": "Q-REA-01",
+      "recipe": [
+        "Dibuja el reactivo con el grupo funcional visible.",
+        "Decide patrón: adición, eliminación, esterificación o reducción.",
+        "Marca enlaces que se rompen y forman; conserva la cadena.",
+        "Escribe producto(s) y reactivos secundarios si proceden.",
+        "Comprueba átomos y condiciones; no presentes una reacción formal como una vía experimental."
+      ]
+    }
+  }
 };

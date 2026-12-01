@@ -1,21 +1,22 @@
 # Academia Teseracto · Química
-Portal estático y acumulativo de Química. Primer módulo: Combo MAER Global 1.ª evaluación, 2.º Bachillerato, v2.0 Cero absoluto.
+Portal acumulativo. Combo MAER Global 1.ª evaluación, 2.º Bachillerato. **v3.0 Cero absoluto / estándares de Matemáticas v1.7**.
 
-## Publicación
-Subir el contenido de esta carpeta al repositorio público `academia-teseracto/quimica`, activar Pages desde la rama principal, raíz. No necesita dependencias ni compilación.
+## Qué incluye
+- 23 microtutorías de fundamentos y 14 nuevas preguntas exactas de fichas impresas.
+- 70 tutorías y 252 pasos en total; se conservan las 56 claves anteriores sin cambiar sus ejercicios.
+- Ruta prioritaria de pilas, fundamentos, redox, cálculos, orgánica, práctica impresa.
+- Diez métodos generales, modelo y variante, papel paso a paso, apoyos satélites, resultado final con regreso al mismo paso.
+- Respuestas con botones, feedback inmediato, reintento, repaso, diagnóstico y progreso local con JSON.
+- Comprobaciones de 5 preguntas sin pistas internas. Criterio MAER: 4/5 en dos días separados al menos una semana, más transferencia verificada en papel. El portal no certifica autonomía ni dominio.
+- Seis PDF públicos de alumno, ruta breve, mochila, cuaderno/deberes, guía de examen y consulta de soluciones.
+- Materiales privados docentes no incluidos en este repositorio.
 
-## Aprendizaje desde cero
-- 23 microtutorías de fundamentos (99 pasos); 56 tutorías y 238 pasos en total.
-- Diagnóstico de bases, glosario y cuatro rutas de aprendizaje.
-- Enlaces a conceptos previos con retorno al paso de origen.
-- Corrección inmediata y reintento de preguntas.
+## Estructura y claves
+- `index.html`: portada y catálogo.
+- `assets/`: estilo y logo.
+- `combos/global-2bach/`: aplicación y seis PDFs.
+- `maer.html` y `ABRIR_COMBO_MAER.html`: alias a Química; mantienen parámetros.
+- URL persistente: https://academia-teseracto.github.io/quimica/combos/global-2bach/?codigo=Q-PIL-01
+- Añade nuevos combos en carpetas separadas. No cambies claves existentes ni subas ficheros de Matemáticas.
 
-## Arquitectura
-- `index.html`: catálogo acumulativo.
-- `assets/`: estilo y logo compartidos.
-- `combos/global-2bach/`: tutoría, ejercicios, práctica, revisión y cuatro PDFs de alumnado.
-- `?codigo=Q-CER-01`: acceso directo persistente; se conservan las claves anteriores.
-- Progreso local y exportación/importación JSON, sin servicios externos.
-
-Los materiales privados del docente están fuera de esta carpeta y no deben publicarse.
-Añadir nuevos módulos en carpetas separadas dentro de `combos`; no cambiar las claves antiguas.
+GitHub Pages: main, / (root). Sin compilación. Tras publicar, comprueba portada, Q-CER-01, Q-FIC-01, Q-PIL-01, enlaces PDF, móvil y tablet.
